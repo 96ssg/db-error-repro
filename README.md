@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **330 database errors** (1173 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **332 database errors** (1178 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (162)
+## Oracle Database (163)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -173,13 +173,14 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
+| [ORA-29913: error while processing ODCIEXTTABLEOPEN routine](oracle/ora-29913.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29913/) |
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (84)
+## PostgreSQL (85)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -264,6 +265,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 55P03: canceling statement due to lock timeout](postgresql/pg-55p03.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-55p03/) |
 | [PostgreSQL 57014: canceling statement due to statement timeout](postgresql/pg-57014.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-57014/) |
 | [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
+| [PostgreSQL 58P01: could not open file for reading: No such file or directory](postgresql/pg-58p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-58p01/) |
 | [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
