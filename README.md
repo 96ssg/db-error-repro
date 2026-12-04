@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **332 database errors** (1190 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **332 database errors** (1191 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -20,7 +20,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 8 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
 | [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
-| [ORA-00904: invalid identifier](oracle/ora-00904.md) | 8 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
+| [ORA-00904: invalid identifier](oracle/ora-00904.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
 | [ORA-00905: missing keyword](oracle/ora-00905.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00905/) |
 | [ORA-00907: missing right parenthesis](oracle/ora-00907.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00907/) |
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
