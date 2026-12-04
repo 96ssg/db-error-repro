@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **335 database errors** (1210 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **337 database errors** (1214 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,13 +12,14 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (164)
+## Oracle Database (165)
 
 | Error | Cause count | Write-up |
 |---|---|---|
 | [ORA-00001: unique constraint violated](oracle/ora-00001.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-00001/) |
 | [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
 | [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
+| [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
 | [ORA-00904: invalid identifier](oracle/ora-00904.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
 | [ORA-00905: missing keyword](oracle/ora-00905.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00905/) |
@@ -181,7 +182,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (86)
+## PostgreSQL (87)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -227,6 +228,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 40P01: deadlock detected](postgresql/pg-40p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-40p01/) |
 | [PostgreSQL error 42501: permission denied](postgresql/pg-42501.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42501/) |
 | [PostgreSQL error 42601: syntax error at or near](postgresql/pg-42601.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-42601/) |
+| [PostgreSQL 42602: invalid name syntax](postgresql/pg-42602.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42602/) |
 | [PostgreSQL 42701: column "id" specified more than once](postgresql/pg-42701.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42701/) |
 | [PostgreSQL 42702: column reference "id" is ambiguous (ambiguous_column)](postgresql/pg-42702.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42702/) |
 | [PostgreSQL error 42703: column does not exist](postgresql/pg-42703.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42703/) |
