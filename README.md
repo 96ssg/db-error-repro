@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **332 database errors** (1201 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **335 database errors** (1210 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (163)
+## Oracle Database (164)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -37,7 +37,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
-| [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
+| [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
 | [ORA-00947: not enough values](oracle/ora-00947.md) | 8 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
@@ -175,12 +175,13 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
 | [ORA-29913: error while processing ODCIEXTTABLEOPEN routine](oracle/ora-29913.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29913/) |
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
+| [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (85)
+## PostgreSQL (86)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -247,6 +248,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
 | [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
 | [PostgreSQL error 42P07: relation already exists](postgresql/pg-42p07.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p07/) |
+| [PostgreSQL 42P08: inconsistent types deduced for parameter $1](postgresql/pg-42p08.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p08/) |
 | [PostgreSQL 42P09: table reference is ambiguous](postgresql/pg-42p09.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p09/) |
 | [PostgreSQL error 42P10: there is no unique or exclusion constraint matching the ON CONFLICT specification](postgresql/pg-42p10.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p10/) |
 | [PostgreSQL 42P13: cannot change return type of existing function](postgresql/pg-42p13.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p13/) |
@@ -270,7 +272,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (84)
+## MySQL (85)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -292,6 +294,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
 | [MySQL ERROR 1062 (23000): Duplicate entry for key](mysql/mysql-1062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1062/) |
 | [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
+| [MySQL ERROR 1066 (42000): Not unique table/alias](mysql/mysql-1066.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1066/) |
 | [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
 | [MySQL ERROR 1071 (42000): Specified key was too long](mysql/mysql-1071.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
