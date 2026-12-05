@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **337 database errors** (1236 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **340 database errors** (1243 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (165)
+## Oracle Database (166)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -137,6 +137,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-03050: invalid identifier: "..." is a reserved word](oracle/ora-03050.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-03050/) |
 | [ORA-03062: missing comma or right parenthesis](oracle/ora-03062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-03062/) |
 | [ORA-03083: Missing column or expression in the SET clause of an UPDATE statement](oracle/ora-03083.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03083/) |
+| [ORA-03162: must appear in the GROUP BY clause or be used in an aggregate function as 'group_by_position_enabled' is FALSE](oracle/ora-03162.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03162/) |
 | [ORA-04043: object does not exist](oracle/ora-04043.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
 | [ORA-04063: package body has errors](oracle/ora-04063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
 | [ORA-04068: existing state of packages has been discarded](oracle/ora-04068.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04068/) |
@@ -175,14 +176,14 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
 | [ORA-29913: error while processing ODCIEXTTABLEOPEN routine](oracle/ora-29913.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29913/) |
-| [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
+| [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 8 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (87)
+## PostgreSQL (88)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -214,6 +215,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 25P01: can only be used in transaction blocks](postgresql/pg-25p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25p01/) |
 | [PostgreSQL 25P02: current transaction is aborted, commands ignored until end of transaction block](postgresql/pg-25p02.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-25p02/) |
 | [PostgreSQL error 25P03: terminating connection due to idle-in-transaction timeout](postgresql/pg-25p03.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-25p03/) |
+| [PostgreSQL 25P04: terminating connection due to transaction timeout](postgresql/pg-25p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-25p04/) |
 | [PostgreSQL 26000: prepared statement does not exist](postgresql/pg-26000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-26000/) |
 | [PostgreSQL 28000: no pg_hba.conf entry for host](postgresql/pg-28000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-28000/) |
 | [PostgreSQL 28P01: password authentication failed for user](postgresql/pg-28p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-28p01/) |
@@ -274,7 +276,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (85)
+## MySQL (86)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -330,6 +332,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1264 (22003): Out of range value for column](mysql/mysql-1264.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1264/) |
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
 | [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
+| [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
 | [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
