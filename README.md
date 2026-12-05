@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **337 database errors** (1222 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **337 database errors** (1223 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -84,7 +84,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01536: space quota exceeded for tablespace](oracle/ora-01536.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01536/) |
 | [ORA-01555: snapshot too old: rollback segment too small](oracle/ora-01555.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-01555/) |
 | [ORA-01652: unable to extend (grow) temp segment in tablespace](oracle/ora-01652.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01652/) |
-| [ORA-01653: unable to extend table (tablespace is full)](oracle/ora-01653.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-01653/) |
+| [ORA-01653: unable to extend table (tablespace is full)](oracle/ora-01653.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-01653/) |
 | [ORA-01654: unable to extend index by N in tablespace](oracle/ora-01654.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01654/) |
 | [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
 | [ORA-01659: unable to allocate MINEXTENTS beyond 1 in tablespace](oracle/ora-01659.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01659/) |
