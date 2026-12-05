@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **340 database errors** (1243 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **342 database errors** (1249 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (166)
+## Oracle Database (167)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -109,6 +109,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
+| [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
 | [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
@@ -183,7 +184,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (88)
+## PostgreSQL (89)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -262,6 +263,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P19: recursive reference to query must not appear within an outer join](postgresql/pg-42p19.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p19/) |
 | [PostgreSQL 42P20: window functions are not allowed in WHERE](postgresql/pg-42p20.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p20/) |
 | [PostgreSQL 42P21: collation mismatch between implicit collations](postgresql/pg-42p21.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p21/) |
+| [PostgreSQL 42P22: could not determine which collation to use for string comparison](postgresql/pg-42p22.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p22/) |
 | [PostgreSQL 53200: out of shared memory](postgresql/pg-53200.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53200/) |
 | [PostgreSQL 53300: too many connections for role](postgresql/pg-53300.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53300/) |
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
