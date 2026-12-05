@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **337 database errors** (1226 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **337 database errors** (1227 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -43,7 +43,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
 | [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
-| [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
+| [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
 | [ORA-00980: synonym translation is no longer valid](oracle/ora-00980.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00980/) |
 | [ORA-00984: column not allowed here](oracle/ora-00984.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-00984/) |
 | [ORA-00990: missing or invalid privilege](oracle/ora-00990.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00990/) |
