@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **342 database errors** (1249 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **342 database errors** (1250 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -263,7 +263,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P19: recursive reference to query must not appear within an outer join](postgresql/pg-42p19.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p19/) |
 | [PostgreSQL 42P20: window functions are not allowed in WHERE](postgresql/pg-42p20.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p20/) |
 | [PostgreSQL 42P21: collation mismatch between implicit collations](postgresql/pg-42p21.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p21/) |
-| [PostgreSQL 42P22: could not determine which collation to use for string comparison](postgresql/pg-42p22.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p22/) |
+| [PostgreSQL 42P22: could not determine which collation to use for string comparison](postgresql/pg-42p22.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p22/) |
 | [PostgreSQL 53200: out of shared memory](postgresql/pg-53200.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53200/) |
 | [PostgreSQL 53300: too many connections for role](postgresql/pg-53300.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53300/) |
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
