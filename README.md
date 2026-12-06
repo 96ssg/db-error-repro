@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **342 database errors** (1271 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **345 database errors** (1279 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (167)
+## Oracle Database (168)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -62,7 +62,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
 | [ORA-01418: specified index does not exist](oracle/ora-01418.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01418/) |
-| [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
+| [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
 | [ORA-01426: numeric overflow](oracle/ora-01426.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01426/) |
 | [ORA-01427: single-row subquery returns more than one row](oracle/ora-01427.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-01427/) |
 | [ORA-01428: argument is out of range](oracle/ora-01428.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01428/) |
@@ -116,6 +116,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01950: The user has insufficient quota on tablespace](oracle/ora-01950.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01950/) |
 | [ORA-02000: missing keyword (THEN, ON or USING, AS)](oracle/ora-02000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02000/) |
 | [ORA-02019: connection description for remote database not found](oracle/ora-02019.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02019/) |
+| [ORA-02260: table can have only one primary key](oracle/ora-02260.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02260/) |
 | [ORA-02261: The unique or primary key already exists in the table](oracle/ora-02261.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02261/) |
 | [ORA-02264: name already used by an existing constraint](oracle/ora-02264.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02264/) |
 | [ORA-02266: unique/primary keys in table referenced by enabled foreign keys](oracle/ora-02266.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02266/) |
@@ -184,7 +185,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (89)
+## PostgreSQL (90)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -271,6 +272,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
 | [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
 | [PostgreSQL 55P03: canceling statement due to lock timeout](postgresql/pg-55p03.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-55p03/) |
+| [PostgreSQL 55P04: unsafe use of new value "shipped" of enum type order_status](postgresql/pg-55p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p04/) |
 | [PostgreSQL 57014: canceling statement due to statement timeout](postgresql/pg-57014.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-57014/) |
 | [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
 | [PostgreSQL 58P01: could not open file for reading: No such file or directory](postgresql/pg-58p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-58p01/) |
@@ -278,7 +280,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (86)
+## MySQL (87)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -352,6 +354,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
 | [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
 | [MySQL ERROR 1524 (HY000): Plugin 'mysql_native_password' is not loaded](mysql/mysql-1524.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1524/) |
+| [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
 | [MySQL ERROR 1553 (HY000): Cannot drop index: needed in a foreign key constraint](mysql/mysql-1553.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1553/) |
 | [MySQL ERROR 1630 (42000): FUNCTION does not exist. Check the 'Function Name Parsing and Resolution' section](mysql/mysql-1630.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1630/) |
 | [MySQL ERROR 1644 (45000): SIGNAL from a trigger or procedure](mysql/mysql-1644.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1644/) |
