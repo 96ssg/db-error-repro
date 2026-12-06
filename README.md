@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **345 database errors** (1279 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **347 database errors** (1284 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (168)
+## Oracle Database (169)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -27,6 +27,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
 | [ORA-00913: too many values](oracle/ora-00913.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
+| [ORA-00917: missing comma](oracle/ora-00917.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00917/) |
 | [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
 | [ORA-00922: missing or invalid option](oracle/ora-00922.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00922/) |
@@ -280,7 +281,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (87)
+## MySQL (88)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -306,6 +307,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
 | [MySQL ERROR 1071 (42000): Specified key was too long](mysql/mysql-1071.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
+| [MySQL ERROR 1072 (42000): Key column 'customer_id' doesn't exist in table](mysql/mysql-1072.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1072/) |
 | [MySQL ERROR 1075 (42000): Incorrect table definition; there can be only one auto column and it must be defined as a key](mysql/mysql-1075.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1075/) |
 | [MySQL ERROR 1091 (42000): Can't DROP 'fax'; check that column/key exists](mysql/mysql-1091.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1091/) |
 | [MySQL ERROR 1093 (HY000): You can't specify target table for update in FROM clause](mysql/mysql-1093.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1093/) |
