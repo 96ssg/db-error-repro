@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **347 database errors** (1284 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **347 database errors** (1285 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -125,7 +125,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
-| [ORA-02290: check constraint violated](oracle/ora-02290.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
+| [ORA-02290: check constraint violated](oracle/ora-02290.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
 | [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
