@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **352 database errors** (1316 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **352 database errors** (1317 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -35,7 +35,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00927: missing equal sign](oracle/ora-00927.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00927/) |
 | [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
 | [ORA-00934: group function is not allowed here](oracle/ora-00934.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00934/) |
-| [ORA-00936: missing expression](oracle/ora-00936.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
+| [ORA-00936: missing expression](oracle/ora-00936.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
