@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **350 database errors** (1311 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **352 database errors** (1316 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (170)
+## Oracle Database (171)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -109,6 +109,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01841: (full) year must be between -4713 and +9999, and not be 0](oracle/ora-01841.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01841/) |
 | [ORA-01843: not a valid month / an invalid month was specified](oracle/ora-01843.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01843/) |
 | [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
+| [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
@@ -187,7 +188,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (91)
+## PostgreSQL (92)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -252,6 +253,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 428C9: cannot insert a non-DEFAULT value into column](postgresql/pg-428c9.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-428c9/) |
 | [PostgreSQL error 42P01: relation does not exist](postgresql/pg-42p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42p01/) |
 | [PostgreSQL 42P02: there is no parameter $1](postgresql/pg-42p02.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p02/) |
+| [PostgreSQL 42P03: cursor "cur" already exists](postgresql/pg-42p03.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p03/) |
 | [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
 | [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
 | [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
