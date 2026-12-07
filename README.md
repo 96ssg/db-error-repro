@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **347 database errors** (1305 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **350 database errors** (1311 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (169)
+## Oracle Database (170)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -94,6 +94,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
+| [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
 | [ORA-01775: synonym resolves to itself due to circular translation](oracle/ora-01775.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01775/) |
 | [ORA-01779: cannot modify a column which maps to a non key-preserved table](oracle/ora-01779.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01779/) |
 | [ORA-01789: query block has incorrect number of result columns](oracle/ora-01789.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01789/) |
@@ -186,7 +187,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (90)
+## PostgreSQL (91)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -272,6 +273,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 54001: stack depth limit exceeded](postgresql/pg-54001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54001/) |
 | [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
 | [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
+| [PostgreSQL 55P02: parameter "shared_buffers" cannot be changed without restarting the server](postgresql/pg-55p02.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p02/) |
 | [PostgreSQL 55P03: canceling statement due to lock timeout](postgresql/pg-55p03.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-55p03/) |
 | [PostgreSQL 55P04: unsafe use of new value "shipped" of enum type order_status](postgresql/pg-55p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p04/) |
 | [PostgreSQL 57014: canceling statement due to statement timeout](postgresql/pg-57014.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-57014/) |
@@ -281,7 +283,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (88)
+## MySQL (89)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -369,6 +371,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 3118 (HY000): Access denied for user 'app_user'@'127.0.0.1'. Account is locked.](mysql/mysql-3118.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3118/) |
 | [MySQL ERROR 3140 (22032): Invalid JSON text in value for column](mysql/mysql-3140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3140/) |
 | [MySQL ERROR 3730 (HY000): Cannot drop table referenced by a foreign key constraint](mysql/mysql-3730.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3730/) |
+| [MySQL ERROR 3734 (HY000): Failed to add the foreign key constraint. Missing column](mysql/mysql-3734.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3734/) |
 | [MySQL ERROR 3780 (HY000): Referencing column and referenced column in foreign key constraint are incompatible](mysql/mysql-3780.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3780/) |
 | [MySQL ERROR 3819 (HY000): Check constraint is violated](mysql/mysql-3819.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3819/) |
 | [MySQL ERROR 3955 (HY000): Account is blocked due to consecutive failed logins](mysql/mysql-3955.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3955/) |
