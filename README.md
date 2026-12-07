@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **347 database errors** (1293 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **347 database errors** (1294 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -90,7 +90,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
 | [ORA-01659: unable to allocate MINEXTENTS beyond 1 in tablespace](oracle/ora-01659.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01659/) |
 | [ORA-01720: grant option does not exist](oracle/ora-01720.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01720/) |
-| [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
+| [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
