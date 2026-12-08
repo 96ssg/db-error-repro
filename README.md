@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **355 database errors** (1344 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **357 database errors** (1348 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (172)
+## Oracle Database (173)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -152,6 +152,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-04084: cannot change NEW values for this trigger type](oracle/ora-04084.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04084/) |
 | [ORA-04088: error during execution of trigger](oracle/ora-04088.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04088/) |
 | [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
+| [ORA-04092: cannot COMMIT in a trigger](oracle/ora-04092.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04092/) |
 | [ORA-04095: trigger already exists on another table, cannot replace it](oracle/ora-04095.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04095/) |
 | [ORA-04098: trigger is invalid and failed re-validation](oracle/ora-04098.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-04098/) |
 | [ORA-06502: PL/SQL: value or conversion error](oracle/ora-06502.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-06502/) |
@@ -189,7 +190,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (93)
+## PostgreSQL (94)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -282,6 +283,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 55P04: unsafe use of new value "shipped" of enum type order_status](postgresql/pg-55p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p04/) |
 | [PostgreSQL 57014: canceling statement due to statement timeout](postgresql/pg-57014.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-57014/) |
 | [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
+| [PostgreSQL 57P05: terminating connection due to idle-session timeout](postgresql/pg-57p05.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p05/) |
 | [PostgreSQL 58P01: could not open file for reading: No such file or directory](postgresql/pg-58p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-58p01/) |
 | [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
