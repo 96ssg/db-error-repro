@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **352 database errors** (1336 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **355 database errors** (1344 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (171)
+## Oracle Database (172)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -180,6 +180,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
+| [ORA-28007: The password cannot be reused](oracle/ora-28007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28007/) |
 | [ORA-29913: error while processing ODCIEXTTABLEOPEN routine](oracle/ora-29913.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29913/) |
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
@@ -188,7 +189,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (92)
+## PostgreSQL (93)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -269,6 +270,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P20: window functions are not allowed in WHERE](postgresql/pg-42p20.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p20/) |
 | [PostgreSQL 42P21: collation mismatch between implicit collations](postgresql/pg-42p21.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p21/) |
 | [PostgreSQL 42P22: could not determine which collation to use for string comparison](postgresql/pg-42p22.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p22/) |
+| [PostgreSQL 44000: new row violates check option for view "open_orders"](postgresql/pg-44000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-44000/) |
 | [PostgreSQL 53200: out of shared memory](postgresql/pg-53200.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53200/) |
 | [PostgreSQL 53300: too many connections for role](postgresql/pg-53300.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53300/) |
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
@@ -285,7 +287,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (89)
+## MySQL (90)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -321,6 +323,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1118 (42000): Row size too large](mysql/mysql-1118.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1118/) |
 | [MySQL ERROR 1136 (21S01): Column count doesn't match value count at row 1](mysql/mysql-1136.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1136/) |
 | [MySQL ERROR 1138 (22004): Invalid use of NULL value](mysql/mysql-1138.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1138/) |
+| [MySQL ERROR 1140 (42000): In aggregated query without GROUP BY, expression contains nonaggregated column](mysql/mysql-1140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1140/) |
 | [MySQL ERROR 1142 (42000): command denied to user for table](mysql/mysql-1142.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1142/) |
 | [MySQL ERROR 1143 (42000): command denied to user for column](mysql/mysql-1143.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1143/) |
 | [MySQL ERROR 1146 (42S02): Table doesn't exist](mysql/mysql-1146.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1146/) |
