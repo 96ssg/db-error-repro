@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **357 database errors** (1351 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **357 database errors** (1352 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -52,7 +52,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01000: maximum open cursors for session exceeded](oracle/ora-01000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01000/) |
 | [ORA-01002: fetch out of sequence](oracle/ora-01002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01002/) |
 | [ORA-01006: Bind variable does not exist](oracle/ora-01006.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01006/) |
-| [ORA-01008: not all variables bound](oracle/ora-01008.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
+| [ORA-01008: not all variables bound](oracle/ora-01008.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
 | [ORA-01017: invalid credential or not authorized; logon denied](oracle/ora-01017.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01017/) |
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
