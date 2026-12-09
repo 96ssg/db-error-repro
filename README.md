@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **362 database errors** (1382 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **362 database errors** (1383 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -17,7 +17,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | Error | Cause count | Write-up |
 |---|---|---|
 | [ORA-00001: unique constraint violated](oracle/ora-00001.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-00001/) |
-| [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
+| [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
 | [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
 | [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
