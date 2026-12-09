@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **357 database errors** (1370 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **360 database errors** (1376 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (173)
+## Oracle Database (174)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -43,6 +43,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00947: not enough values](oracle/ora-00947.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
+| [ORA-00959: tablespace 'ERP_DATA' does not exist](oracle/ora-00959.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00959/) |
 | [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
 | [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
 | [ORA-00980: synonym translation is no longer valid](oracle/ora-00980.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00980/) |
@@ -190,7 +191,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 
-## PostgreSQL (94)
+## PostgreSQL (95)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -224,6 +225,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 25P03: terminating connection due to idle-in-transaction timeout](postgresql/pg-25p03.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-25p03/) |
 | [PostgreSQL 25P04: terminating connection due to transaction timeout](postgresql/pg-25p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-25p04/) |
 | [PostgreSQL 26000: prepared statement does not exist](postgresql/pg-26000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-26000/) |
+| [PostgreSQL 27000: tuple to be updated was already modified by an operation triggered by the current command](postgresql/pg-27000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-27000/) |
 | [PostgreSQL 28000: no pg_hba.conf entry for host](postgresql/pg-28000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-28000/) |
 | [PostgreSQL 28P01: password authentication failed for user](postgresql/pg-28p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-28p01/) |
 | [PostgreSQL error 2BP01: cannot drop because other objects depend on it](postgresql/pg-2bp01.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-2bp01/) |
@@ -289,7 +291,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (90)
+## MySQL (91)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -322,6 +324,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1100 (HY000): Table 'customers' was not locked with LOCK TABLES](mysql/mysql-1100.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1100/) |
 | [MySQL ERROR 1101 (42000): BLOB, TEXT, GEOMETRY or JSON column can't have a default value](mysql/mysql-1101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1101/) |
 | [MySQL ERROR 1111 (HY000): Invalid use of group function](mysql/mysql-1111.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1111/) |
+| [MySQL ERROR 1114 (HY000): The table 'sess_cache' is full](mysql/mysql-1114.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1114/) |
 | [MySQL ERROR 1118 (42000): Row size too large](mysql/mysql-1118.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1118/) |
 | [MySQL ERROR 1136 (21S01): Column count doesn't match value count at row 1](mysql/mysql-1136.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1136/) |
 | [MySQL ERROR 1138 (22004): Invalid use of NULL value](mysql/mysql-1138.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1138/) |
