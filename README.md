@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **360 database errors** (1376 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **362 database errors** (1381 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (174)
+## Oracle Database (175)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -116,6 +116,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
+| [ORA-01920: user name 'APP_USER' conflicts with another user or role name](oracle/ora-01920.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01920/) |
 | [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
 | [ORA-01950: The user has insufficient quota on tablespace](oracle/ora-01950.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01950/) |
 | [ORA-02000: missing keyword (THEN, ON or USING, AS)](oracle/ora-02000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02000/) |
@@ -291,7 +292,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (91)
+## MySQL (92)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -338,6 +339,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1172 (42000): Result consisted of more than one row](mysql/mysql-1172.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1172/) |
 | [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
 | [MySQL ERROR 1176 (42000): Key 'idx_cust' doesn't exist in table 'orders'](mysql/mysql-1176.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1176/) |
+| [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
 | [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
 | [MySQL ERROR 1213 (40001): Deadlock found when trying to get lock; try restarting transaction](mysql/mysql-1213.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1213/) |
 | [MySQL ERROR 1222 (21000): The used SELECT statements have a different number of columns](mysql/mysql-1222.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1222/) |
