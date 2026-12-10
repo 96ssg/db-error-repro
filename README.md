@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **362 database errors** (1392 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **362 database errors** (1393 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -28,7 +28,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
 | [ORA-00913: too many values](oracle/ora-00913.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
 | [ORA-00917: missing comma](oracle/ora-00917.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00917/) |
-| [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
+| [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
 | [ORA-00922: missing or invalid option](oracle/ora-00922.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00922/) |
 | [ORA-00923: FROM keyword not found where expected](oracle/ora-00923.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00923/) |
