@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **362 database errors** (1395 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **365 database errors** (1402 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (175)
+## Oracle Database (176)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -191,8 +191,9 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
+| [ORA-63801: each tuple should have same number of elements in a Table Value Constructor](oracle/ora-63801.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63801/) |
 
-## PostgreSQL (95)
+## PostgreSQL (96)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -211,6 +212,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
+| [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
@@ -292,7 +294,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (92)
+## MySQL (93)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -358,6 +360,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
+| [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
