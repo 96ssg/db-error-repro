@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **365 database errors** (1402 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **367 database errors** (1406 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (176)
+## Oracle Database (178)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -192,6 +192,8 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 | [ORA-63801: each tuple should have same number of elements in a Table Value Constructor](oracle/ora-63801.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63801/) |
+| [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
+| [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
 ## PostgreSQL (96)
 
