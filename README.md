@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **367 database errors** (1427 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **370 database errors** (1434 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (178)
+## Oracle Database (180)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -129,7 +129,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
-| [ORA-02290: check constraint violated](oracle/ora-02290.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
+| [ORA-02290: check constraint violated](oracle/ora-02290.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
 | [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
@@ -190,12 +190,14 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
+| [ORA-56907: Q1: Duplicate column names are generated due to pivot values being too long or due to the absence of unique and short aliases](oracle/ora-56907.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-56907/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 | [ORA-63801: each tuple should have same number of elements in a Table Value Constructor](oracle/ora-63801.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63801/) |
+| [ORA-63803: columns must be specified with With Clause](oracle/ora-63803.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63803/) |
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (96)
+## PostgreSQL (97)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -212,6 +214,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2200H: nextval: reached maximum value of sequence](postgresql/pg-2200h.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2200h/) |
 | [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
+| [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
