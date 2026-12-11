@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **372 database errors** (1443 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **372 database errors** (1444 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -174,7 +174,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-12262: Cannot connect to database. Could not resolve hostname](oracle/ora-12262.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-12262/) |
 | [ORA-12545: Connect failed because target host or object does not exist](oracle/ora-12545.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12545/) |
 | [ORA-12704: character set mismatch](oracle/ora-12704.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-12704/) |
-| [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
+| [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
 | [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
 | [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
