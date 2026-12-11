@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **367 database errors** (1413 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **367 database errors** (1414 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -58,7 +58,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
-| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
+| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01403: no data found](oracle/ora-01403.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
