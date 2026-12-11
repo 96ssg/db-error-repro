@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **372 database errors** (1446 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **372 database errors** (1447 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -40,7 +40,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
 | [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
-| [ORA-00947: not enough values](oracle/ora-00947.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
+| [ORA-00947: not enough values](oracle/ora-00947.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
 | [ORA-00959: tablespace 'ERP_DATA' does not exist](oracle/ora-00959.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00959/) |
