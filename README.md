@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **372 database errors** (1444 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **372 database errors** (1445 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -132,7 +132,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
 | [ORA-02290: check constraint violated](oracle/ora-02290.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
 | [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
-| [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
+| [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
 | [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
