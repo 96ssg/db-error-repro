@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **372 database errors** (1464 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **375 database errors** (1473 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (181)
+## Oracle Database (182)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -21,6 +21,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
 | [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
+| [ORA-00903: invalid table name](oracle/ora-00903.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00903/) |
 | [ORA-00904: invalid identifier](oracle/ora-00904.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
 | [ORA-00905: missing keyword](oracle/ora-00905.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00905/) |
 | [ORA-00907: missing right parenthesis](oracle/ora-00907.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00907/) |
@@ -39,7 +40,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
-| [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
+| [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
 | [ORA-00947: not enough values](oracle/ora-00947.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
@@ -198,7 +199,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (97)
+## PostgreSQL (98)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -218,6 +219,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
+| [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
@@ -300,7 +302,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (94)
+## MySQL (95)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -337,6 +339,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1114 (HY000): The table 'sess_cache' is full](mysql/mysql-1114.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1114/) |
 | [MySQL ERROR 1118 (42000): Row size too large](mysql/mysql-1118.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1118/) |
 | [MySQL ERROR 1136 (21S01): Column count doesn't match value count at row 1](mysql/mysql-1136.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1136/) |
+| [MySQL ERROR 1137 (HY000): Can't reopen table](mysql/mysql-1137.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1137/) |
 | [MySQL ERROR 1138 (22004): Invalid use of NULL value](mysql/mysql-1138.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1138/) |
 | [MySQL ERROR 1140 (42000): In aggregated query without GROUP BY, expression contains nonaggregated column](mysql/mysql-1140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1140/) |
 | [MySQL ERROR 1142 (42000): command denied to user for table](mysql/mysql-1142.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1142/) |
