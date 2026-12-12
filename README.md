@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **372 database errors** (1453 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **372 database errors** (1454 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -154,7 +154,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-04082: NEW or OLD references not allowed in table level triggers](oracle/ora-04082.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04082/) |
 | [ORA-04084: cannot change NEW values for this trigger type](oracle/ora-04084.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04084/) |
 | [ORA-04088: error during execution of trigger](oracle/ora-04088.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04088/) |
-| [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
+| [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
 | [ORA-04092: cannot COMMIT in a trigger](oracle/ora-04092.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04092/) |
 | [ORA-04095: trigger already exists on another table, cannot replace it](oracle/ora-04095.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04095/) |
 | [ORA-04098: trigger is invalid and failed re-validation](oracle/ora-04098.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-04098/) |
