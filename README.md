@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **375 database errors** (1473 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **377 database errors** (1478 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (182)
+## Oracle Database (183)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -24,6 +24,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00903: invalid table name](oracle/ora-00903.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00903/) |
 | [ORA-00904: invalid identifier](oracle/ora-00904.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
 | [ORA-00905: missing keyword](oracle/ora-00905.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00905/) |
+| [ORA-00906: missing left parenthesis](oracle/ora-00906.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00906/) |
 | [ORA-00907: missing right parenthesis](oracle/ora-00907.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00907/) |
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
@@ -199,7 +200,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (98)
+## PostgreSQL (99)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -207,6 +208,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 08P01: bind message supplies 1 parameters, but prepared statement "" requires 0](postgresql/pg-08p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-08p01/) |
 | [PostgreSQL error 0A000: feature not supported](postgresql/pg-0a000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-0a000/) |
 | [PostgreSQL 0LP01: role is a member of role](postgresql/pg-0lp01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-0lp01/) |
+| [PostgreSQL 20000: case not found](postgresql/pg-20000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-20000/) |
 | [PostgreSQL error 21000: more than one row returned by a subquery used as an expression](postgresql/pg-21000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-21000/) |
 | [PostgreSQL error 22001: value too long for type character varying](postgresql/pg-22001.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-22001/) |
 | [PostgreSQL 22003: numeric field overflow](postgresql/pg-22003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-22003/) |
