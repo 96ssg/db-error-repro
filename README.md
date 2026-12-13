@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **377 database errors** (1501 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **380 database errors** (1508 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (183)
+## Oracle Database (184)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -120,6 +120,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
 | [ORA-01920: user name 'APP_USER' conflicts with another user or role name](oracle/ora-01920.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01920/) |
+| [ORA-01922: CASCADE must be specified to drop 'APP_OWNER'](oracle/ora-01922.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01922/) |
 | [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
 | [ORA-01950: The user has insufficient quota on tablespace](oracle/ora-01950.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01950/) |
 | [ORA-02000: missing keyword (THEN, ON or USING, AS)](oracle/ora-02000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02000/) |
@@ -200,7 +201,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (99)
+## PostgreSQL (100)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -291,6 +292,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 53300: too many connections for role](postgresql/pg-53300.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53300/) |
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
 | [PostgreSQL 54001: stack depth limit exceeded](postgresql/pg-54001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54001/) |
+| [PostgreSQL 54011: tables can have at most 1600 columns](postgresql/pg-54011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54011/) |
 | [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
 | [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
 | [PostgreSQL 55P02: parameter "shared_buffers" cannot be changed without restarting the server](postgresql/pg-55p02.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p02/) |
@@ -304,7 +306,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (95)
+## MySQL (96)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -363,6 +365,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1241 (21000): Operand should contain 1 column(s)](mysql/mysql-1241.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1241/) |
 | [MySQL ERROR 1242 (21000): Subquery returns more than 1 row](mysql/mysql-1242.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1242/) |
 | [MySQL ERROR 1248 (42000): Every derived table must have its own alias](mysql/mysql-1248.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1248/) |
+| [MySQL ERROR 1253 (42000): COLLATION is not valid for CHARACTER SET](mysql/mysql-1253.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1253/) |
 | [MySQL ERROR 1264 (22003): Out of range value for column](mysql/mysql-1264.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1264/) |
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
 | [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
