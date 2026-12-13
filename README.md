@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **377 database errors** (1499 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **377 database errors** (1501 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -191,7 +191,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
-| [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
+| [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-56907: Q1: Duplicate column names are generated due to pivot values being too long or due to the absence of unique and short aliases](oracle/ora-56907.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-56907/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
