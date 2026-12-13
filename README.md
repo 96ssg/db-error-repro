@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **380 database errors** (1508 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **382 database errors** (1513 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (184)
+## Oracle Database (185)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -49,12 +49,13 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
 | [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
 | [ORA-00980: synonym translation is no longer valid](oracle/ora-00980.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00980/) |
-| [ORA-00984: column not allowed here](oracle/ora-00984.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-00984/) |
+| [ORA-00984: column not allowed here](oracle/ora-00984.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00984/) |
 | [ORA-00990: missing or invalid privilege](oracle/ora-00990.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00990/) |
 | [ORA-00997: illegal use of LONG datatype](oracle/ora-00997.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00997/) |
 | [ORA-01000: maximum open cursors for session exceeded](oracle/ora-01000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01000/) |
 | [ORA-01002: fetch out of sequence](oracle/ora-01002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01002/) |
 | [ORA-01006: Bind variable does not exist](oracle/ora-01006.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01006/) |
+| [ORA-01007: variable not in select list](oracle/ora-01007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01007/) |
 | [ORA-01008: not all variables bound](oracle/ora-01008.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
 | [ORA-01017: invalid credential or not authorized; logon denied](oracle/ora-01017.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01017/) |
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
@@ -201,7 +202,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (100)
+## PostgreSQL (101)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -224,6 +225,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
+| [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
