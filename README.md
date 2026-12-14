@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **382 database errors** (1526 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **385 database errors** (1532 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (185)
+## Oracle Database (186)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -97,6 +97,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01720: grant option does not exist](oracle/ora-01720.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01720/) |
 | [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
+| [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
@@ -202,7 +203,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (101)
+## PostgreSQL (102)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -234,6 +235,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
 | [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
 | [PostgreSQL 23P01: conflicting key value violates exclusion constraint "bookings_during_excl"](postgresql/pg-23p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-23p01/) |
+| [PostgreSQL 24000: cursor "c" is not positioned on a row](postgresql/pg-24000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-24000/) |
 | [PostgreSQL error 25001: active SQL transaction (cannot run inside a transaction block)](postgresql/pg-25001.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-25001/) |
 | [PostgreSQL 25006: cannot execute UPDATE in a read-only transaction](postgresql/pg-25006.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25006/) |
 | [PostgreSQL error 25P01: can only be used in transaction blocks](postgresql/pg-25p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25p01/) |
@@ -308,7 +310,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (96)
+## MySQL (97)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -354,6 +356,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_packet' bytes](mysql/mysql-1153.md) | 1 | [site](https://errorfixlab.96ssg.com/en/mysql-1153/) |
 | [MySQL ERROR 1166 (42000): Incorrect column name](mysql/mysql-1166.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1166/) |
 | [MySQL ERROR 1170 (42000): BLOB/TEXT column used in key specification without a key length](mysql/mysql-1170.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1170/) |
+| [MySQL ERROR 1171 (42000): All parts of a PRIMARY KEY must be NOT NULL](mysql/mysql-1171.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1171/) |
 | [MySQL ERROR 1172 (42000): Result consisted of more than one row](mysql/mysql-1172.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1172/) |
 | [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
 | [MySQL ERROR 1176 (42000): Key 'idx_cust' doesn't exist in table 'orders'](mysql/mysql-1176.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1176/) |
