@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **385 database errors** (1532 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **387 database errors** (1537 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (186)
+## Oracle Database (187)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -82,6 +82,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01451: column to be modified to NULL cannot be modified to NULL](oracle/ora-01451.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01451/) |
 | [ORA-01452: cannot CREATE UNIQUE INDEX; duplicate keys found](oracle/ora-01452.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01452/) |
 | [ORA-01465: invalid hex number](oracle/ora-01465.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01465/) |
+| [ORA-01466: unable to read data - table definition has changed](oracle/ora-01466.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01466/) |
 | [ORA-01471: cannot create a synonym with same name as object](oracle/ora-01471.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01471/) |
 | [ORA-01476: divisor is equal to zero](oracle/ora-01476.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01476/) |
 | [ORA-01481: invalid number format model](oracle/ora-01481.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01481/) |
@@ -172,7 +173,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06531: Reference to uninitialized collection](oracle/ora-06531.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06531/) |
 | [ORA-06532: subscript outside of limit](oracle/ora-06532.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06532/) |
 | [ORA-06533: Subscript beyond count](oracle/ora-06533.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06533/) |
-| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
+| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
 | [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
 | [ORA-12154: Cannot connect to database. Cannot find alias](oracle/ora-12154.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12154/) |
@@ -203,7 +204,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (102)
+## PostgreSQL (103)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -297,6 +298,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
 | [PostgreSQL 54001: stack depth limit exceeded](postgresql/pg-54001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54001/) |
 | [PostgreSQL 54011: tables can have at most 1600 columns](postgresql/pg-54011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54011/) |
+| [PostgreSQL 54023: cannot pass more than 100 arguments to a function](postgresql/pg-54023.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54023/) |
 | [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
 | [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
 | [PostgreSQL 55P02: parameter "shared_buffers" cannot be changed without restarting the server](postgresql/pg-55p02.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p02/) |
