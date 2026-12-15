@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **387 database errors** (1558 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **390 database errors** (1565 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (187)
+## Oracle Database (188)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -108,6 +108,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01790: expression must have same datatype as corresponding expression](oracle/ora-01790.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01790/) |
 | [ORA-01791: not a SELECTed expression](oracle/ora-01791.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01791/) |
 | [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
+| [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
 | [ORA-01810: format code appears twice](oracle/ora-01810.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01810/) |
 | [ORA-01821: date format not recognized](oracle/ora-01821.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01821/) |
 | [ORA-01830: date format picture ends before converting entire input string](oracle/ora-01830.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01830/) |
@@ -204,7 +205,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (103)
+## PostgreSQL (104)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -223,6 +224,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
+| [PostgreSQL 2201X: OFFSET must not be negative](postgresql/pg-2201x.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201x/) |
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
@@ -312,7 +314,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (97)
+## MySQL (98)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -405,6 +407,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1822 (HY000): Failed to add the foreign key constraint. Missing index](mysql/mysql-1822.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1822/) |
 | [MySQL ERROR 1824 (HY000): Failed to open the referenced table](mysql/mysql-1824.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1824/) |
 | [MySQL ERROR 3024 (HY000): Query execution was interrupted, maximum statement execution time exceeded](mysql/mysql-3024.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3024/) |
+| [MySQL ERROR 3065 (HY000): Expression of ORDER BY clause is not in SELECT list; incompatible with DISTINCT](mysql/mysql-3065.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3065/) |
 | [MySQL ERROR 3118 (HY000): Access denied for user 'app_user'@'127.0.0.1'. Account is locked.](mysql/mysql-3118.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3118/) |
 | [MySQL ERROR 3140 (22032): Invalid JSON text in value for column](mysql/mysql-3140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3140/) |
 | [MySQL ERROR 3730 (HY000): Cannot drop table referenced by a foreign key constraint](mysql/mysql-3730.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3730/) |
