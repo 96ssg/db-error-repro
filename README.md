@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **390 database errors** (1565 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **392 database errors** (1571 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (188)
+## Oracle Database (189)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -93,7 +93,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01652: unable to extend (grow) temp segment in tablespace](oracle/ora-01652.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01652/) |
 | [ORA-01653: unable to extend table (tablespace is full)](oracle/ora-01653.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01653/) |
 | [ORA-01654: unable to extend index by N in tablespace](oracle/ora-01654.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01654/) |
-| [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
+| [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
 | [ORA-01659: unable to allocate MINEXTENTS beyond 1 in tablespace](oracle/ora-01659.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01659/) |
 | [ORA-01720: grant option does not exist](oracle/ora-01720.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01720/) |
 | [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
@@ -123,6 +123,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
+| [ORA-01919: Role 'ERP_READ_ROLE' does not exist.](oracle/ora-01919.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01919/) |
 | [ORA-01920: user name 'APP_USER' conflicts with another user or role name](oracle/ora-01920.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01920/) |
 | [ORA-01922: CASCADE must be specified to drop 'APP_OWNER'](oracle/ora-01922.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01922/) |
 | [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
@@ -205,7 +206,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (104)
+## PostgreSQL (105)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -221,6 +222,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22007: invalid input syntax for type date](postgresql/pg-22007.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-22007/) |
 | [PostgreSQL 22008: date/time field value out of range](postgresql/pg-22008.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-22008/) |
 | [PostgreSQL 2200H: nextval: reached maximum value of sequence](postgresql/pg-2200h.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2200h/) |
+| [PostgreSQL 22011: negative substring length not allowed](postgresql/pg-22011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22011/) |
 | [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
