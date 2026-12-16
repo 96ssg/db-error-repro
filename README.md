@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **397 database errors** (1608 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **397 database errors** (1609 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -58,7 +58,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01007: variable not in select list](oracle/ora-01007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01007/) |
 | [ORA-01008: not all variables bound](oracle/ora-01008.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
 | [ORA-01017: invalid credential or not authorized; logon denied](oracle/ora-01017.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01017/) |
-| [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
+| [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
 | [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
