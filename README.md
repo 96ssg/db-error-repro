@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **395 database errors** (1599 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **397 database errors** (1605 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (190)
+## Oracle Database (191)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -63,7 +63,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
 | [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
-| [ORA-01403: no data found](oracle/ora-01403.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
+| [ORA-01403: no data found](oracle/ora-01403.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
@@ -134,6 +134,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02261: The unique or primary key already exists in the table](oracle/ora-02261.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02261/) |
 | [ORA-02264: name already used by an existing constraint](oracle/ora-02264.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02264/) |
 | [ORA-02266: unique/primary keys in table referenced by enabled foreign keys](oracle/ora-02266.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02266/) |
+| [ORA-02267: column type incompatible with referenced column type](oracle/ora-02267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02267/) |
 | [ORA-02270: no matching unique or primary key for this column-list](oracle/ora-02270.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02270/) |
 | [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
@@ -207,7 +208,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (106)
+## PostgreSQL (107)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -234,6 +235,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
+| [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
