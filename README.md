@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **392 database errors** (1592 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **395 database errors** (1599 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (189)
+## Oracle Database (190)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -68,7 +68,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
 | [ORA-01418: specified index does not exist](oracle/ora-01418.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01418/) |
-| [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
+| [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
 | [ORA-01426: numeric overflow](oracle/ora-01426.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01426/) |
 | [ORA-01427: single-row subquery returns more than one row](oracle/ora-01427.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01427/) |
 | [ORA-01428: argument is out of range](oracle/ora-01428.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01428/) |
@@ -144,6 +144,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
 | [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
+| [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
 | [ORA-02443: Cannot drop constraint - nonexistent constraint](oracle/ora-02443.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02443/) |
 | [ORA-02449: unique/primary keys in table referenced by foreign keys](oracle/ora-02449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02449/) |
 | [ORA-03046: string is not syntactically valid following](oracle/ora-03046.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-03046/) |
@@ -206,7 +207,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (105)
+## PostgreSQL (106)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -225,6 +226,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22011: negative substring length not allowed](postgresql/pg-22011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22011/) |
 | [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
+| [PostgreSQL 2201E: cannot take logarithm of zero](postgresql/pg-2201e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201e/) |
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
 | [PostgreSQL 2201X: OFFSET must not be negative](postgresql/pg-2201x.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201x/) |
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
@@ -316,7 +318,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (98)
+## MySQL (99)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -380,6 +382,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1264 (22003): Out of range value for column](mysql/mysql-1264.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1264/) |
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
 | [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
+| [MySQL ERROR 1270 (HY000): Illegal mix of collations for operation ' IN '](mysql/mysql-1270.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1270/) |
 | [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
