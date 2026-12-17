@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **397 database errors** (1626 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **400 database errors** (1632 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (191)
+## Oracle Database (192)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -67,6 +67,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
+| [ORA-01416: two tables cannot be outer-joined to each other](oracle/ora-01416.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01416/) |
 | [ORA-01418: specified index does not exist](oracle/ora-01418.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01418/) |
 | [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
 | [ORA-01426: numeric overflow](oracle/ora-01426.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01426/) |
@@ -208,7 +209,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (107)
+## PostgreSQL (108)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -282,6 +283,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42846: cannot cast type integer to date](postgresql/pg-42846.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42846/) |
 | [PostgreSQL 42883: operator does not exist / function does not exist](postgresql/pg-42883.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42883/) |
 | [PostgreSQL 428C9: cannot insert a non-DEFAULT value into column](postgresql/pg-428c9.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-428c9/) |
+| [PostgreSQL 42939: role name "pg_report_reader" is reserved](postgresql/pg-42939.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42939/) |
 | [PostgreSQL error 42P01: relation does not exist](postgresql/pg-42p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42p01/) |
 | [PostgreSQL 42P02: there is no parameter $1](postgresql/pg-42p02.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p02/) |
 | [PostgreSQL 42P03: cursor "cur" already exists](postgresql/pg-42p03.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p03/) |
@@ -320,7 +322,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 
-## MySQL (99)
+## MySQL (100)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -392,6 +394,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
 | [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
+| [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
