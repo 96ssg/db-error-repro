@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **400 database errors** (1632 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **402 database errors** (1637 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (192)
+## Oracle Database (193)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -61,7 +61,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
-| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
+| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
 | [ORA-01403: no data found](oracle/ora-01403.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
@@ -172,6 +172,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06502: PL/SQL: value or conversion error](oracle/ora-06502.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-06502/) |
 | [ORA-06503: PL/SQL: function returned without value](oracle/ora-06503.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-06503/) |
 | [ORA-06508: PL/SQL: could not find program unit being called](oracle/ora-06508.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06508/) |
+| [ORA-06510: PL/SQL: unhandled user-defined exception](oracle/ora-06510.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-06510/) |
 | [ORA-06511: PL/SQL: cursor already open](oracle/ora-06511.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06511/) |
 | [ORA-06512: at line](oracle/ora-06512.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06512/) |
 | [ORA-06530: Reference to uninitialized composite](oracle/ora-06530.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-06530/) |
@@ -209,7 +210,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (108)
+## PostgreSQL (109)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -321,6 +322,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
+| [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
 ## MySQL (100)
 
