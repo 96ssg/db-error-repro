@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **402 database errors** (1657 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **405 database errors** (1663 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (193)
+## Oracle Database (194)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -158,6 +158,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-03083: Missing column or expression in the SET clause of an UPDATE statement](oracle/ora-03083.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03083/) |
 | [ORA-03162: must appear in the GROUP BY clause or be used in an aggregate function as 'group_by_position_enabled' is FALSE](oracle/ora-03162.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03162/) |
 | [ORA-04043: object does not exist](oracle/ora-04043.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
+| [ORA-04045: errors during recompilation or revalidation](oracle/ora-04045.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-04045/) |
 | [ORA-04063: package body has errors](oracle/ora-04063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
 | [ORA-04068: existing state of packages has been discarded](oracle/ora-04068.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04068/) |
 | [ORA-04080: trigger 'ORDERS_BIU' does not exist](oracle/ora-04080.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04080/) |
@@ -201,7 +202,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
-| [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
+| [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-56907: Q1: Duplicate column names are generated due to pivot values being too long or due to the absence of unique and short aliases](oracle/ora-56907.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-56907/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
@@ -210,7 +211,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (109)
+## PostgreSQL (110)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -225,6 +226,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22004: query string argument of EXECUTE is null](postgresql/pg-22004.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22004/) |
 | [PostgreSQL 22007: invalid input syntax for type date](postgresql/pg-22007.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-22007/) |
 | [PostgreSQL 22008: date/time field value out of range](postgresql/pg-22008.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-22008/) |
+| [PostgreSQL 22009: time zone displacement out of range](postgresql/pg-22009.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22009/) |
 | [PostgreSQL 2200H: nextval: reached maximum value of sequence](postgresql/pg-2200h.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2200h/) |
 | [PostgreSQL 22011: negative substring length not allowed](postgresql/pg-22011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22011/) |
 | [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
@@ -324,7 +326,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (100)
+## MySQL (101)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -374,6 +376,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1172 (42000): Result consisted of more than one row](mysql/mysql-1172.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1172/) |
 | [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
 | [MySQL ERROR 1176 (42000): Key 'idx_cust' doesn't exist in table 'orders'](mysql/mysql-1176.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1176/) |
+| [MySQL ERROR 1191 (HY000): Can't find FULLTEXT index matching the column list](mysql/mysql-1191.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1191/) |
 | [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
 | [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
 | [MySQL ERROR 1213 (40001): Deadlock found when trying to get lock; try restarting transaction](mysql/mysql-1213.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1213/) |
