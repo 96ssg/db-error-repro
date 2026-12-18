@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **405 database errors** (1663 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **407 database errors** (1669 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (194)
+## Oracle Database (195)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -26,6 +26,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00905: missing keyword](oracle/ora-00905.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00905/) |
 | [ORA-00906: missing left parenthesis](oracle/ora-00906.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00906/) |
 | [ORA-00907: missing right parenthesis](oracle/ora-00907.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00907/) |
+| [ORA-00908: Unexpected token after IS or IS NOT, when expecting a predicate](oracle/ora-00908.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00908/) |
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
 | [ORA-00913: too many values](oracle/ora-00913.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
@@ -180,7 +181,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06531: Reference to uninitialized collection](oracle/ora-06531.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06531/) |
 | [ORA-06532: subscript outside of limit](oracle/ora-06532.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06532/) |
 | [ORA-06533: Subscript beyond count](oracle/ora-06533.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06533/) |
-| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
+| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
 | [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
 | [ORA-12154: Cannot connect to database. Cannot find alias](oracle/ora-12154.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12154/) |
@@ -211,7 +212,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (110)
+## PostgreSQL (111)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -230,6 +231,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2200H: nextval: reached maximum value of sequence](postgresql/pg-2200h.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2200h/) |
 | [PostgreSQL 22011: negative substring length not allowed](postgresql/pg-22011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22011/) |
 | [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
+| [PostgreSQL 22014: argument of ntile must be greater than zero](postgresql/pg-22014.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22014/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
 | [PostgreSQL 2201E: cannot take logarithm of zero](postgresql/pg-2201e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201e/) |
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
