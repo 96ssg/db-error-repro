@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **410 database errors** (1698 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **412 database errors** (1704 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (196)
+## Oracle Database (197)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -38,7 +38,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00927: missing equal sign](oracle/ora-00927.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00927/) |
 | [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
 | [ORA-00934: group function is not allowed here](oracle/ora-00934.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00934/) |
-| [ORA-00936: missing expression](oracle/ora-00936.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
+| [ORA-00936: missing expression](oracle/ora-00936.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
@@ -147,6 +147,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
 | [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
+| [ORA-02299: cannot validate (string.string) - duplicate keys found](oracle/ora-02299.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02299/) |
 | [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
 | [ORA-02443: Cannot drop constraint - nonexistent constraint](oracle/ora-02443.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02443/) |
 | [ORA-02449: unique/primary keys in table referenced by foreign keys](oracle/ora-02449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02449/) |
@@ -213,7 +214,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (112)
+## PostgreSQL (113)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -241,6 +242,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
+| [PostgreSQL 22034: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-22034.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22034/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
 | [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
