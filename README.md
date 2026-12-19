@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **407 database errors** (1691 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **410 database errors** (1698 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (195)
+## Oracle Database (196)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -195,6 +195,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
 | [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
+| [ORA-24247: network access denied by access control list (ACL)](oracle/ora-24247.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-24247/) |
 | [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
@@ -212,7 +213,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (111)
+## PostgreSQL (112)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -242,6 +243,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
+| [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
@@ -328,7 +330,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (101)
+## MySQL (102)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -356,6 +358,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
 | [MySQL ERROR 1071 (42000): Specified key was too long](mysql/mysql-1071.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
 | [MySQL ERROR 1072 (42000): Key column 'customer_id' doesn't exist in table](mysql/mysql-1072.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1072/) |
+| [MySQL ERROR 1074 (42000): Column length too big for column 'body' (max = 16383); use BLOB or TEXT instead](mysql/mysql-1074.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1074/) |
 | [MySQL ERROR 1075 (42000): Incorrect table definition; there can be only one auto column and it must be defined as a key](mysql/mysql-1075.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1075/) |
 | [MySQL ERROR 1091 (42000): Can't DROP 'fax'; check that column/key exists](mysql/mysql-1091.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1091/) |
 | [MySQL ERROR 1093 (HY000): You can't specify target table for update in FROM clause](mysql/mysql-1093.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1093/) |
