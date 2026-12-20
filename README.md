@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **415 database errors** (1731 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **417 database errors** (1736 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (198)
+## Oracle Database (199)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -119,6 +119,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01841: (full) year must be between -4713 and +9999, and not be 0](oracle/ora-01841.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01841/) |
 | [ORA-01843: not a valid month / an invalid month was specified](oracle/ora-01843.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-01843/) |
 | [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
+| [ORA-01849: hour must be between 1 and 12](oracle/ora-01849.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01849/) |
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
@@ -142,7 +143,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
 | [ORA-02290: check constraint violated](oracle/ora-02290.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
-| [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
+| [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
@@ -215,7 +216,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (114)
+## PostgreSQL (115)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -238,6 +239,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22014: argument of ntile must be greater than zero](postgresql/pg-22014.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22014/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
 | [PostgreSQL 2201E: cannot take logarithm of zero](postgresql/pg-2201e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201e/) |
+| [PostgreSQL 2201F: cannot take square root of a negative number](postgresql/pg-2201f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201f/) |
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
 | [PostgreSQL 2201X: OFFSET must not be negative](postgresql/pg-2201x.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201x/) |
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
