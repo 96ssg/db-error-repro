@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **417 database errors** (1759 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **420 database errors** (1765 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (199)
+## Oracle Database (200)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -102,6 +102,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
+| [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
 | [ORA-01775: synonym resolves to itself due to circular translation](oracle/ora-01775.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01775/) |
@@ -216,7 +217,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (115)
+## PostgreSQL (116)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -224,6 +225,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 08P01: bind message supplies 1 parameters, but prepared statement "" requires 0](postgresql/pg-08p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-08p01/) |
 | [PostgreSQL error 0A000: feature not supported](postgresql/pg-0a000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-0a000/) |
 | [PostgreSQL 0LP01: role is a member of role](postgresql/pg-0lp01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-0lp01/) |
+| [PostgreSQL 0Z002: GET STACKED DIAGNOSTICS cannot be used outside an exception handler](postgresql/pg-0z002.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-0z002/) |
 | [PostgreSQL 20000: case not found](postgresql/pg-20000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-20000/) |
 | [PostgreSQL error 21000: more than one row returned by a subquery used as an expression](postgresql/pg-21000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-21000/) |
 | [PostgreSQL 22000: range lower bound must be less than or equal to range upper bound](postgresql/pg-22000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22000/) |
@@ -336,7 +338,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (103)
+## MySQL (104)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -394,6 +396,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1222 (21000): The used SELECT statements have a different number of columns](mysql/mysql-1222.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1222/) |
 | [MySQL ERROR 1226 (42000): User has exceeded the 'max_user_connections' resource](mysql/mysql-1226.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1226/) |
 | [MySQL ERROR 1227 (42000): Access denied; you need (at least one of) the SUPER or SET_ANY_DEFINER privilege(s) for this operation](mysql/mysql-1227.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1227/) |
+| [MySQL ERROR 1229 (HY000): Variable is a GLOBAL variable and should be set with SET GLOBAL](mysql/mysql-1229.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1229/) |
 | [MySQL ERROR 1235 (42000): This version of MySQL doesn't yet support 'LIMIT & IN/ALL/ANY/SOME subquery'](mysql/mysql-1235.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1235/) |
 | [MySQL ERROR 1238 (HY000): Variable 'innodb_log_file_size' is a read only variable](mysql/mysql-1238.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1238/) |
 | [MySQL ERROR 1241 (21000): Operand should contain 1 column(s)](mysql/mysql-1241.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1241/) |
