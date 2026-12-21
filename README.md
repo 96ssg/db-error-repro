@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **420 database errors** (1765 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **422 database errors** (1771 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (200)
+## Oracle Database (201)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -28,8 +28,9 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00907: missing right parenthesis](oracle/ora-00907.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00907/) |
 | [ORA-00908: Unexpected token after IS or IS NOT, when expecting a predicate](oracle/ora-00908.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00908/) |
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
+| [ORA-00910: specified length too long for its datatype](oracle/ora-00910.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00910/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
-| [ORA-00913: too many values](oracle/ora-00913.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
+| [ORA-00913: too many values](oracle/ora-00913.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
 | [ORA-00917: missing comma](oracle/ora-00917.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00917/) |
 | [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
@@ -217,7 +218,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (116)
+## PostgreSQL (117)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -310,6 +311,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P09: table reference is ambiguous](postgresql/pg-42p09.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p09/) |
 | [PostgreSQL error 42P10: there is no unique or exclusion constraint matching the ON CONFLICT specification](postgresql/pg-42p10.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p10/) |
 | [PostgreSQL 42P13: cannot change return type of existing function](postgresql/pg-42p13.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p13/) |
+| [PostgreSQL 42P15: CREATE specifies a schema (public) different from the one being created (sales)](postgresql/pg-42p15.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p15/) |
 | [PostgreSQL 42P16: multiple primary keys for table are not allowed](postgresql/pg-42p16.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p16/) |
 | [PostgreSQL 42P17: functions in index expression must be marked IMMUTABLE](postgresql/pg-42p17.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p17/) |
 | [PostgreSQL 42P18: could not determine data type of parameter $1](postgresql/pg-42p18.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p18/) |
