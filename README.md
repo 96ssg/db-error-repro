@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **422 database errors** (1793 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **425 database errors** (1801 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (201)
+## Oracle Database (202)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -37,6 +37,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00922: missing or invalid option](oracle/ora-00922.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00922/) |
 | [ORA-00923: FROM keyword not found where expected](oracle/ora-00923.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00923/) |
 | [ORA-00927: missing equal sign](oracle/ora-00927.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00927/) |
+| [ORA-00928: SELECT keyword missing](oracle/ora-00928.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00928/) |
 | [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
 | [ORA-00934: group function is not allowed here](oracle/ora-00934.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00934/) |
 | [ORA-00936: missing expression](oracle/ora-00936.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
@@ -218,7 +219,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (117)
+## PostgreSQL (118)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -310,6 +311,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P08: inconsistent types deduced for parameter $1](postgresql/pg-42p08.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p08/) |
 | [PostgreSQL 42P09: table reference is ambiguous](postgresql/pg-42p09.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p09/) |
 | [PostgreSQL error 42P10: there is no unique or exclusion constraint matching the ON CONFLICT specification](postgresql/pg-42p10.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p10/) |
+| [PostgreSQL 42P11: cannot open INSERT query as cursor](postgresql/pg-42p11.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p11/) |
 | [PostgreSQL 42P13: cannot change return type of existing function](postgresql/pg-42p13.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p13/) |
 | [PostgreSQL 42P15: CREATE specifies a schema (public) different from the one being created (sales)](postgresql/pg-42p15.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p15/) |
 | [PostgreSQL 42P16: multiple primary keys for table are not allowed](postgresql/pg-42p16.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p16/) |
@@ -340,7 +342,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (104)
+## MySQL (105)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -418,6 +420,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
 | [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
+| [MySQL ERROR 1365 (22012): Division by 0](mysql/mysql-1365.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1365/) |
 | [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
 | [MySQL ERROR 1406 (22001): Data too long for column](mysql/mysql-1406.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1406/) |
