@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **425 database errors** (1801 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **427 database errors** (1807 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (202)
+## Oracle Database (203)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -30,7 +30,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
 | [ORA-00910: specified length too long for its datatype](oracle/ora-00910.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00910/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
-| [ORA-00913: too many values](oracle/ora-00913.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
+| [ORA-00913: too many values](oracle/ora-00913.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
 | [ORA-00917: missing comma](oracle/ora-00917.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00917/) |
 | [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
@@ -188,6 +188,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06532: subscript outside of limit](oracle/ora-06532.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06532/) |
 | [ORA-06533: Subscript beyond count](oracle/ora-06533.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06533/) |
 | [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
+| [ORA-06592: CASE not found while executing CASE statement](oracle/ora-06592.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06592/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
 | [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
 | [ORA-12154: Cannot connect to database. Cannot find alias](oracle/ora-12154.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12154/) |
@@ -219,7 +220,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (118)
+## PostgreSQL (119)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -249,6 +250,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
+| [PostgreSQL 22026: bit string length 3 does not match type bit(4)](postgresql/pg-22026.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22026/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
 | [PostgreSQL 22034: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-22034.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22034/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
