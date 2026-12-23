@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1877 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1882 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -30,7 +30,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
 | [ORA-00910: specified length too long for its datatype](oracle/ora-00910.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00910/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
-| [ORA-00913: too many values](oracle/ora-00913.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
+| [ORA-00913: too many values](oracle/ora-00913.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
 | [ORA-00917: missing comma](oracle/ora-00917.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00917/) |
 | [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
@@ -66,7 +66,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
 | [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
-| [ORA-01403: no data found](oracle/ora-01403.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
+| [ORA-01403: no data found](oracle/ora-01403.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
