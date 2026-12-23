@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **427 database errors** (1836 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **427 database errors** (1839 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -18,7 +18,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 |---|---|---|
 | [ORA-00001: unique constraint violated](oracle/ora-00001.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-00001/) |
 | [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
-| [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
+| [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
 | [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
 | [ORA-00903: invalid table name](oracle/ora-00903.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00903/) |
@@ -100,7 +100,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
 | [ORA-01659: unable to allocate MINEXTENTS beyond 1 in tablespace](oracle/ora-01659.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01659/) |
 | [ORA-01720: grant option does not exist](oracle/ora-01720.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01720/) |
-| [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
+| [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
