@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1889 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1895 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -125,7 +125,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
 | [ORA-01849: hour must be between 1 and 12](oracle/ora-01849.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01849/) |
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
-| [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
+| [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
 | [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
@@ -189,7 +189,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06531: Reference to uninitialized collection](oracle/ora-06531.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06531/) |
 | [ORA-06532: subscript outside of limit](oracle/ora-06532.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06532/) |
 | [ORA-06533: Subscript beyond count](oracle/ora-06533.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06533/) |
-| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
+| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
 | [ORA-06592: CASE not found while executing CASE statement](oracle/ora-06592.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06592/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
 | [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
