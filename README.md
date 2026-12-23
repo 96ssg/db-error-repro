@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1904 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1911 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -16,7 +16,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 
 | Error | Cause count | Write-up |
 |---|---|---|
-| [ORA-00001: unique constraint violated](oracle/ora-00001.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-00001/) |
+| [ORA-00001: unique constraint violated](oracle/ora-00001.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00001/) |
 | [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
 | [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
 | [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
@@ -74,7 +74,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01418: specified index does not exist](oracle/ora-01418.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01418/) |
 | [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
 | [ORA-01426: numeric overflow](oracle/ora-01426.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01426/) |
-| [ORA-01427: single-row subquery returns more than one row](oracle/ora-01427.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-01427/) |
+| [ORA-01427: single-row subquery returns more than one row](oracle/ora-01427.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01427/) |
 | [ORA-01428: argument is out of range](oracle/ora-01428.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01428/) |
 | [ORA-01430: column being added already exists in table](oracle/ora-01430.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01430/) |
 | [ORA-01436: CONNECT BY loop in user data](oracle/ora-01436.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01436/) |
@@ -166,7 +166,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-03062: missing comma or right parenthesis](oracle/ora-03062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-03062/) |
 | [ORA-03083: Missing column or expression in the SET clause of an UPDATE statement](oracle/ora-03083.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03083/) |
 | [ORA-03162: must appear in the GROUP BY clause or be used in an aggregate function as 'group_by_position_enabled' is FALSE](oracle/ora-03162.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03162/) |
-| [ORA-04043: object does not exist](oracle/ora-04043.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
+| [ORA-04043: object does not exist](oracle/ora-04043.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
 | [ORA-04045: errors during recompilation or revalidation](oracle/ora-04045.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-04045/) |
 | [ORA-04063: package body has errors](oracle/ora-04063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
 | [ORA-04068: existing state of packages has been discarded](oracle/ora-04068.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04068/) |
