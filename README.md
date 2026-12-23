@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **427 database errors** (1839 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **427 database errors** (1842 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -95,7 +95,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01536: space quota exceeded for tablespace](oracle/ora-01536.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01536/) |
 | [ORA-01555: snapshot too old: rollback segment too small](oracle/ora-01555.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01555/) |
 | [ORA-01652: unable to extend (grow) temp segment in tablespace](oracle/ora-01652.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01652/) |
-| [ORA-01653: unable to extend table (tablespace is full)](oracle/ora-01653.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01653/) |
+| [ORA-01653: unable to extend table (tablespace is full)](oracle/ora-01653.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01653/) |
 | [ORA-01654: unable to extend index by N in tablespace](oracle/ora-01654.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01654/) |
 | [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
 | [ORA-01659: unable to allocate MINEXTENTS beyond 1 in tablespace](oracle/ora-01659.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01659/) |
@@ -173,7 +173,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-04082: NEW or OLD references not allowed in table level triggers](oracle/ora-04082.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04082/) |
 | [ORA-04084: cannot change NEW values for this trigger type](oracle/ora-04084.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04084/) |
 | [ORA-04088: error during execution of trigger](oracle/ora-04088.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04088/) |
-| [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
+| [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
 | [ORA-04092: cannot COMMIT in a trigger](oracle/ora-04092.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04092/) |
 | [ORA-04095: trigger already exists on another table, cannot replace it](oracle/ora-04095.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04095/) |
 | [ORA-04098: trigger is invalid and failed re-validation](oracle/ora-04098.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-04098/) |
