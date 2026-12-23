@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1911 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1917 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -59,7 +59,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01002: fetch out of sequence](oracle/ora-01002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01002/) |
 | [ORA-01006: Bind variable does not exist](oracle/ora-01006.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01006/) |
 | [ORA-01007: variable not in select list](oracle/ora-01007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01007/) |
-| [ORA-01008: not all variables bound](oracle/ora-01008.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
+| [ORA-01008: not all variables bound](oracle/ora-01008.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
 | [ORA-01017: invalid credential or not authorized; logon denied](oracle/ora-01017.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01017/) |
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
@@ -72,7 +72,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
 | [ORA-01416: two tables cannot be outer-joined to each other](oracle/ora-01416.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01416/) |
 | [ORA-01418: specified index does not exist](oracle/ora-01418.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01418/) |
-| [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
+| [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
 | [ORA-01426: numeric overflow](oracle/ora-01426.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01426/) |
 | [ORA-01427: single-row subquery returns more than one row](oracle/ora-01427.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01427/) |
 | [ORA-01428: argument is out of range](oracle/ora-01428.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01428/) |
@@ -197,7 +197,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-12262: Cannot connect to database. Could not resolve hostname](oracle/ora-12262.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-12262/) |
 | [ORA-12545: Connect failed because target host or object does not exist](oracle/ora-12545.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12545/) |
 | [ORA-12704: character set mismatch](oracle/ora-12704.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-12704/) |
-| [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
+| [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
 | [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
 | [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
