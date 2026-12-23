@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **427 database errors** (1859 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1877 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (203)
+## Oracle Database (205)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -40,17 +40,17 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00928: SELECT keyword missing](oracle/ora-00928.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00928/) |
 | [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
 | [ORA-00934: group function is not allowed here](oracle/ora-00934.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00934/) |
-| [ORA-00936: missing expression](oracle/ora-00936.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
+| [ORA-00936: missing expression](oracle/ora-00936.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
 | [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
 | [ORA-00947: not enough values](oracle/ora-00947.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
-| [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
+| [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
 | [ORA-00959: tablespace 'ERP_DATA' does not exist](oracle/ora-00959.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00959/) |
 | [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
-| [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
+| [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
 | [ORA-00980: synonym translation is no longer valid](oracle/ora-00980.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00980/) |
 | [ORA-00984: column not allowed here](oracle/ora-00984.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-00984/) |
 | [ORA-00990: missing or invalid privilege](oracle/ora-00990.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00990/) |
@@ -104,6 +104,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
+| [ORA-01735: invalid ALTER TABLE option](oracle/ora-01735.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01735/) |
 | [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
@@ -126,6 +127,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
+| [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
@@ -220,7 +222,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (119)
+## PostgreSQL (121)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -252,6 +254,8 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
 | [PostgreSQL 22026: bit string length 3 does not match type bit(4)](postgresql/pg-22026.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22026/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
+| [PostgreSQL 22030: duplicate JSON object key value: "theme"](postgresql/pg-22030.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22030/) |
+| [PostgreSQL 22033: jsonpath array subscript is out of bounds](postgresql/pg-22033.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22033/) |
 | [PostgreSQL 22034: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-22034.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22034/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
@@ -344,7 +348,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (105)
+## MySQL (106)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -403,6 +407,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1226 (42000): User has exceeded the 'max_user_connections' resource](mysql/mysql-1226.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1226/) |
 | [MySQL ERROR 1227 (42000): Access denied; you need (at least one of) the SUPER or SET_ANY_DEFINER privilege(s) for this operation](mysql/mysql-1227.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1227/) |
 | [MySQL ERROR 1229 (HY000): Variable is a GLOBAL variable and should be set with SET GLOBAL](mysql/mysql-1229.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1229/) |
+| [MySQL ERROR 1231 (42000): Variable 'sql_mode' can't be set to the value of 'NO_AUTO_CREATE_USER'](mysql/mysql-1231.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1231/) |
 | [MySQL ERROR 1235 (42000): This version of MySQL doesn't yet support 'LIMIT & IN/ALL/ANY/SOME subquery'](mysql/mysql-1235.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1235/) |
 | [MySQL ERROR 1238 (HY000): Variable 'innodb_log_file_size' is a read only variable](mysql/mysql-1238.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1238/) |
 | [MySQL ERROR 1241 (21000): Operand should contain 1 column(s)](mysql/mysql-1241.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1241/) |
