@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1895 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1898 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -93,7 +93,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01489: result of string concatenation is too long](oracle/ora-01489.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01489/) |
 | [ORA-01502: index or partition of such index is in unusable state](oracle/ora-01502.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01502/) |
 | [ORA-01536: space quota exceeded for tablespace](oracle/ora-01536.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01536/) |
-| [ORA-01555: snapshot too old: rollback segment too small](oracle/ora-01555.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01555/) |
+| [ORA-01555: snapshot too old: rollback segment too small](oracle/ora-01555.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01555/) |
 | [ORA-01652: unable to extend (grow) temp segment in tablespace](oracle/ora-01652.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01652/) |
 | [ORA-01653: unable to extend table (tablespace is full)](oracle/ora-01653.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01653/) |
 | [ORA-01654: unable to extend index by N in tablespace](oracle/ora-01654.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01654/) |
@@ -148,7 +148,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
 | [ORA-02290: check constraint violated](oracle/ora-02290.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
-| [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
+| [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 27 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
