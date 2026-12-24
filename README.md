@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1948 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1956 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -44,7 +44,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
-| [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
+| [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
 | [ORA-00947: not enough values](oracle/ora-00947.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
@@ -61,7 +61,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01007: variable not in select list](oracle/ora-01007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01007/) |
 | [ORA-01008: not all variables bound](oracle/ora-01008.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
 | [ORA-01017: invalid credential or not authorized; logon denied](oracle/ora-01017.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01017/) |
-| [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
+| [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 27 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
 | [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
