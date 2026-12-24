@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1964 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1972 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -46,7 +46,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
 | [ORA-00942: table or view does not exist](oracle/ora-00942.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-00942/) |
 | [ORA-00947: not enough values](oracle/ora-00947.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00947/) |
-| [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
+| [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
 | [ORA-00959: tablespace 'ERP_DATA' does not exist](oracle/ora-00959.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00959/) |
 | [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
@@ -66,7 +66,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
 | [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
-| [ORA-01403: no data found](oracle/ora-01403.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
+| [ORA-01403: no data found](oracle/ora-01403.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
