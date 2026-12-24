@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2088 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **437 database errors** (2103 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -263,7 +263,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
 | [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
-| [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
+| [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
 | [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
@@ -442,7 +442,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
 | [MySQL ERROR 1449 (HY000): The user specified as a definer does not exist](mysql/mysql-1449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1449/) |
 | [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
-| [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
+| [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
 | [MySQL ERROR 1524 (HY000): Plugin 'mysql_native_password' is not loaded](mysql/mysql-1524.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1524/) |
 | [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
 | [MySQL ERROR 1553 (HY000): Cannot drop index: needed in a foreign key constraint](mysql/mysql-1553.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1553/) |
