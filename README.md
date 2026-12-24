@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2060 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **437 database errors** (2073 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -266,7 +266,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
-| [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 7 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
+| [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
 | [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
 | [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
 | [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
@@ -373,7 +373,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
 | [MySQL ERROR 1062 (23000): Duplicate entry for key](mysql/mysql-1062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1062/) |
 | [MySQL ERROR 1063 (42000): Incorrect column specifier for column 'order_no'](mysql/mysql-1063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1063/) |
-| [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
+| [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
 | [MySQL ERROR 1066 (42000): Not unique table/alias](mysql/mysql-1066.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1066/) |
 | [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
