@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1988 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1996 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -64,7 +64,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 27 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
-| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
+| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
 | [ORA-01403: no data found](oracle/ora-01403.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
@@ -189,7 +189,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06531: Reference to uninitialized collection](oracle/ora-06531.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06531/) |
 | [ORA-06532: subscript outside of limit](oracle/ora-06532.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06532/) |
 | [ORA-06533: Subscript beyond count](oracle/ora-06533.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06533/) |
-| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
+| [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
 | [ORA-06592: CASE not found while executing CASE statement](oracle/ora-06592.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06592/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
 | [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
