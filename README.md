@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (2004 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **435 database errors** (2015 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (205)
+## Oracle Database (206)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -22,7 +22,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
 | [ORA-00903: invalid table name](oracle/ora-00903.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00903/) |
-| [ORA-00904: invalid identifier](oracle/ora-00904.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
+| [ORA-00904: invalid identifier](oracle/ora-00904.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-00904/) |
 | [ORA-00905: missing keyword](oracle/ora-00905.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00905/) |
 | [ORA-00906: missing left parenthesis](oracle/ora-00906.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00906/) |
 | [ORA-00907: missing right parenthesis](oracle/ora-00907.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00907/) |
@@ -127,6 +127,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
+| [ORA-01873: the leading precision of the interval is too small](oracle/ora-01873.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01873/) |
 | [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
@@ -222,7 +223,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (121)
+## PostgreSQL (122)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -255,6 +256,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22026: bit string length 3 does not match type bit(4)](postgresql/pg-22026.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22026/) |
 | [PostgreSQL 2202E: array subscript out of range](postgresql/pg-2202e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2202e/) |
 | [PostgreSQL 22030: duplicate JSON object key value: "theme"](postgresql/pg-22030.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22030/) |
+| [PostgreSQL 22031: datetime format is not recognized](postgresql/pg-22031.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22031/) |
 | [PostgreSQL 22033: jsonpath array subscript is out of bounds](postgresql/pg-22033.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22033/) |
 | [PostgreSQL 22034: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-22034.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22034/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
@@ -348,7 +350,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (106)
+## MySQL (107)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -432,6 +434,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
 | [MySQL ERROR 1406 (22001): Data too long for column](mysql/mysql-1406.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1406/) |
 | [MySQL ERROR 1410 (42000): You are not allowed to create a user with GRANT](mysql/mysql-1410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1410/) |
+| [MySQL ERROR 1411 (HY000): Incorrect datetime value for function str_to_date](mysql/mysql-1411.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1411/) |
 | [MySQL ERROR 1418 (HY000): This function has none of DETERMINISTIC, NO SQL, or READS SQL DATA in its declaration and binary logging is enabled](mysql/mysql-1418.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1418/) |
 | [MySQL ERROR 1419 (HY000): You do not have the SUPER privilege and binary logging is enabled](mysql/mysql-1419.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1419/) |
 | [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
