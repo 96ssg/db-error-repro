@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1917 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1920 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -17,7 +17,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | Error | Cause count | Write-up |
 |---|---|---|
 | [ORA-00001: unique constraint violated](oracle/ora-00001.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-00001/) |
-| [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
+| [ORA-00054: resource busy and acquire with NOWAIT specified or timeout expired](oracle/ora-00054.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-00054/) |
 | [ORA-00060: deadlock detected while waiting for resource](oracle/ora-00060.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-00060/) |
 | [ORA-00900: invalid SQL statement](oracle/ora-00900.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-00900/) |
 | [ORA-00902: invalid datatype](oracle/ora-00902.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00902/) |
@@ -64,7 +64,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
 | [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
-| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 20 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
+| [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
 | [ORA-01403: no data found](oracle/ora-01403.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-01403/) |
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
