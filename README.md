@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **432 database errors** (1937 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **432 database errors** (1943 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -100,7 +100,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01658: unable to create INITIAL extent for table in tablespace](oracle/ora-01658.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01658/) |
 | [ORA-01659: unable to allocate MINEXTENTS beyond 1 in tablespace](oracle/ora-01659.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01659/) |
 | [ORA-01720: grant option does not exist](oracle/ora-01720.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01720/) |
-| [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
+| [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
@@ -210,7 +210,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
 | [ORA-28007: The password cannot be reused](oracle/ora-28007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28007/) |
 | [ORA-29913: error while processing ODCIEXTTABLEOPEN routine](oracle/ora-29913.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29913/) |
-| [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
+| [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
