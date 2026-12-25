@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2295 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **440 database errors** (2307 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (207)
+## Oracle Database (208)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -40,7 +40,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00928: SELECT keyword missing](oracle/ora-00928.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00928/) |
 | [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
 | [ORA-00934: group function is not allowed here](oracle/ora-00934.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00934/) |
-| [ORA-00936: missing expression](oracle/ora-00936.md) | 27 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
+| [ORA-00936: missing expression](oracle/ora-00936.md) | 31 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
 | [ORA-00938: not enough arguments for function](oracle/ora-00938.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00938/) |
 | [ORA-00939: too many arguments for function](oracle/ora-00939.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00939/) |
@@ -210,6 +210,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
 | [ORA-28007: The password cannot be reused](oracle/ora-28007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28007/) |
+| [ORA-29280: invalid directory object](oracle/ora-29280.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29280/) |
 | [ORA-29913: error while processing ODCIEXTTABLEOPEN routine](oracle/ora-29913.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-29913/) |
 | [ORA-30483: window functions are not allowed here](oracle/ora-30483.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-30483/) |
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
@@ -224,7 +225,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (122)
+## PostgreSQL (123)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -261,6 +262,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22033: jsonpath array subscript is out of bounds](postgresql/pg-22033.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22033/) |
 | [PostgreSQL 22034: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-22034.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22034/) |
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
+| [PostgreSQL 22039: jsonpath wildcard array accessor can only be applied to an array](postgresql/pg-22039.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22039/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
 | [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
@@ -351,7 +353,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (108)
+## MySQL (109)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -433,6 +435,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 16 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1365 (22012): Division by 0](mysql/mysql-1365.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1365/) |
 | [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
+| [MySQL ERROR 1370 (42000): execute command denied to user for routine](mysql/mysql-1370.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1370/) |
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
 | [MySQL ERROR 1406 (22001): Data too long for column](mysql/mysql-1406.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1406/) |
 | [MySQL ERROR 1410 (42000): You are not allowed to create a user with GRANT](mysql/mysql-1410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1410/) |
