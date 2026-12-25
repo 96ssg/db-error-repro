@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2103 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **437 database errors** (2122 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -236,7 +236,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 20000: case not found](postgresql/pg-20000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-20000/) |
 | [PostgreSQL error 21000: more than one row returned by a subquery used as an expression](postgresql/pg-21000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-21000/) |
 | [PostgreSQL 22000: range lower bound must be less than or equal to range upper bound](postgresql/pg-22000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22000/) |
-| [PostgreSQL error 22001: value too long for type character varying](postgresql/pg-22001.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-22001/) |
+| [PostgreSQL error 22001: value too long for type character varying](postgresql/pg-22001.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-22001/) |
 | [PostgreSQL 22003: numeric field overflow](postgresql/pg-22003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-22003/) |
 | [PostgreSQL 22004: query string argument of EXECUTE is null](postgresql/pg-22004.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22004/) |
 | [PostgreSQL 22007: invalid input syntax for type date](postgresql/pg-22007.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-22007/) |
@@ -367,7 +367,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1051 (42S02): Unknown table](mysql/mysql-1051.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1051/) |
 | [MySQL ERROR 1052 (23000): Column 'id' in field list is ambiguous](mysql/mysql-1052.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1052/) |
 | [MySQL ERROR 1054 (42S22): Unknown column](mysql/mysql-1054.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1054/) |
-| [MySQL ERROR 1055 (42000): Expression is not in GROUP BY clause and contains nonaggregated column](mysql/mysql-1055.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1055/) |
+| [MySQL ERROR 1055 (42000): Expression is not in GROUP BY clause and contains nonaggregated column](mysql/mysql-1055.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1055/) |
 | [MySQL ERROR 1059 (42000): Identifier name is too long](mysql/mysql-1059.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1059/) |
 | [MySQL ERROR 1060 (42S21): Duplicate column name 'phone'](mysql/mysql-1060.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1060/) |
 | [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
