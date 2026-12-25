@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2163 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **437 database errors** (2178 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -266,7 +266,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
-| [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
+| [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 22 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
 | [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
 | [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
 | [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
@@ -359,7 +359,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1008 (HY000): Can't drop database; database doesn't exist](mysql/mysql-1008.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1008/) |
 | [MySQL ERROR 1040 (08004): Too many connections](mysql/mysql-1040.md) | 1 | [site](https://errorfixlab.96ssg.com/en/mysql-1040/) |
 | [MySQL ERROR 1044 (42000): Access denied for user 'lab_b'@'%' to database 'shop'](mysql/mysql-1044.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1044/) |
-| [MySQL ERROR 1045 (28000): Access denied for user 'app_user'@'127.0.0.1' (using password: YES)](mysql/mysql-1045.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1045/) |
+| [MySQL ERROR 1045 (28000): Access denied for user 'app_user'@'127.0.0.1' (using password: YES)](mysql/mysql-1045.md) | 18 | [site](https://errorfixlab.96ssg.com/en/mysql-1045/) |
 | [MySQL ERROR 1046 (3D000): No database selected](mysql/mysql-1046.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1046/) |
 | [MySQL ERROR 1048 (23000): Column cannot be null](mysql/mysql-1048.md) | 16 | [site](https://errorfixlab.96ssg.com/en/mysql-1048/) |
 | [MySQL ERROR 1049 (42000): Unknown database](mysql/mysql-1049.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1049/) |
