@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2143 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **437 database errors** (2163 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -267,7 +267,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
 | [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
-| [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 6 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
+| [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
 | [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
 | [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
 | [PostgreSQL 23P01: conflicting key value violates exclusion constraint "bookings_during_excl"](postgresql/pg-23p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-23p01/) |
@@ -430,7 +430,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
 | [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
 | [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
-| [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
+| [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 16 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1365 (22012): Division by 0](mysql/mysql-1365.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1365/) |
 | [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
