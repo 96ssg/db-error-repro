@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **437 database errors** (2178 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **437 database errors** (2198 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -263,7 +263,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
 | [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
-| [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
+| [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
 | [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 22 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
@@ -373,7 +373,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
 | [MySQL ERROR 1062 (23000): Duplicate entry for key](mysql/mysql-1062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1062/) |
 | [MySQL ERROR 1063 (42000): Incorrect column specifier for column 'order_no'](mysql/mysql-1063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1063/) |
-| [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
+| [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 23 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
 | [MySQL ERROR 1066 (42000): Not unique table/alias](mysql/mysql-1066.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1066/) |
 | [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
