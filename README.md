@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **440 database errors** (2307 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **442 database errors** (2324 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (208)
+## Oracle Database (209)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -146,6 +146,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02267: column type incompatible with referenced column type](oracle/ora-02267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02267/) |
 | [ORA-02270: no matching unique or primary key for this column-list](oracle/ora-02270.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02270/) |
 | [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
+| [ORA-02275: such a referential constraint already exists in the table](oracle/ora-02275.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02275/) |
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
 | [ORA-02290: check constraint violated](oracle/ora-02290.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-02290/) |
@@ -270,7 +271,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 22P05: character with byte sequence has no equivalent in encoding](postgresql/pg-22p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
 | [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 22 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
 | [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
-| [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
+| [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
 | [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
 | [PostgreSQL 23P01: conflicting key value violates exclusion constraint "bookings_during_excl"](postgresql/pg-23p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-23p01/) |
 | [PostgreSQL 24000: cursor "c" is not positioned on a row](postgresql/pg-24000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-24000/) |
@@ -353,7 +354,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (109)
+## MySQL (110)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -427,6 +428,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
 | [MySQL ERROR 1298 (HY000): Unknown or incorrect time zone](mysql/mysql-1298.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1298/) |
+| [MySQL ERROR 1304 (42000): PROCEDURE already exists](mysql/mysql-1304.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1304/) |
 | [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
