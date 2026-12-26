@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **442 database errors** (2409 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **442 database errors** (2421 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -162,13 +162,13 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02449: unique/primary keys in table referenced by foreign keys](oracle/ora-02449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02449/) |
 | [ORA-03046: string is not syntactically valid following](oracle/ora-03046.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-03046/) |
 | [ORA-03047: number is not syntactically valid following ...](oracle/ora-03047.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-03047/) |
-| [ORA-03048: SQL reserved word is not syntactically valid following ...](oracle/ora-03048.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-03048/) |
+| [ORA-03048: SQL reserved word is not syntactically valid following ...](oracle/ora-03048.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-03048/) |
 | [ORA-03049: SQL keyword is not syntactically valid following ...](oracle/ora-03049.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-03049/) |
 | [ORA-03050: invalid identifier: "..." is a reserved word](oracle/ora-03050.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-03050/) |
 | [ORA-03062: missing comma or right parenthesis](oracle/ora-03062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-03062/) |
 | [ORA-03083: Missing column or expression in the SET clause of an UPDATE statement](oracle/ora-03083.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03083/) |
 | [ORA-03162: must appear in the GROUP BY clause or be used in an aggregate function as 'group_by_position_enabled' is FALSE](oracle/ora-03162.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03162/) |
-| [ORA-04043: object does not exist](oracle/ora-04043.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
+| [ORA-04043: object does not exist](oracle/ora-04043.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
 | [ORA-04045: errors during recompilation or revalidation](oracle/ora-04045.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-04045/) |
 | [ORA-04063: package body has errors](oracle/ora-04063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
 | [ORA-04068: existing state of packages has been discarded](oracle/ora-04068.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04068/) |
