@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **442 database errors** (2531 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **442 database errors** (2551 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -35,7 +35,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
 | [ORA-00922: missing or invalid option](oracle/ora-00922.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00922/) |
-| [ORA-00923: FROM keyword not found where expected](oracle/ora-00923.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00923/) |
+| [ORA-00923: FROM keyword not found where expected](oracle/ora-00923.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-00923/) |
 | [ORA-00927: missing equal sign](oracle/ora-00927.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00927/) |
 | [ORA-00928: SELECT keyword missing](oracle/ora-00928.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00928/) |
 | [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
