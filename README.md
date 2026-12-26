@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **442 database errors** (2603 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **442 database errors** (2618 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -135,7 +135,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01919: Role 'ERP_READ_ROLE' does not exist.](oracle/ora-01919.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01919/) |
 | [ORA-01920: user name 'APP_USER' conflicts with another user or role name](oracle/ora-01920.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01920/) |
 | [ORA-01922: CASCADE must be specified to drop 'APP_OWNER'](oracle/ora-01922.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01922/) |
-| [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
+| [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
 | [ORA-01950: The user has insufficient quota on tablespace](oracle/ora-01950.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01950/) |
 | [ORA-02000: missing keyword (THEN, END, ON or USING, JOIN, AS, ROWS)](oracle/ora-02000.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-02000/) |
 | [ORA-02019: connection description for remote database not found](oracle/ora-02019.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02019/) |
