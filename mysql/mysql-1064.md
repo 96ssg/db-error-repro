@@ -2,7 +2,7 @@
 
 MySQL could not parse the statement; the text after near '…' is where parsing stopped.
 
-Verified on **MySQL 8.4.13** (`mysql:8.4`) · 2026-12-25
+Verified on **MySQL 8.4.13** (`mysql:8.4`) · 2026-12-26
 
 Full write-up with explanations and FAQ: [English](https://errorfixlab.96ssg.com/en/mysql-1064/) · [한국어](https://errorfixlab.96ssg.com/ko/mysql-1064/) · [日本語](https://errorfixlab.96ssg.com/ja/mysql-1064/)
 
@@ -16,21 +16,31 @@ Full write-up with explanations and FAQ: [English](https://errorfixlab.96ssg.com
 6. [Hyphen in a database or table name (my-shop)](#6-hyphen-in-name)
 7. [IN () with an empty list built by the application](#7-empty-in-list)
 8. [ALTER TABLE ... ADD COLUMN IF NOT EXISTS (MariaDB syntax)](#8-add-column-if-not-exists)
-9. [CREATE PROCEDURE without DELIMITER (semicolons inside BEGIN ... END)](#9-procedure-without-delimiter)
-10. [IF ... THEN run outside a stored procedure](#10-if-outside-procedure)
-11. [GRANT ... IDENTIFIED BY on MySQL 8 (the 5.7 way to create a user)](#11-grant-identified-by)
-12. [SET PASSWORD ... = PASSWORD('...') on MySQL 8](#12-password-function-removed)
-13. [Table name wrapped in single quotes ('order')](#13-quoted-table-name)
-14. [UPDATE ... SET ... FROM (PostgreSQL / SQL Server syntax)](#14-update-from-join)
-15. [DELETE FROM ... JOIN without naming the table to delete from](#15-delete-join-without-target)
-16. [A calculation in LIMIT or OFFSET (pagination)](#16-limit-expression)
-17. [DEFAULT UUID() without parentheses](#17-default-uuid-without-parentheses)
-18. [Table name passed as a ? placeholder](#18-table-name-placeholder)
-19. [SQL Server syntax (TOP) in MySQL](#19-other-dbms-syntax)
-20. [FULL OUTER JOIN, which MySQL does not have](#20-full-outer-join)
-21. [SHOW MASTER STATUS on MySQL 8.4 (removed command)](#21-show-master-status-84)
-22. [Comment written as --text without a space](#22-dash-comment-without-space)
-23. [Invisible non-breaking space copied from a web page or chat](#23-non-breaking-space)
+9. [CREATE INDEX IF NOT EXISTS (not in MySQL 8.4)](#9-create-index-if-not-exists)
+10. [Dropping two columns with one DROP COLUMN](#10-drop-two-columns-one-drop)
+11. [COMMENT ON COLUMN (Oracle/PostgreSQL syntax)](#11-comment-on-column)
+12. [CREATE PROCEDURE without DELIMITER (semicolons inside BEGIN ... END)](#12-procedure-without-delimiter)
+13. [IF ... THEN run outside a stored procedure](#13-if-outside-procedure)
+14. [GRANT ... IDENTIFIED BY on MySQL 8 (the 5.7 way to create a user)](#14-grant-identified-by)
+15. [TYPE=InnoDB from an old tutorial or dump](#15-type-innodb-old-syntax)
+16. [SET PASSWORD ... = PASSWORD('...') on MySQL 8](#16-password-function-removed)
+17. [Table name wrapped in single quotes ('order')](#17-quoted-table-name)
+18. [Table name in double quotes ("orders")](#18-double-quoted-table-name)
+19. [UPDATE ... SET ... FROM (PostgreSQL / SQL Server syntax)](#19-update-from-join)
+20. [PostgreSQL upsert ON CONFLICT ... DO UPDATE](#20-on-conflict-upsert)
+21. [INSERT ... RETURNING id](#21-insert-returning)
+22. [DELETE FROM ... JOIN without naming the table to delete from](#22-delete-join-without-target)
+23. [A calculation in LIMIT or OFFSET (pagination)](#23-limit-expression)
+24. [DEFAULT UUID() without parentheses](#24-default-uuid-without-parentheses)
+25. [Table name passed as a ? placeholder](#25-table-name-placeholder)
+26. [SQL Server syntax (TOP) in MySQL](#26-other-dbms-syntax)
+27. [ILIKE for case-insensitive search (PostgreSQL)](#27-ilike-operator)
+28. [CAST(... AS INT)](#28-cast-as-int)
+29. [CAST(... AS VARCHAR(10))](#29-cast-as-varchar)
+30. [FULL OUTER JOIN, which MySQL does not have](#30-full-outer-join)
+31. [SHOW MASTER STATUS on MySQL 8.4 (removed command)](#31-show-master-status-84)
+32. [Comment written as --text without a space](#32-dash-comment-without-space)
+33. [Invisible non-breaking space copied from a web page or chat](#33-non-breaking-space)
 
 ## 1. A reserved word such as rank used as a column name
 <a id="1-reserved-word-column"></a>
@@ -41,7 +51,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · A reserved word such as rank used as a column name
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Reproduce · run as lab_a · expect ERROR 1064
@@ -85,7 +95,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · A comma left before FROM
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -134,7 +144,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · Missing comma between two column definitions
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Reproduce · run as lab_a · expect ERROR 1064
@@ -180,7 +190,7 @@ Query OK, 0 rows affected (0.02 sec)
 | email     | varchar(100) | YES  |     | NULL    |       |
 | joined_on | date         | YES  |     | NULL    |       |
 +-----------+--------------+------+-----+---------+-------+
-4 rows in set (0.00 sec)
+4 rows in set (0.01 sec)
 ```
 
 ## 4. An apostrophe inside a string value (D'Angelo)
@@ -192,7 +202,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · An apostrophe inside a string value (D'Angelo)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -221,14 +231,14 @@ ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that 
 After the fix:
 
 ```
-Query OK, 1 row affected (0.00 sec)
+Query OK, 1 row affected (0.01 sec)
 
 Query OK, 0 rows affected (0.00 sec)
 Statement prepared
 
 Query OK, 0 rows affected (0.00 sec)
 
-Query OK, 1 row affected (0.01 sec)
+Query OK, 1 row affected (0.00 sec)
 
 +----+-----------+
 | id | last_name |
@@ -248,7 +258,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · INSERT ... VALUES with a WHERE clause
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -275,7 +285,7 @@ ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that 
 After the fix:
 
 ```
-Query OK, 1 row affected (0.00 sec)
+Query OK, 1 row affected (0.01 sec)
 Rows matched: 1  Changed: 1  Warnings: 0
 
 +----+------+---------------+
@@ -295,7 +305,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · Hyphen in a database or table name (my-shop)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Reproduce · run as root · expect ERROR 1064
@@ -319,9 +329,9 @@ ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that 
 After the fix:
 
 ```
-Query OK, 1 row affected (0.01 sec)
+Query OK, 1 row affected (0.00 sec)
 
-Query OK, 0 rows affected (0.02 sec)
+Query OK, 0 rows affected (0.01 sec)
 
 +-------------------+
 | Tables_in_my-shop |
@@ -340,7 +350,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · IN () with an empty list built by the application
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -387,7 +397,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · ALTER TABLE ... ADD COLUMN IF NOT EXISTS (MariaDB syntax)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -437,8 +447,155 @@ Query OK, 0 rows affected (0.00 sec)
 3 rows in set (0.00 sec)
 ```
 
-## 9. CREATE PROCEDURE without DELIMITER (semicolons inside BEGIN ... END)
-<a id="9-procedure-without-delimiter"></a>
+## 9. CREATE INDEX IF NOT EXISTS (not in MySQL 8.4)
+<a id="9-create-index-if-not-exists"></a>
+
+The message quotes IF NOT EXISTS ix_users_name ON users (name), so parsing stopped right after CREATE INDEX. MySQL 8.4 has no IF NOT EXISTS for indexes. Migration scripts written for PostgreSQL or MariaDB often include it so they can run twice.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · CREATE INDEX IF NOT EXISTS (not in MySQL 8.4)
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(50), email VARCHAR(100), memo VARCHAR(100));
+INSERT INTO users (name, email) VALUES ('Kim', 'kim@example.com');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+CREATE INDEX IF NOT EXISTS ix_users_name ON users (name);
+
+-- [3] Check the cause · run as lab_a
+SELECT index_name, column_name FROM information_schema.statistics
+WHERE table_schema = DATABASE() AND table_name = 'users';
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+CREATE INDEX ix_users_name ON users (name);
+SELECT index_name, column_name FROM information_schema.statistics
+WHERE table_schema = DATABASE() AND table_name = 'users';
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS ix_users_name ON users (name)' at line 1
+```
+
+After the fix:
+
+```
+Query OK, 0 rows affected (0.02 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
++---------------+-------------+
+| INDEX_NAME    | COLUMN_NAME |
++---------------+-------------+
+| ix_users_name | name        |
+| PRIMARY       | id          |
++---------------+-------------+
+2 rows in set (0.00 sec)
+```
+
+## 10. Dropping two columns with one DROP COLUMN
+<a id="10-drop-two-columns-one-drop"></a>
+
+ALTER TABLE users DROP COLUMN email, memo fails with near 'memo'. After the comma MySQL expects a new action such as DROP COLUMN or ADD, not a bare column name. Nothing was dropped: email is still there.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · Dropping two columns with one DROP COLUMN
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(50), email VARCHAR(100), memo VARCHAR(100));
+INSERT INTO users (name, email) VALUES ('Kim', 'kim@example.com');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+ALTER TABLE users DROP COLUMN email, memo;
+
+-- [3] Check the cause · run as lab_a
+SHOW COLUMNS FROM users;
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+ALTER TABLE users DROP COLUMN email, DROP COLUMN memo;
+SHOW COLUMNS FROM users;
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'memo' at line 1
+```
+
+After the fix:
+
+```
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
++-------+-------------+------+-----+---------+----------------+
+| Field | Type        | Null | Key | Default | Extra          |
++-------+-------------+------+-----+---------+----------------+
+| id    | int         | NO   | PRI | NULL    | auto_increment |
+| name  | varchar(50) | YES  |     | NULL    |                |
++-------+-------------+------+-----+---------+----------------+
+2 rows in set (0.00 sec)
+```
+
+## 11. COMMENT ON COLUMN (Oracle/PostgreSQL syntax)
+<a id="11-comment-on-column"></a>
+
+COMMENT ON COLUMN users.name IS 'customer name' is how Oracle and PostgreSQL add column comments. MySQL does not know this statement, so the message quotes it from the first word.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · COMMENT ON COLUMN (Oracle/PostgreSQL syntax)
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(50), email VARCHAR(100), memo VARCHAR(100));
+INSERT INTO users (name, email) VALUES ('Kim', 'kim@example.com');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+COMMENT ON COLUMN users.name IS 'customer name';
+
+-- [3] Check the cause · run as lab_a
+SELECT column_name, column_type, column_comment FROM information_schema.columns
+WHERE table_schema = DATABASE() AND table_name = 'users' AND column_name = 'name';
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+ALTER TABLE users MODIFY name VARCHAR(50) COMMENT 'customer name';
+SELECT column_name, column_type, column_comment FROM information_schema.columns
+WHERE table_schema = DATABASE() AND table_name = 'users' AND column_name = 'name';
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'COMMENT ON COLUMN users.name IS 'customer name'' at line 1
+```
+
+After the fix:
+
+```
+Query OK, 0 rows affected (0.01 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
++-------------+-------------+----------------+
+| COLUMN_NAME | COLUMN_TYPE | COLUMN_COMMENT |
++-------------+-------------+----------------+
+| name        | varchar(50) | customer name  |
++-------------+-------------+----------------+
+1 row in set (0.01 sec)
+```
+
+## 12. CREATE PROCEDURE without DELIMITER (semicolons inside BEGIN ... END)
+<a id="12-procedure-without-delimiter"></a>
 
 The mysql client sends everything up to a ; as one statement. So only CREATE PROCEDURE ... BEGIN UPDATE ... WHERE id = p_id; reached the server and failed with near '' at line 3 (the statement just ends). The leftover pieces ran on their own: the SELECT got Unknown column 'p_id' (1054) and the final END got another 1064.
 
@@ -446,7 +603,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · CREATE PROCEDURE without DELIMITER (semicolons inside BEGIN ... END)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -494,8 +651,8 @@ After the fix:
 Query OK, 0 rows affected (0.00 sec)
 ```
 
-## 10. IF ... THEN run outside a stored procedure
-<a id="10-if-outside-procedure"></a>
+## 13. IF ... THEN run outside a stored procedure
+<a id="13-if-outside-procedure"></a>
 
 IF ... THEN ... END IF is only allowed inside a stored program (procedure, function, trigger, event). Run directly, it fails at the very first word, near 'IF NOT EXISTS (SELECT 1 .... There are two 1064 errors because the mysql client splits at ;, and the leftover END IF is sent as its own statement.
 
@@ -503,7 +660,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · IF ... THEN run outside a stored procedure
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -546,8 +703,8 @@ Records: 1  Duplicates: 0  Warnings: 0
 1 row in set (0.00 sec)
 ```
 
-## 11. GRANT ... IDENTIFIED BY on MySQL 8 (the 5.7 way to create a user)
-<a id="11-grant-identified-by"></a>
+## 14. GRANT ... IDENTIFIED BY on MySQL 8 (the 5.7 way to create a user)
+<a id="14-grant-identified-by"></a>
 
 Following old 5.7 docs, GRANT ALL PRIVILEGES ON shop.* TO 'app_user'@'%' IDENTIFIED BY '...' fails with 1064 near IDENTIFIED BY. Since MySQL 8.0, GRANT no longer creates users and does not accept IDENTIFIED BY.
 
@@ -555,7 +712,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · GRANT ... IDENTIFIED BY on MySQL 8 (the 5.7 way to create a user)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as root
@@ -596,8 +753,50 @@ Query OK, 0 rows affected (0.00 sec)
 2 rows in set (0.00 sec)
 ```
 
-## 12. SET PASSWORD ... = PASSWORD('...') on MySQL 8
-<a id="12-password-function-removed"></a>
+## 15. TYPE=InnoDB from an old tutorial or dump
+<a id="15-type-innodb-old-syntax"></a>
+
+The error is at TYPE=InnoDB. Very old MySQL used TYPE= for the storage engine; current MySQL only accepts ENGINE=. The engine itself is fine.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · TYPE=InnoDB from an old tutorial or dump
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Reproduce · run as lab_a · expect ERROR 1064
+CREATE TABLE logs (id INT PRIMARY KEY, msg VARCHAR(100)) TYPE=InnoDB;
+
+-- [2] Check the cause · run as lab_a
+SELECT engine, support FROM information_schema.engines WHERE engine = 'InnoDB';
+
+-- [3] Fix: run the corrected statement · run as lab_a · expect no error
+CREATE TABLE logs (id INT PRIMARY KEY, msg VARCHAR(100)) ENGINE=InnoDB;
+SELECT table_name, engine FROM information_schema.tables WHERE table_schema = DATABASE();
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'TYPE=InnoDB' at line 1
+```
+
+After the fix:
+
+```
+Query OK, 0 rows affected (0.02 sec)
+
++------------+--------+
+| TABLE_NAME | ENGINE |
++------------+--------+
+| logs       | InnoDB |
++------------+--------+
+1 row in set (0.00 sec)
+```
+
+## 16. SET PASSWORD ... = PASSWORD('...') on MySQL 8
+<a id="16-password-function-removed"></a>
 
 The PASSWORD() function was removed in MySQL 8.0, so the old way of changing a password stops at near 'PASSWORD('New#2026pw')'. Many "reset the root password" guides were written for 5.7 and still use it.
 
@@ -605,7 +804,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · SET PASSWORD ... = PASSWORD('...') on MySQL 8
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as root
@@ -637,8 +836,8 @@ Query OK, 0 rows affected (0.01 sec)
 Empty set (0.00 sec)
 ```
 
-## 13. Table name wrapped in single quotes ('order')
-<a id="13-quoted-table-name"></a>
+## 17. Table name wrapped in single quotes ('order')
+<a id="17-quoted-table-name"></a>
 
 To use the reserved word order as a table name, the query wrapped it in single quotes, INSERT INTO 'order' ..., and failed near 'order' (id, amount) .... In MySQL, single quotes make a string value, which cannot stand where a table name goes.
 
@@ -646,7 +845,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · Table name wrapped in single quotes ('order')
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -672,7 +871,7 @@ ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that 
 After the fix:
 
 ```
-Query OK, 1 row affected (0.00 sec)
+Query OK, 1 row affected (0.01 sec)
 
 +----+--------+
 | id | amount |
@@ -682,8 +881,50 @@ Query OK, 1 row affected (0.00 sec)
 1 row in set (0.00 sec)
 ```
 
-## 14. UPDATE ... SET ... FROM (PostgreSQL / SQL Server syntax)
-<a id="14-update-from-join"></a>
+## 18. Table name in double quotes ("orders")
+<a id="18-double-quoted-table-name"></a>
+
+CREATE TABLE "orders" is how you quote a name in Oracle and PostgreSQL. In MySQL, double quotes make a string, so the statement fails at "orders".
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · Table name in double quotes ("orders")
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Reproduce · run as lab_a · expect ERROR 1064
+CREATE TABLE "orders" (id INT PRIMARY KEY, amount INT);
+
+-- [2] Check the cause · run as lab_a
+SELECT @@sql_mode;
+
+-- [3] Fix: run the corrected statement · run as lab_a · expect no error
+CREATE TABLE `orders` (id INT PRIMARY KEY, amount INT);
+SHOW TABLES;
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '"orders" (id INT PRIMARY KEY, amount INT)' at line 1
+```
+
+After the fix:
+
+```
+Query OK, 0 rows affected (0.02 sec)
+
++-----------------+
+| Tables_in_lab_a |
++-----------------+
+| orders          |
++-----------------+
+1 row in set (0.00 sec)
+```
+
+## 19. UPDATE ... SET ... FROM (PostgreSQL / SQL Server syntax)
+<a id="19-update-from-join"></a>
 
 Updating a table from another table with UPDATE ... SET ... FROM works in PostgreSQL and SQL Server. MySQL stops at near 'FROM new_prices n ...'.
 
@@ -691,7 +932,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · UPDATE ... SET ... FROM (PostgreSQL / SQL Server syntax)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -732,8 +973,103 @@ Rows matched: 1  Changed: 1  Warnings: 0
 2 rows in set (0.00 sec)
 ```
 
-## 15. DELETE FROM ... JOIN without naming the table to delete from
-<a id="15-delete-join-without-target"></a>
+## 20. PostgreSQL upsert ON CONFLICT ... DO UPDATE
+<a id="20-on-conflict-upsert"></a>
+
+ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name is PostgreSQL syntax. The message points at CONFLICT on line 2; MySQL got as far as ON and stopped.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · PostgreSQL upsert ON CONFLICT ... DO UPDATE
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(50), email VARCHAR(100), memo VARCHAR(100));
+INSERT INTO users (name, email) VALUES ('Kim', 'kim@example.com');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+INSERT INTO users (id, name) VALUES (1, 'Kim Minsu')
+ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name;
+
+-- [3] Check the cause · run as lab_a
+SELECT index_name, column_name, non_unique FROM information_schema.statistics
+WHERE table_schema = DATABASE() AND table_name = 'users';
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+INSERT INTO users (id, name) VALUES (1, 'Kim Minsu') AS new
+ON DUPLICATE KEY UPDATE name = new.name;
+SELECT id, name FROM users;
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'CONFLICT (id) DO UPDATE SET name = EXCLUDED.name' at line 2
+```
+
+After the fix:
+
+```
+Query OK, 2 rows affected (0.01 sec)
+
++----+-----------+
+| id | name      |
++----+-----------+
+|  1 | Kim Minsu |
++----+-----------+
+1 row in set (0.00 sec)
+```
+
+## 21. INSERT ... RETURNING id
+<a id="21-insert-returning"></a>
+
+RETURNING id works in PostgreSQL, Oracle and MariaDB, but MySQL 8.4 INSERT does not accept it. The rest of the INSERT is fine; the message points only at RETURNING id.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · INSERT ... RETURNING id
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(50), email VARCHAR(100), memo VARCHAR(100));
+INSERT INTO users (name, email) VALUES ('Kim', 'kim@example.com');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+INSERT INTO users (name) VALUES ('Lee') RETURNING id;
+
+-- [3] Check the cause · run as lab_a
+SELECT word, reserved FROM information_schema.keywords WHERE word IN ('RETURNING', 'RETURNS');
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+INSERT INTO users (name) VALUES ('Lee');
+SELECT LAST_INSERT_ID();
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'RETURNING id' at line 1
+```
+
+After the fix:
+
+```
+Query OK, 1 row affected (0.00 sec)
+
++------------------+
+| LAST_INSERT_ID() |
++------------------+
+|                2 |
++------------------+
+1 row in set (0.00 sec)
+```
+
+## 22. DELETE FROM ... JOIN without naming the table to delete from
+<a id="22-delete-join-without-target"></a>
 
 With a JOIN, MySQL has to know which table loses rows. DELETE FROM carts c JOIN customers u ... does not say so and stops at near 'JOIN customers u ON ....
 
@@ -741,7 +1077,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · DELETE FROM ... JOIN without naming the table to delete from
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -771,7 +1107,7 @@ ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that 
 After the fix:
 
 ```
-Query OK, 2 rows affected (0.00 sec)
+Query OK, 2 rows affected (0.01 sec)
 
 +----+-------------+
 | id | customer_id |
@@ -789,8 +1125,8 @@ Query OK, 2 rows affected (0.00 sec)
 2 rows in set (0.00 sec)
 ```
 
-## 16. A calculation in LIMIT or OFFSET (pagination)
-<a id="16-limit-expression"></a>
+## 23. A calculation in LIMIT or OFFSET (pagination)
+<a id="23-limit-expression"></a>
 
 OFFSET (2 - 1) * 2 fails at near '(2 - 1) * 2'. In MySQL, LIMIT and OFFSET take plain numbers or placeholders (or variables inside a stored procedure), not expressions.
 
@@ -798,7 +1134,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · A calculation in LIMIT or OFFSET (pagination)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -843,8 +1179,8 @@ Statement prepared
 2 rows in set (0.00 sec)
 ```
 
-## 17. DEFAULT UUID() without parentheses
-<a id="17-default-uuid-without-parentheses"></a>
+## 24. DEFAULT UUID() without parentheses
+<a id="24-default-uuid-without-parentheses"></a>
 
 A function used as a column default must be wrapped in parentheses. DEFAULT UUID() stops at near 'UUID(), owner VARCHAR(30))'. CURRENT_TIMESTAMP is the exception people are used to, which is why this looks like it should work.
 
@@ -852,7 +1188,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · DEFAULT UUID() without parentheses
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Reproduce · run as lab_a · expect ERROR 1064
@@ -876,7 +1212,7 @@ ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that 
 After the fix:
 
 ```
-Query OK, 0 rows affected (0.01 sec)
+Query OK, 0 rows affected (0.02 sec)
 
 Query OK, 1 row affected (0.00 sec)
 
@@ -888,8 +1224,8 @@ Query OK, 1 row affected (0.00 sec)
 1 row in set (0.00 sec)
 ```
 
-## 18. Table name passed as a ? placeholder
-<a id="18-table-name-placeholder"></a>
+## 25. Table name passed as a ? placeholder
+<a id="25-table-name-placeholder"></a>
 
 A ? stands for a value, never for a table or column name. In FROM ? WHERE id > ? parsing stops at the first question mark, so the message reads near '? WHERE id > ?'.
 
@@ -897,7 +1233,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · Table name passed as a ? placeholder
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -932,7 +1268,7 @@ After the fix:
 ```
 Query OK, 0 rows affected (0.00 sec)
 
-Query OK, 1 row affected (0.00 sec)
+Query OK, 1 row affected (0.01 sec)
 
 Query OK, 0 rows affected (0.00 sec)
 Statement prepared
@@ -947,8 +1283,8 @@ Query OK, 0 rows affected (0.00 sec)
 1 row in set (0.00 sec)
 ```
 
-## 19. SQL Server syntax (TOP) in MySQL
-<a id="19-other-dbms-syntax"></a>
+## 26. SQL Server syntax (TOP) in MySQL
+<a id="26-other-dbms-syntax"></a>
 
 SELECT TOP 2 is SQL Server syntax. MySQL reads TOP as a column name and then fails at 2 name, …. SELECT VERSION() confirms you are on MySQL (8.4.13 here). Syntax copied from examples for other databases fails the same way.
 
@@ -956,7 +1292,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · SQL Server syntax (TOP) in MySQL
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -991,8 +1327,141 @@ After the fix:
 2 rows in set (0.00 sec)
 ```
 
-## 20. FULL OUTER JOIN, which MySQL does not have
-<a id="20-full-outer-join"></a>
+## 27. ILIKE for case-insensitive search (PostgreSQL)
+<a id="27-ilike-operator"></a>
+
+ILIKE is PostgreSQL's case-insensitive LIKE. MySQL has no such operator, so the error is at ILIKE 'kim%'.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · ILIKE for case-insensitive search (PostgreSQL)
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(50), email VARCHAR(100), memo VARCHAR(100));
+INSERT INTO users (name, email) VALUES ('Kim', 'kim@example.com');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+SELECT id, name FROM users WHERE name ILIKE 'kim%';
+
+-- [3] Check the cause · run as lab_a
+SELECT COLLATION(name) AS name_collation, 'Kim' LIKE 'kim%' AS like_ignores_case FROM users;
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+SELECT id, name FROM users WHERE name LIKE 'kim%';
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'ILIKE 'kim%'' at line 1
+```
+
+After the fix:
+
+```
++----+------+
+| id | name |
++----+------+
+|  1 | Kim  |
++----+------+
+1 row in set (0.00 sec)
+```
+
+## 28. CAST(... AS INT)
+<a id="28-cast-as-int"></a>
+
+CAST(order_no AS INT) fails with near 'INT) AS no …'. You can declare an int column in MySQL, but INT is not a CAST target type. The same happens with INTEGER.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · CAST(... AS INT)
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE orders (id INT PRIMARY KEY, order_no VARCHAR(10));
+INSERT INTO orders VALUES (1, '0012'), (2, '0007');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+SELECT id, CAST(order_no AS INT) AS no FROM orders ORDER BY no;
+
+-- [3] Check the cause · run as lab_a
+SELECT column_name, column_type FROM information_schema.columns
+WHERE table_schema = DATABASE() AND table_name = 'orders' ORDER BY ordinal_position;
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+SELECT id, CAST(order_no AS SIGNED) AS no FROM orders ORDER BY no;
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'INT) AS no FROM orders ORDER BY no' at line 1
+```
+
+After the fix:
+
+```
++----+------+
+| id | no   |
++----+------+
+|  2 |    7 |
+|  1 |   12 |
++----+------+
+2 rows in set (0.00 sec)
+```
+
+## 29. CAST(... AS VARCHAR(10))
+<a id="29-cast-as-varchar"></a>
+
+CAST(id AS VARCHAR(10)) fails at VARCHAR(10))). Columns can be varchar, but CAST in MySQL does not accept VARCHAR as a target. This is common in SQL copied from SQL Server.
+
+Script (each `-- [n]` step is a separate session, run as the user shown):
+
+```sql
+-- 1064 · CAST(... AS VARCHAR(10))
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
+-- Each [n] step is a separate session: connect as the account shown and run it in order.
+
+-- [1] Setup · run as lab_a
+CREATE TABLE orders (id INT PRIMARY KEY, order_no VARCHAR(10));
+INSERT INTO orders VALUES (1, '0012'), (2, '0007');
+
+-- [2] Reproduce · run as lab_a · expect ERROR 1064
+SELECT CONCAT('ORD-', CAST(id AS VARCHAR(10))) AS label FROM orders;
+
+-- [3] Check the cause · run as lab_a
+SELECT column_name, column_type FROM information_schema.columns
+WHERE table_schema = DATABASE() AND table_name = 'orders' ORDER BY ordinal_position;
+
+-- [4] Fix: run the corrected statement · run as lab_a · expect no error
+SELECT CONCAT('ORD-', CAST(id AS CHAR(10))) AS label FROM orders;
+```
+
+Actual error output:
+
+```
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'VARCHAR(10))) AS label FROM orders' at line 1
+```
+
+After the fix:
+
+```
++-------+
+| label |
++-------+
+| ORD-1 |
+| ORD-2 |
++-------+
+2 rows in set (0.00 sec)
+```
+
+## 30. FULL OUTER JOIN, which MySQL does not have
+<a id="30-full-outer-join"></a>
 
 MySQL has LEFT and RIGHT joins but no FULL OUTER JOIN, so the message starts at near 'FULL OUTER JOIN real_qty r ...'.
 
@@ -1000,7 +1469,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · FULL OUTER JOIN, which MySQL does not have
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -1045,8 +1514,8 @@ After the fix:
 3 rows in set (0.00 sec)
 ```
 
-## 21. SHOW MASTER STATUS on MySQL 8.4 (removed command)
-<a id="21-show-master-status-84"></a>
+## 31. SHOW MASTER STATUS on MySQL 8.4 (removed command)
+<a id="31-show-master-status-84"></a>
 
 Backup and replication scripts that worked on 8.0 fail on 8.4 with near 'MASTER STATUS'. The command was removed and the new name is SHOW BINARY LOG STATUS.
 
@@ -1054,7 +1523,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · SHOW MASTER STATUS on MySQL 8.4 (removed command)
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as root
@@ -1082,13 +1551,13 @@ After the fix:
 +---------------+----------+--------------+------------------+-------------------+
 | File          | Position | Binlog_Do_DB | Binlog_Ignore_DB | Executed_Gtid_Set |
 +---------------+----------+--------------+------------------+-------------------+
-| binlog.000107 |    84367 |              |                  |                   |
+| binlog.000116 |    84682 |              |                  |                   |
 +---------------+----------+--------------+------------------+-------------------+
 1 row in set (0.00 sec)
 ```
 
-## 22. Comment written as --text without a space
-<a id="22-dash-comment-without-space"></a>
+## 32. Comment written as --text without a space
+<a id="32-dash-comment-without-space"></a>
 
 In MySQL, -- starts a comment only when a space (or another whitespace character) follows it. --remove last year is therefore sent as SQL, and the message starts at near '--remove last year. The DELETE below it did not run.
 
@@ -1096,7 +1565,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · Comment written as --text without a space
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
@@ -1129,7 +1598,7 @@ After the fix:
 ```
 Query OK, 0 rows affected (0.00 sec)
 
-Query OK, 1 row affected (0.01 sec)
+Query OK, 1 row affected (0.00 sec)
 
 +----+------------+
 | id | created_on |
@@ -1139,8 +1608,8 @@ Query OK, 1 row affected (0.01 sec)
 1 row in set (0.00 sec)
 ```
 
-## 23. Invisible non-breaking space copied from a web page or chat
-<a id="23-non-breaking-space"></a>
+## 33. Invisible non-breaking space copied from a web page or chat
+<a id="33-non-breaking-space"></a>
 
 The statement looks perfect and the message quotes all of it, near 'SELECT id, name FROM users'. The gap after SELECT is not a normal space but a non-breaking space (U+00A0), so MySQL sees one unknown word, SELECT id, glued together.
 
@@ -1148,7 +1617,7 @@ Script (each `-- [n]` step is a separate session, run as the user shown):
 
 ```sql
 -- 1064 · Invisible non-breaking space copied from a web page or chat
--- Reproduced and fixed on MySQL 8.4.13 · 2026-12-25
+-- Reproduced and fixed on MySQL 8.4.13 · 2026-12-26
 -- Each [n] step is a separate session: connect as the account shown and run it in order.
 
 -- [1] Setup · run as lab_a
