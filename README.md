@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **447 database errors** (2708 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **447 database errors** (2720 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -104,7 +104,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01720: grant option does not exist](oracle/ora-01720.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01720/) |
 | [ORA-01722: invalid number / unable to convert string value to a number](oracle/ora-01722.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-01722/) |
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
-| [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
+| [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
 | [ORA-01735: invalid ALTER TABLE option](oracle/ora-01735.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01735/) |
 | [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
