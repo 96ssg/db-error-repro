@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **452 database errors** (2800 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **452 database errors** (2812 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -211,7 +211,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
 | [ORA-22848: cannot use CLOB type as comparison key](oracle/ora-22848.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-22848/) |
 | [ORA-24247: network access denied by access control list (ACL)](oracle/ora-24247.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-24247/) |
-| [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
+| [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
 | [ORA-28003: The password chosen did not meet the required complexity rules](oracle/ora-28003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-28003/) |
 | [ORA-28007: The password cannot be reused](oracle/ora-28007.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28007/) |
