@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **450 database errors** (2764 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **452 database errors** (2800 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (212)
+## Oracle Database (213)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -64,7 +64,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01008: not all variables bound](oracle/ora-01008.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-01008/) |
 | [ORA-01017: invalid credential or not authorized; logon denied](oracle/ora-01017.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01017/) |
 | [ORA-01031: insufficient privileges](oracle/ora-01031.md) | 27 | [site](https://errorfixlab.96ssg.com/en/ora-01031/) |
-| [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
+| [ORA-01045: Login denied. User does not have CREATE SESSION privilege](oracle/ora-01045.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01045/) |
 | [ORA-01086: savepoint never established in this session or is invalid](oracle/ora-01086.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01086/) |
 | [ORA-01400: cannot insert NULL into (column)](oracle/ora-01400.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-01400/) |
 | [ORA-01401: inserted value too large for column](oracle/ora-01401.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01401/) |
@@ -209,6 +209,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
 | [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
+| [ORA-22848: cannot use CLOB type as comparison key](oracle/ora-22848.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-22848/) |
 | [ORA-24247: network access denied by access control list (ACL)](oracle/ora-24247.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-24247/) |
 | [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
@@ -360,7 +361,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (112)
+## MySQL (113)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -454,6 +455,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1449 (HY000): The user specified as a definer does not exist](mysql/mysql-1449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1449/) |
 | [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
 | [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 35 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
+| [MySQL ERROR 1503 (HY000): A PRIMARY KEY must include all columns in the table's partitioning function](mysql/mysql-1503.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1503/) |
 | [MySQL ERROR 1524 (HY000): Plugin 'mysql_native_password' is not loaded](mysql/mysql-1524.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1524/) |
 | [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
 | [MySQL ERROR 1526 (HY000): Table has no partition for value](mysql/mysql-1526.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1526/) |
