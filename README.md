@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **447 database errors** (2735 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **450 database errors** (2764 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (211)
+## Oracle Database (212)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -196,6 +196,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06550: line N, column N: PL/SQL compilation error](oracle/ora-06550.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-06550/) |
 | [ORA-06592: CASE not found while executing CASE statement](oracle/ora-06592.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06592/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
+| [ORA-08004: Sequence NEXTVAL exceeds MAXVALUE and cannot be instantiated](oracle/ora-08004.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-08004/) |
 | [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
 | [ORA-12154: Cannot connect to database. Cannot find alias](oracle/ora-12154.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12154/) |
 | [ORA-12262: Cannot connect to database. Could not resolve hostname](oracle/ora-12262.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-12262/) |
@@ -228,7 +229,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (125)
+## PostgreSQL (126)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -269,6 +270,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 22035: no SQL/JSON item found for specified path](postgresql/pg-22035.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22035/) |
 | [PostgreSQL 22039: jsonpath wildcard array accessor can only be applied to an array](postgresql/pg-22039.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22039/) |
 | [PostgreSQL 2203A: JSON object does not contain key "coupon"](postgresql/pg-2203a.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203a/) |
+| [PostgreSQL 2203C: jsonpath item method .keyvalue() can only be applied to an object](postgresql/pg-2203c.md) | 9 | [site](https://errorfixlab.96ssg.com/en/pg-2203c/) |
 | [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
 | [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
@@ -358,7 +360,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (111)
+## MySQL (112)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -454,6 +456,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 35 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
 | [MySQL ERROR 1524 (HY000): Plugin 'mysql_native_password' is not loaded](mysql/mysql-1524.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1524/) |
 | [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
+| [MySQL ERROR 1526 (HY000): Table has no partition for value](mysql/mysql-1526.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1526/) |
 | [MySQL ERROR 1553 (HY000): Cannot drop index: needed in a foreign key constraint](mysql/mysql-1553.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1553/) |
 | [MySQL ERROR 1630 (42000): FUNCTION does not exist. Check the 'Function Name Parsing and Resolution' section](mysql/mysql-1630.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1630/) |
 | [MySQL ERROR 1644 (45000): SIGNAL from a trigger or procedure](mysql/mysql-1644.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1644/) |
