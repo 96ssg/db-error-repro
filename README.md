@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3302 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3330 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -123,7 +123,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01830: date format picture ends before converting entire input string](oracle/ora-01830.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01830/) |
 | [ORA-01839: date not valid for month specified](oracle/ora-01839.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01839/) |
 | [ORA-01840: input value not long enough for date format](oracle/ora-01840.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01840/) |
-| [ORA-01841: (full) year must be between -4713 and +9999, and not be 0](oracle/ora-01841.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01841/) |
+| [ORA-01841: (full) year must be between -4713 and +9999, and not be 0](oracle/ora-01841.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01841/) |
 | [ORA-01843: not a valid month / an invalid month was specified](oracle/ora-01843.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-01843/) |
 | [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
 | [ORA-01849: hour must be between 1 and 12](oracle/ora-01849.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01849/) |
@@ -158,7 +158,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
-| [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
+| [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
 | [ORA-02299: cannot validate (string.string) - duplicate keys found](oracle/ora-02299.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02299/) |
 | [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
 | [ORA-02437: cannot validate - primary key violated](oracle/ora-02437.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02437/) |
