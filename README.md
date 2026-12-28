@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **452 database errors** (2962 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **452 database errors** (2978 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -93,7 +93,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01476: divisor is equal to zero](oracle/ora-01476.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01476/) |
 | [ORA-01481: invalid number format model](oracle/ora-01481.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01481/) |
 | [ORA-01489: result of string concatenation is too long](oracle/ora-01489.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01489/) |
-| [ORA-01502: index or partition of such index is in unusable state](oracle/ora-01502.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01502/) |
+| [ORA-01502: index or partition of such index is in unusable state](oracle/ora-01502.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01502/) |
 | [ORA-01536: space quota exceeded for tablespace](oracle/ora-01536.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01536/) |
 | [ORA-01555: snapshot too old: rollback segment too small](oracle/ora-01555.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-01555/) |
 | [ORA-01652: unable to extend (grow) temp segment in tablespace](oracle/ora-01652.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01652/) |
