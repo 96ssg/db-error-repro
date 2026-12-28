@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **455 database errors** (3139 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **456 database errors** (3168 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (214)
+## Oracle Database (215)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -129,7 +129,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01849: hour must be between 1 and 12](oracle/ora-01849.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01849/) |
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
-| [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
+| [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
 | [ORA-01873: the leading precision of the interval is too small](oracle/ora-01873.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01873/) |
 | [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
@@ -211,6 +211,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
 | [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
 | [ORA-22848: cannot use CLOB type as comparison key](oracle/ora-22848.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-22848/) |
+| [ORA-22849: Type CLOB is not supported for this function or operator](oracle/ora-22849.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-22849/) |
 | [ORA-24247: network access denied by access control list (ACL)](oracle/ora-24247.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-24247/) |
 | [ORA-28000: The account is locked; login denied](oracle/ora-28000.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-28000/) |
 | [ORA-28001: The account has expired. The password must be changed.](oracle/ora-28001.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-28001/) |
