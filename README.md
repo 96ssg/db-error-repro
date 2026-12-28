@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **456 database errors** (3168 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3197 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (215)
+## Oracle Database (216)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -119,7 +119,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
 | [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
 | [ORA-01810: format code appears twice](oracle/ora-01810.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01810/) |
-| [ORA-01821: date format not recognized](oracle/ora-01821.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01821/) |
+| [ORA-01821: date format not recognized](oracle/ora-01821.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01821/) |
 | [ORA-01830: date format picture ends before converting entire input string](oracle/ora-01830.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01830/) |
 | [ORA-01839: date not valid for month specified](oracle/ora-01839.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01839/) |
 | [ORA-01840: input value not long enough for date format](oracle/ora-01840.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01840/) |
@@ -130,6 +130,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
+| [ORA-01862: the numeric value does not match the length of the format item](oracle/ora-01862.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01862/) |
 | [ORA-01873: the leading precision of the interval is too small](oracle/ora-01873.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01873/) |
 | [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
