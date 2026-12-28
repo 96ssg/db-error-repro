@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **452 database errors** (3094 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **454 database errors** (3115 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (213)
+## Oracle Database (214)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -85,6 +85,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01440: column to be modified must be empty to decrease precision or scale](oracle/ora-01440.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01440/) |
 | [ORA-01441: cannot decrease column length because some value is too big](oracle/ora-01441.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01441/) |
 | [ORA-01442: column to be modified to NOT NULL is already NOT NULL](oracle/ora-01442.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01442/) |
+| [ORA-01449: Column contains NULL values. Cannot alter column to NOT NULL.](oracle/ora-01449.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01449/) |
 | [ORA-01451: column to be modified to NULL cannot be modified to NULL](oracle/ora-01451.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01451/) |
 | [ORA-01452: cannot CREATE UNIQUE INDEX; duplicate keys found](oracle/ora-01452.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01452/) |
 | [ORA-01465: invalid hex number](oracle/ora-01465.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01465/) |
@@ -361,7 +362,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (113)
+## MySQL (114)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -456,6 +457,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
 | [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 35 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
 | [MySQL ERROR 1503 (HY000): A PRIMARY KEY must include all columns in the table's partitioning function](mysql/mysql-1503.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1503/) |
+| [MySQL ERROR 1506 (HY000): Foreign keys are not yet supported in conjunction with partitioning](mysql/mysql-1506.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1506/) |
 | [MySQL ERROR 1524 (HY000): Plugin 'mysql_native_password' is not loaded](mysql/mysql-1524.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1524/) |
 | [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
 | [MySQL ERROR 1526 (HY000): Table has no partition for value](mysql/mysql-1526.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1526/) |
