@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3226 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3251 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -82,7 +82,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01436: CONNECT BY loop in user data](oracle/ora-01436.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-01436/) |
 | [ORA-01438: value larger than specified precision allowed for this column](oracle/ora-01438.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01438/) |
 | [ORA-01439: column to be modified must be empty to change datatype](oracle/ora-01439.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01439/) |
-| [ORA-01440: column to be modified must be empty to decrease precision or scale](oracle/ora-01440.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01440/) |
+| [ORA-01440: column to be modified must be empty to decrease precision or scale](oracle/ora-01440.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01440/) |
 | [ORA-01441: cannot decrease column length because some value is too big](oracle/ora-01441.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01441/) |
 | [ORA-01442: column to be modified to NOT NULL is already NOT NULL](oracle/ora-01442.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01442/) |
 | [ORA-01449: Column contains NULL values. Cannot alter column to NOT NULL.](oracle/ora-01449.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01449/) |
@@ -113,7 +113,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
 | [ORA-01775: synonym resolves to itself due to circular translation](oracle/ora-01775.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01775/) |
 | [ORA-01779: cannot modify a column which maps to a non key-preserved table](oracle/ora-01779.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01779/) |
-| [ORA-01789: query block has incorrect number of result columns](oracle/ora-01789.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01789/) |
+| [ORA-01789: query block has incorrect number of result columns](oracle/ora-01789.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01789/) |
 | [ORA-01790: expression must have same datatype as corresponding expression](oracle/ora-01790.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01790/) |
 | [ORA-01791: not a SELECTed expression](oracle/ora-01791.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01791/) |
 | [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
