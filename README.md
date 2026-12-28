@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3251 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3278 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -81,9 +81,9 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01430: column being added already exists in table](oracle/ora-01430.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01430/) |
 | [ORA-01436: CONNECT BY loop in user data](oracle/ora-01436.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-01436/) |
 | [ORA-01438: value larger than specified precision allowed for this column](oracle/ora-01438.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01438/) |
-| [ORA-01439: column to be modified must be empty to change datatype](oracle/ora-01439.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01439/) |
+| [ORA-01439: column to be modified must be empty to change datatype](oracle/ora-01439.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01439/) |
 | [ORA-01440: column to be modified must be empty to decrease precision or scale](oracle/ora-01440.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01440/) |
-| [ORA-01441: cannot decrease column length because some value is too big](oracle/ora-01441.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01441/) |
+| [ORA-01441: cannot decrease column length because some value is too big](oracle/ora-01441.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01441/) |
 | [ORA-01442: column to be modified to NOT NULL is already NOT NULL](oracle/ora-01442.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01442/) |
 | [ORA-01449: Column contains NULL values. Cannot alter column to NOT NULL.](oracle/ora-01449.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01449/) |
 | [ORA-01451: column to be modified to NULL cannot be modified to NULL](oracle/ora-01451.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01451/) |
