@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **452 database errors** (3038 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **452 database errors** (3045 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -185,7 +185,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-04098: trigger is invalid and failed re-validation](oracle/ora-04098.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-04098/) |
 | [ORA-06502: PL/SQL: value or conversion error](oracle/ora-06502.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-06502/) |
 | [ORA-06503: PL/SQL: function returned without value](oracle/ora-06503.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-06503/) |
-| [ORA-06508: PL/SQL: could not find program unit being called](oracle/ora-06508.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06508/) |
+| [ORA-06508: PL/SQL: could not find program unit being called](oracle/ora-06508.md) | 10 | [site](https://errorfixlab.96ssg.com/en/ora-06508/) |
 | [ORA-06510: PL/SQL: unhandled user-defined exception](oracle/ora-06510.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-06510/) |
 | [ORA-06511: PL/SQL: cursor already open](oracle/ora-06511.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06511/) |
 | [ORA-06512: at line](oracle/ora-06512.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-06512/) |
