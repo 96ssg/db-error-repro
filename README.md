@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **452 database errors** (3078 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **452 database errors** (3094 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -119,7 +119,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
 | [ORA-01810: format code appears twice](oracle/ora-01810.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01810/) |
 | [ORA-01821: date format not recognized](oracle/ora-01821.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01821/) |
-| [ORA-01830: date format picture ends before converting entire input string](oracle/ora-01830.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01830/) |
+| [ORA-01830: date format picture ends before converting entire input string](oracle/ora-01830.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01830/) |
 | [ORA-01839: date not valid for month specified](oracle/ora-01839.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01839/) |
 | [ORA-01840: input value not long enough for date format](oracle/ora-01840.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01840/) |
 | [ORA-01841: (full) year must be between -4713 and +9999, and not be 0](oracle/ora-01841.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01841/) |
