@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **452 database errors** (3045 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **452 database errors** (3056 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -86,7 +86,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01441: cannot decrease column length because some value is too big](oracle/ora-01441.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01441/) |
 | [ORA-01442: column to be modified to NOT NULL is already NOT NULL](oracle/ora-01442.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01442/) |
 | [ORA-01451: column to be modified to NULL cannot be modified to NULL](oracle/ora-01451.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01451/) |
-| [ORA-01452: cannot CREATE UNIQUE INDEX; duplicate keys found](oracle/ora-01452.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01452/) |
+| [ORA-01452: cannot CREATE UNIQUE INDEX; duplicate keys found](oracle/ora-01452.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01452/) |
 | [ORA-01465: invalid hex number](oracle/ora-01465.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01465/) |
 | [ORA-01466: unable to read data - table definition has changed](oracle/ora-01466.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01466/) |
 | [ORA-01471: cannot create a synonym with same name as object](oracle/ora-01471.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01471/) |
