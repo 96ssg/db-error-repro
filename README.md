@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3457 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3466 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -310,7 +310,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42701: column "id" specified more than once](postgresql/pg-42701.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42701/) |
 | [PostgreSQL 42702: column reference "id" is ambiguous (ambiguous_column)](postgresql/pg-42702.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42702/) |
 | [PostgreSQL error 42703: column does not exist](postgresql/pg-42703.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42703/) |
-| [PostgreSQL 42704: type "citext" does not exist (undefined_object)](postgresql/pg-42704.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42704/) |
+| [PostgreSQL 42704: type "citext" does not exist (undefined_object)](postgresql/pg-42704.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-42704/) |
 | [PostgreSQL 42710: already exists (duplicate_object)](postgresql/pg-42710.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42710/) |
 | [PostgreSQL 42712: table name specified more than once](postgresql/pg-42712.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42712/) |
 | [PostgreSQL 42723: function already exists with same argument types](postgresql/pg-42723.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42723/) |
