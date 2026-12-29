@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3380 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3406 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -91,7 +91,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01465: invalid hex number](oracle/ora-01465.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01465/) |
 | [ORA-01466: unable to read data - table definition has changed](oracle/ora-01466.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01466/) |
 | [ORA-01471: cannot create a synonym with same name as object](oracle/ora-01471.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01471/) |
-| [ORA-01476: divisor is equal to zero](oracle/ora-01476.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01476/) |
+| [ORA-01476: divisor is equal to zero](oracle/ora-01476.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01476/) |
 | [ORA-01481: invalid number format model](oracle/ora-01481.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01481/) |
 | [ORA-01489: result of string concatenation is too long](oracle/ora-01489.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01489/) |
 | [ORA-01502: index or partition of such index is in unusable state](oracle/ora-01502.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01502/) |
@@ -315,7 +315,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42712: table name specified more than once](postgresql/pg-42712.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42712/) |
 | [PostgreSQL 42723: function already exists with same argument types](postgresql/pg-42723.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42723/) |
 | [PostgreSQL 42725: function order_tax(integer) is not unique](postgresql/pg-42725.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42725/) |
-| [PostgreSQL 42803: column must appear in the GROUP BY clause or be used in an aggregate function](postgresql/pg-42803.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42803/) |
+| [PostgreSQL 42803: column must appear in the GROUP BY clause or be used in an aggregate function](postgresql/pg-42803.md) | 19 | [site](https://errorfixlab.96ssg.com/en/pg-42803/) |
 | [PostgreSQL 42804: datatype mismatch](postgresql/pg-42804.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42804/) |
 | [PostgreSQL 42809: wrong object type (is not a procedure, is not a table)](postgresql/pg-42809.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42809/) |
 | [PostgreSQL 42830: there is no unique constraint matching given keys for referenced table](postgresql/pg-42830.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42830/) |
