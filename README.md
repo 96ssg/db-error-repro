@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3728 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3753 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -134,7 +134,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
 | [ORA-01862: the numeric value does not match the length of the format item](oracle/ora-01862.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01862/) |
 | [ORA-01873: the leading precision of the interval is too small](oracle/ora-01873.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01873/) |
-| [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
+| [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
 | [ORA-01882: time zone region not found](oracle/ora-01882.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
@@ -178,7 +178,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-04045: errors during recompilation or revalidation](oracle/ora-04045.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-04045/) |
 | [ORA-04063: view or package body has errors](oracle/ora-04063.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
 | [ORA-04068: existing state of packages has been discarded](oracle/ora-04068.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-04068/) |
-| [ORA-04080: trigger 'ORDERS_BIU' does not exist](oracle/ora-04080.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04080/) |
+| [ORA-04080: trigger 'ORDERS_BIU' does not exist](oracle/ora-04080.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-04080/) |
 | [ORA-04081: trigger 'ORDERS_BI' already exists](oracle/ora-04081.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-04081/) |
 | [ORA-04082: NEW or OLD references not allowed in table level triggers](oracle/ora-04082.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-04082/) |
 | [ORA-04084: cannot change NEW values for this trigger type](oracle/ora-04084.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-04084/) |
