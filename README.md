@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3330 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3354 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -51,7 +51,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00955: name is already used by an existing object](oracle/ora-00955.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-00955/) |
 | [ORA-00957: duplicate column name](oracle/ora-00957.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00957/) |
 | [ORA-00959: tablespace 'ERP_DATA' does not exist](oracle/ora-00959.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00959/) |
-| [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
+| [ORA-00972: identifier is too long (exceeds the maximum length of 128 bytes)](oracle/ora-00972.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-00972/) |
 | [ORA-00979: not a GROUP BY expression](oracle/ora-00979.md) | 27 | [site](https://errorfixlab.96ssg.com/en/ora-00979/) |
 | [ORA-00980: synonym translation is no longer valid](oracle/ora-00980.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00980/) |
 | [ORA-00984: column not allowed here](oracle/ora-00984.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00984/) |
@@ -210,7 +210,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
 | [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
-| [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
+| [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
 | [ORA-22848: cannot use CLOB type as comparison key](oracle/ora-22848.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-22848/) |
 | [ORA-22849: Type CLOB is not supported for this function or operator](oracle/ora-22849.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-22849/) |
 | [ORA-24247: network access denied by access control list (ACL)](oracle/ora-24247.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-24247/) |
