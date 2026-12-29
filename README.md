@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3550 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **459 database errors** (3574 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (216)
+## Oracle Database (217)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -112,6 +112,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
 | [ORA-01775: synonym resolves to itself due to circular translation](oracle/ora-01775.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01775/) |
+| [ORA-01776: cannot modify more than one base table through a join view](oracle/ora-01776.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01776/) |
 | [ORA-01779: cannot modify a column which maps to a non key-preserved table](oracle/ora-01779.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01779/) |
 | [ORA-01789: query block has incorrect number of result columns](oracle/ora-01789.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01789/) |
 | [ORA-01790: expression must have same datatype as corresponding expression](oracle/ora-01790.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01790/) |
@@ -365,7 +366,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (114)
+## MySQL (115)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -473,6 +474,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1822 (HY000): Failed to add the foreign key constraint. Missing index](mysql/mysql-1822.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1822/) |
 | [MySQL ERROR 1824 (HY000): Failed to open the referenced table](mysql/mysql-1824.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1824/) |
 | [MySQL ERROR 1826 (HY000): Duplicate foreign key constraint name](mysql/mysql-1826.md) | 7 | [site](https://errorfixlab.96ssg.com/en/mysql-1826/) |
+| [MySQL ERROR 1833 (HY000): Cannot change column 'id': used in a foreign key constraint](mysql/mysql-1833.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1833/) |
 | [MySQL ERROR 3024 (HY000): Query execution was interrupted, maximum statement execution time exceeded](mysql/mysql-3024.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3024/) |
 | [MySQL ERROR 3065 (HY000): Expression of ORDER BY clause is not in SELECT list; incompatible with DISTINCT](mysql/mysql-3065.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3065/) |
 | [MySQL ERROR 3118 (HY000): Access denied for user 'app_user'@'127.0.0.1'. Account is locked.](mysql/mysql-3118.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3118/) |
