@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3490 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3503 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -30,7 +30,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00909: invalid number of arguments](oracle/ora-00909.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00909/) |
 | [ORA-00910: specified length too long for its datatype](oracle/ora-00910.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00910/) |
 | [ORA-00911: invalid character](oracle/ora-00911.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00911/) |
-| [ORA-00913: too many values](oracle/ora-00913.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
+| [ORA-00913: too many values](oracle/ora-00913.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-00913/) |
 | [ORA-00917: missing comma](oracle/ora-00917.md) | 26 | [site](https://errorfixlab.96ssg.com/en/ora-00917/) |
 | [ORA-00918: column ambiguously specified](oracle/ora-00918.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-00918/) |
 | [ORA-00920: invalid relational operator](oracle/ora-00920.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00920/) |
@@ -116,7 +116,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01789: query block has incorrect number of result columns](oracle/ora-01789.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01789/) |
 | [ORA-01790: expression must have same datatype as corresponding expression](oracle/ora-01790.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01790/) |
 | [ORA-01791: not a SELECTed expression](oracle/ora-01791.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01791/) |
-| [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
+| [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
 | [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
 | [ORA-01810: format code appears twice](oracle/ora-01810.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01810/) |
 | [ORA-01821: date format not recognized](oracle/ora-01821.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01821/) |
