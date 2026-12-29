@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3659 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3684 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -135,7 +135,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01862: the numeric value does not match the length of the format item](oracle/ora-01862.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01862/) |
 | [ORA-01873: the leading precision of the interval is too small](oracle/ora-01873.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01873/) |
 | [ORA-01878: specified field not found in datetime or interval](oracle/ora-01878.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01878/) |
-| [ORA-01882: time zone region not found](oracle/ora-01882.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
+| [ORA-01882: time zone region not found](oracle/ora-01882.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01882/) |
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
 | [ORA-01919: Role 'ERP_READ_ROLE' does not exist.](oracle/ora-01919.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01919/) |
@@ -184,7 +184,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-04084: cannot change NEW values for this trigger type](oracle/ora-04084.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04084/) |
 | [ORA-04088: error during execution of trigger](oracle/ora-04088.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-04088/) |
 | [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
-| [ORA-04092: cannot COMMIT in a trigger](oracle/ora-04092.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04092/) |
+| [ORA-04092: cannot COMMIT (or ROLLBACK) in a trigger](oracle/ora-04092.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-04092/) |
 | [ORA-04095: trigger already exists on another table, cannot replace it](oracle/ora-04095.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04095/) |
 | [ORA-04098: trigger is invalid and failed re-validation](oracle/ora-04098.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-04098/) |
 | [ORA-06502: PL/SQL: value or conversion error](oracle/ora-06502.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-06502/) |
