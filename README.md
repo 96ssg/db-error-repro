@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3633 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3659 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -176,13 +176,13 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-03162: must appear in the GROUP BY clause or be used in an aggregate function as 'group_by_position_enabled' is FALSE](oracle/ora-03162.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-03162/) |
 | [ORA-04043: object does not exist](oracle/ora-04043.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-04043/) |
 | [ORA-04045: errors during recompilation or revalidation](oracle/ora-04045.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-04045/) |
-| [ORA-04063: package body has errors](oracle/ora-04063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
+| [ORA-04063: view or package body has errors](oracle/ora-04063.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-04063/) |
 | [ORA-04068: existing state of packages has been discarded](oracle/ora-04068.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-04068/) |
 | [ORA-04080: trigger 'ORDERS_BIU' does not exist](oracle/ora-04080.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04080/) |
 | [ORA-04081: trigger 'ORDERS_BI' already exists](oracle/ora-04081.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04081/) |
 | [ORA-04082: NEW or OLD references not allowed in table level triggers](oracle/ora-04082.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04082/) |
 | [ORA-04084: cannot change NEW values for this trigger type](oracle/ora-04084.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04084/) |
-| [ORA-04088: error during execution of trigger](oracle/ora-04088.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04088/) |
+| [ORA-04088: error during execution of trigger](oracle/ora-04088.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-04088/) |
 | [ORA-04091: table is mutating, trigger/function may not see it](oracle/ora-04091.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-04091/) |
 | [ORA-04092: cannot COMMIT in a trigger](oracle/ora-04092.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-04092/) |
 | [ORA-04095: trigger already exists on another table, cannot replace it](oracle/ora-04095.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-04095/) |
