@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3507 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3511 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -191,7 +191,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06510: PL/SQL: unhandled user-defined exception](oracle/ora-06510.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-06510/) |
 | [ORA-06511: PL/SQL: cursor already open](oracle/ora-06511.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06511/) |
 | [ORA-06512: at line](oracle/ora-06512.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-06512/) |
-| [ORA-06530: Reference to uninitialized composite](oracle/ora-06530.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-06530/) |
+| [ORA-06530: Reference to uninitialized composite](oracle/ora-06530.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-06530/) |
 | [ORA-06531: Reference to uninitialized collection](oracle/ora-06531.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06531/) |
 | [ORA-06532: subscript outside of limit](oracle/ora-06532.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06532/) |
 | [ORA-06533: Subscript beyond count](oracle/ora-06533.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-06533/) |
