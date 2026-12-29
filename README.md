@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3354 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3380 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -125,7 +125,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01840: input value not long enough for date format](oracle/ora-01840.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01840/) |
 | [ORA-01841: (full) year must be between -4713 and +9999, and not be 0](oracle/ora-01841.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01841/) |
 | [ORA-01843: not a valid month / an invalid month was specified](oracle/ora-01843.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-01843/) |
-| [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
+| [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
 | [ORA-01849: hour must be between 1 and 12](oracle/ora-01849.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01849/) |
 | [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
@@ -320,7 +320,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42809: wrong object type (is not a procedure, is not a table)](postgresql/pg-42809.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42809/) |
 | [PostgreSQL 42830: there is no unique constraint matching given keys for referenced table](postgresql/pg-42830.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42830/) |
 | [PostgreSQL 42846: cannot cast type integer to date](postgresql/pg-42846.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42846/) |
-| [PostgreSQL 42883: operator does not exist / function does not exist](postgresql/pg-42883.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42883/) |
+| [PostgreSQL 42883: operator does not exist / function does not exist](postgresql/pg-42883.md) | 19 | [site](https://errorfixlab.96ssg.com/en/pg-42883/) |
 | [PostgreSQL 428C9: cannot insert a non-DEFAULT value into column](postgresql/pg-428c9.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-428c9/) |
 | [PostgreSQL 42939: role name "pg_report_reader" is reserved](postgresql/pg-42939.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42939/) |
 | [PostgreSQL error 42P01: relation does not exist](postgresql/pg-42p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42p01/) |
