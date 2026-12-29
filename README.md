@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **459 database errors** (3574 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **461 database errors** (3609 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (217)
+## Oracle Database (218)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -108,6 +108,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
 | [ORA-01735: invalid ALTER TABLE option](oracle/ora-01735.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01735/) |
+| [ORA-01740: missing double quote in identifier](oracle/ora-01740.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01740/) |
 | [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
@@ -234,7 +235,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (127)
+## PostgreSQL (128)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -300,6 +301,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2D000: invalid transaction termination](postgresql/pg-2d000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2d000/) |
 | [PostgreSQL 2F005: control reached end of function without RETURN](postgresql/pg-2f005.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2f005/) |
 | [PostgreSQL 34000: cursor does not exist](postgresql/pg-34000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-34000/) |
+| [PostgreSQL 39000: Wrong key or corrupt data (pgcrypto)](postgresql/pg-39000.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-39000/) |
 | [PostgreSQL 3B001: savepoint does not exist](postgresql/pg-3b001.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3b001/) |
 | [PostgreSQL 3D000: database does not exist](postgresql/pg-3d000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-3d000/) |
 | [PostgreSQL error 3F000: schema does not exist](postgresql/pg-3f000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3f000/) |
