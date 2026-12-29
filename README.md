@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3437 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3457 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -40,7 +40,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-00925: missing INTO keyword](oracle/ora-00925.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-00925/) |
 | [ORA-00927: missing equal sign](oracle/ora-00927.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00927/) |
 | [ORA-00928: SELECT keyword missing](oracle/ora-00928.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-00928/) |
-| [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
+| [ORA-00932: inconsistent datatypes](oracle/ora-00932.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-00932/) |
 | [ORA-00934: group function is not allowed here](oracle/ora-00934.md) | 5 | [site](https://errorfixlab.96ssg.com/en/ora-00934/) |
 | [ORA-00936: missing expression](oracle/ora-00936.md) | 31 | [site](https://errorfixlab.96ssg.com/en/ora-00936/) |
 | [ORA-00937: not a single-group group function](oracle/ora-00937.md) | 24 | [site](https://errorfixlab.96ssg.com/en/ora-00937/) |
@@ -329,7 +329,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
 | [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
 | [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
-| [PostgreSQL error 42P07: relation already exists](postgresql/pg-42p07.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p07/) |
+| [PostgreSQL error 42P07: relation already exists](postgresql/pg-42p07.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p07/) |
 | [PostgreSQL 42P08: inconsistent types deduced for parameter $1](postgresql/pg-42p08.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p08/) |
 | [PostgreSQL 42P09: table reference is ambiguous](postgresql/pg-42p09.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p09/) |
 | [PostgreSQL error 42P10: there is no unique or exclusion constraint matching the ON CONFLICT specification](postgresql/pg-42p10.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p10/) |
