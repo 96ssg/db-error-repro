@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3406 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3437 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -80,7 +80,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01428: argument is out of range](oracle/ora-01428.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01428/) |
 | [ORA-01430: column being added already exists in table](oracle/ora-01430.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01430/) |
 | [ORA-01436: CONNECT BY loop in user data](oracle/ora-01436.md) | 6 | [site](https://errorfixlab.96ssg.com/en/ora-01436/) |
-| [ORA-01438: value larger than specified precision allowed for this column](oracle/ora-01438.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01438/) |
+| [ORA-01438: value larger than specified precision allowed for this column](oracle/ora-01438.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01438/) |
 | [ORA-01439: column to be modified must be empty to change datatype](oracle/ora-01439.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01439/) |
 | [ORA-01440: column to be modified must be empty to decrease precision or scale](oracle/ora-01440.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01440/) |
 | [ORA-01441: cannot decrease column length because some value is too big](oracle/ora-01441.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01441/) |
@@ -282,7 +282,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 34 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
 | [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 26 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
 | [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
-| [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
+| [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
 | [PostgreSQL 23P01: conflicting key value violates exclusion constraint "bookings_during_excl"](postgresql/pg-23p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-23p01/) |
 | [PostgreSQL 24000: cursor "c" is not positioned on a row](postgresql/pg-24000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-24000/) |
 | [PostgreSQL error 25001: active SQL transaction (cannot run inside a transaction block)](postgresql/pg-25001.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-25001/) |
