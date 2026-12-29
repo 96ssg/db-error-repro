@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **457 database errors** (3516 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **457 database errors** (3525 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -163,7 +163,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
 | [ORA-02437: cannot validate - primary key violated](oracle/ora-02437.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02437/) |
 | [ORA-02443: Cannot drop constraint - nonexistent constraint](oracle/ora-02443.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02443/) |
-| [ORA-02449: unique/primary keys in table referenced by foreign keys](oracle/ora-02449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02449/) |
+| [ORA-02449: unique/primary keys in table referenced by foreign keys](oracle/ora-02449.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-02449/) |
 | [ORA-03046: string is not syntactically valid following](oracle/ora-03046.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-03046/) |
 | [ORA-03047: number is not syntactically valid following ...](oracle/ora-03047.md) | 8 | [site](https://errorfixlab.96ssg.com/en/ora-03047/) |
 | [ORA-03048: SQL reserved word is not syntactically valid following ...](oracle/ora-03048.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-03048/) |
