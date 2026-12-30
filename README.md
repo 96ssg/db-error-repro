@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3914 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3931 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -306,7 +306,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 3D000: database does not exist](postgresql/pg-3d000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-3d000/) |
 | [PostgreSQL error 3F000: schema does not exist](postgresql/pg-3f000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3f000/) |
 | [PostgreSQL 40001: could not serialize access due to concurrent update](postgresql/pg-40001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-40001/) |
-| [PostgreSQL 40P01: deadlock detected](postgresql/pg-40p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-40p01/) |
+| [PostgreSQL 40P01: deadlock detected](postgresql/pg-40p01.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-40p01/) |
 | [PostgreSQL error 42501: permission denied](postgresql/pg-42501.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42501/) |
 | [PostgreSQL error 42601: syntax error at or near](postgresql/pg-42601.md) | 27 | [site](https://errorfixlab.96ssg.com/en/pg-42601/) |
 | [PostgreSQL 42602: invalid name syntax](postgresql/pg-42602.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42602/) |
@@ -458,7 +458,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1411 (HY000): Incorrect datetime value for function str_to_date](mysql/mysql-1411.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1411/) |
 | [MySQL ERROR 1418 (HY000): This function has none of DETERMINISTIC, NO SQL, or READS SQL DATA in its declaration and binary logging is enabled](mysql/mysql-1418.md) | 7 | [site](https://errorfixlab.96ssg.com/en/mysql-1418/) |
 | [MySQL ERROR 1419 (HY000): You do not have the SUPER privilege and binary logging is enabled](mysql/mysql-1419.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1419/) |
-| [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
+| [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
 | [MySQL ERROR 1449 (HY000): The user specified as a definer does not exist](mysql/mysql-1449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1449/) |
 | [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
 | [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 35 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
