@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4143 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4165 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -120,7 +120,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01791: not a SELECTed expression](oracle/ora-01791.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01791/) |
 | [ORA-01792: maximum number of columns in a table or view is 1000](oracle/ora-01792.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01792/) |
 | [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
-| [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
+| [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
 | [ORA-01810: format code appears twice](oracle/ora-01810.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01810/) |
 | [ORA-01821: date format not recognized](oracle/ora-01821.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01821/) |
 | [ORA-01830: date format picture ends before converting entire input string](oracle/ora-01830.md) | 19 | [site](https://errorfixlab.96ssg.com/en/ora-01830/) |
@@ -140,7 +140,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01917: user or role 'APP_READ' does not exist](oracle/ora-01917.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01917/) |
 | [ORA-01918: user 'APP_USER' does not exist](oracle/ora-01918.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01918/) |
 | [ORA-01919: Role 'ERP_READ_ROLE' does not exist.](oracle/ora-01919.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01919/) |
-| [ORA-01920: user name 'APP_USER' conflicts with another user or role name](oracle/ora-01920.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01920/) |
+| [ORA-01920: user name 'APP_USER' conflicts with another user or role name](oracle/ora-01920.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01920/) |
 | [ORA-01922: CASCADE must be specified to drop 'APP_OWNER'](oracle/ora-01922.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01922/) |
 | [ORA-01940: cannot drop a user who is currently connected](oracle/ora-01940.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01940/) |
 | [ORA-01950: The user has insufficient quota on tablespace](oracle/ora-01950.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01950/) |
