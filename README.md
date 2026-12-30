@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3807 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3833 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -111,7 +111,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01740: missing double quote in identifier](oracle/ora-01740.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01740/) |
 | [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
-| [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
+| [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
 | [ORA-01775: synonym resolves to itself due to circular translation](oracle/ora-01775.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01775/) |
 | [ORA-01776: cannot modify more than one base table through a join view](oracle/ora-01776.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01776/) |
 | [ORA-01779: cannot modify a column which maps to a non key-preserved table](oracle/ora-01779.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01779/) |
@@ -159,7 +159,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02291: integrity constraint violated - parent key not found](oracle/ora-02291.md) | 31 | [site](https://errorfixlab.96ssg.com/en/ora-02291/) |
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
-| [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
+| [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
 | [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
 | [ORA-02299: cannot validate (string.string) - duplicate keys found](oracle/ora-02299.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02299/) |
 | [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
