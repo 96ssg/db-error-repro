@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3860 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3883 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -422,7 +422,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1191 (HY000): Can't find FULLTEXT index matching the column list](mysql/mysql-1191.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1191/) |
 | [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
 | [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
-| [MySQL ERROR 1213 (40001): Deadlock found when trying to get lock; try restarting transaction](mysql/mysql-1213.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1213/) |
+| [MySQL ERROR 1213 (40001): Deadlock found when trying to get lock; try restarting transaction](mysql/mysql-1213.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1213/) |
 | [MySQL ERROR 1222 (21000): The used SELECT statements have a different number of columns](mysql/mysql-1222.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1222/) |
 | [MySQL ERROR 1226 (42000): User has exceeded the 'max_user_connections' resource](mysql/mysql-1226.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1226/) |
 | [MySQL ERROR 1227 (42000): Access denied; you need (at least one of) the SUPER or SET_ANY_DEFINER privilege(s) for this operation](mysql/mysql-1227.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1227/) |
@@ -438,7 +438,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
 | [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
 | [MySQL ERROR 1270 (HY000): Illegal mix of collations for operation ' IN '](mysql/mysql-1270.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1270/) |
-| [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
+| [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
 | [MySQL ERROR 1298 (HY000): Unknown or incorrect time zone](mysql/mysql-1298.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1298/) |
