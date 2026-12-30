@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4121 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4143 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -109,7 +109,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
 | [ORA-01735: invalid ALTER TABLE option](oracle/ora-01735.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01735/) |
 | [ORA-01740: missing double quote in identifier](oracle/ora-01740.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01740/) |
-| [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
+| [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
 | [ORA-01758: table must be empty to add mandatory (NOT NULL) column](oracle/ora-01758.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01758/) |
 | [ORA-01775: synonym resolves to itself due to circular translation](oracle/ora-01775.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01775/) |
@@ -489,7 +489,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 3140 (22032): Invalid JSON text in value for column](mysql/mysql-3140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3140/) |
 | [MySQL ERROR 3730 (HY000): Cannot drop table referenced by a foreign key constraint](mysql/mysql-3730.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3730/) |
 | [MySQL ERROR 3734 (HY000): Failed to add the foreign key constraint. Missing column](mysql/mysql-3734.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3734/) |
-| [MySQL ERROR 3780 (HY000): Referencing column and referenced column in foreign key constraint are incompatible](mysql/mysql-3780.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3780/) |
+| [MySQL ERROR 3780 (HY000): Referencing column and referenced column in foreign key constraint are incompatible](mysql/mysql-3780.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-3780/) |
 | [MySQL ERROR 3819 (HY000): Check constraint is violated](mysql/mysql-3819.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3819/) |
 | [MySQL ERROR 3955 (HY000): Account is blocked due to consecutive failed logins](mysql/mysql-3955.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3955/) |
 | [MySQL ERROR 6125 (HY000): Failed to add the foreign key constraint. Missing unique key](mysql/mysql-6125.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-6125/) |
