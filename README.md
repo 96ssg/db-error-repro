@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3973 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3996 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -387,7 +387,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1055 (42000): Expression is not in GROUP BY clause and contains nonaggregated column](mysql/mysql-1055.md) | 26 | [site](https://errorfixlab.96ssg.com/en/mysql-1055/) |
 | [MySQL ERROR 1059 (42000): Identifier name is too long](mysql/mysql-1059.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1059/) |
 | [MySQL ERROR 1060 (42S21): Duplicate column name 'phone'](mysql/mysql-1060.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1060/) |
-| [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
+| [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 15 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
 | [MySQL ERROR 1062 (23000): Duplicate entry for key](mysql/mysql-1062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1062/) |
 | [MySQL ERROR 1063 (42000): Incorrect column specifier for column 'order_no'](mysql/mysql-1063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1063/) |
 | [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 33 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
@@ -445,7 +445,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1304 (42000): PROCEDURE already exists](mysql/mysql-1304.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1304/) |
 | [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
-| [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
+| [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
 | [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
 | [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 28 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
