@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3951 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3973 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -471,9 +471,9 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1630 (42000): FUNCTION does not exist. Check the 'Function Name Parsing and Resolution' section](mysql/mysql-1630.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1630/) |
 | [MySQL ERROR 1644 (45000): SIGNAL from a trigger or procedure](mysql/mysql-1644.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1644/) |
 | [MySQL ERROR 1690 (22003): BIGINT UNSIGNED value is out of range](mysql/mysql-1690.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1690/) |
-| [MySQL ERROR 1701 (42000): Cannot truncate a table referenced in a foreign key constraint](mysql/mysql-1701.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1701/) |
+| [MySQL ERROR 1701 (42000): Cannot truncate a table referenced in a foreign key constraint](mysql/mysql-1701.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1701/) |
 | [MySQL ERROR 1820 (HY000): You must reset your password using ALTER USER statement before executing this statement.](mysql/mysql-1820.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1820/) |
-| [MySQL ERROR 1822 (HY000): Failed to add the foreign key constraint. Missing index](mysql/mysql-1822.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1822/) |
+| [MySQL ERROR 1822 (HY000): Failed to add the foreign key constraint. Missing index](mysql/mysql-1822.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1822/) |
 | [MySQL ERROR 1824 (HY000): Failed to open the referenced table](mysql/mysql-1824.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1824/) |
 | [MySQL ERROR 1826 (HY000): Duplicate foreign key constraint name](mysql/mysql-1826.md) | 7 | [site](https://errorfixlab.96ssg.com/en/mysql-1826/) |
 | [MySQL ERROR 1832 (HY000): Cannot change column 'customer_id': used in a foreign key constraint](mysql/mysql-1832.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1832/) |
