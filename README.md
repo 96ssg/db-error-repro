@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3833 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3860 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -107,7 +107,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01723: zero-length columns are not allowed](oracle/ora-01723.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01723/) |
 | [ORA-01732: data manipulation operation not legal on this view](oracle/ora-01732.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01732/) |
 | [ORA-01733: virtual column not allowed here](oracle/ora-01733.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01733/) |
-| [ORA-01735: invalid ALTER TABLE option](oracle/ora-01735.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01735/) |
+| [ORA-01735: invalid ALTER TABLE option](oracle/ora-01735.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01735/) |
 | [ORA-01740: missing double quote in identifier](oracle/ora-01740.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01740/) |
 | [ORA-01752: cannot delete from view without exactly one key-preserved table](oracle/ora-01752.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01752/) |
 | [ORA-01756: quoted string not properly terminated](oracle/ora-01756.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01756/) |
@@ -145,7 +145,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01950: The user has insufficient quota on tablespace](oracle/ora-01950.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-01950/) |
 | [ORA-02000: missing keyword (THEN, END, ON or USING, JOIN, AS, ROWS)](oracle/ora-02000.md) | 22 | [site](https://errorfixlab.96ssg.com/en/ora-02000/) |
 | [ORA-02019: connection description for remote database not found](oracle/ora-02019.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02019/) |
-| [ORA-02260: table can have only one primary key](oracle/ora-02260.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02260/) |
+| [ORA-02260: table can have only one primary key](oracle/ora-02260.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-02260/) |
 | [ORA-02261: The unique or primary key already exists in the table](oracle/ora-02261.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02261/) |
 | [ORA-02264: name already used by an existing constraint](oracle/ora-02264.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02264/) |
 | [ORA-02266: unique/primary keys in table referenced by enabled foreign keys](oracle/ora-02266.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02266/) |
