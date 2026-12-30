@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (4012 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (4032 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -385,7 +385,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1052 (23000): Column 'id' in field list is ambiguous](mysql/mysql-1052.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1052/) |
 | [MySQL ERROR 1054 (42S22): Unknown column](mysql/mysql-1054.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1054/) |
 | [MySQL ERROR 1055 (42000): Expression is not in GROUP BY clause and contains nonaggregated column](mysql/mysql-1055.md) | 26 | [site](https://errorfixlab.96ssg.com/en/mysql-1055/) |
-| [MySQL ERROR 1059 (42000): Identifier name is too long](mysql/mysql-1059.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1059/) |
+| [MySQL ERROR 1059 (42000): Identifier name is too long](mysql/mysql-1059.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1059/) |
 | [MySQL ERROR 1060 (42S21): Duplicate column name 'phone'](mysql/mysql-1060.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1060/) |
 | [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 15 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
 | [MySQL ERROR 1062 (23000): Duplicate entry for key](mysql/mysql-1062.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1062/) |
@@ -415,7 +415,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_packet' bytes](mysql/mysql-1153.md) | 1 | [site](https://errorfixlab.96ssg.com/en/mysql-1153/) |
 | [MySQL ERROR 1166 (42000): Incorrect column name](mysql/mysql-1166.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1166/) |
 | [MySQL ERROR 1170 (42000): BLOB/TEXT column used in key specification without a key length](mysql/mysql-1170.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1170/) |
-| [MySQL ERROR 1171 (42000): All parts of a PRIMARY KEY must be NOT NULL](mysql/mysql-1171.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1171/) |
+| [MySQL ERROR 1171 (42000): All parts of a PRIMARY KEY must be NOT NULL](mysql/mysql-1171.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1171/) |
 | [MySQL ERROR 1172 (42000): Result consisted of more than one row](mysql/mysql-1172.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1172/) |
 | [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
 | [MySQL ERROR 1176 (42000): Key 'idx_cust' doesn't exist in table 'orders'](mysql/mysql-1176.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1176/) |
