@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3996 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (4012 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -447,7 +447,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
 | [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
-| [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
+| [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 28 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1365 (22012): Division by 0](mysql/mysql-1365.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1365/) |
 | [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
@@ -457,7 +457,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1410 (42000): You are not allowed to create a user with GRANT](mysql/mysql-1410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1410/) |
 | [MySQL ERROR 1411 (HY000): Incorrect datetime value for function str_to_date](mysql/mysql-1411.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1411/) |
 | [MySQL ERROR 1418 (HY000): This function has none of DETERMINISTIC, NO SQL, or READS SQL DATA in its declaration and binary logging is enabled](mysql/mysql-1418.md) | 7 | [site](https://errorfixlab.96ssg.com/en/mysql-1418/) |
-| [MySQL ERROR 1419 (HY000): You do not have the SUPER privilege and binary logging is enabled](mysql/mysql-1419.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1419/) |
+| [MySQL ERROR 1419 (HY000): You do not have the SUPER privilege and binary logging is enabled](mysql/mysql-1419.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1419/) |
 | [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
 | [MySQL ERROR 1449 (HY000): The user specified as a definer does not exist](mysql/mysql-1449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1449/) |
 | [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
