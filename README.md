@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4100 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4121 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -152,7 +152,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02266: unique/primary keys in table referenced by enabled foreign keys](oracle/ora-02266.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-02266/) |
 | [ORA-02267: column type incompatible with referenced column type](oracle/ora-02267.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-02267/) |
 | [ORA-02270: no matching unique or primary key for this column-list](oracle/ora-02270.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-02270/) |
-| [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
+| [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
 | [ORA-02275: such a referential constraint already exists in the table](oracle/ora-02275.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02275/) |
 | [ORA-02287: sequence number not allowed here](oracle/ora-02287.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-02287/) |
 | [ORA-02289: sequence does not exist](oracle/ora-02289.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-02289/) |
@@ -410,7 +410,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1118 (42000): Row size too large](mysql/mysql-1118.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1118/) |
 | [MySQL ERROR 1136 (21S01): Column count doesn't match value count at row 1](mysql/mysql-1136.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1136/) |
 | [MySQL ERROR 1137 (HY000): Can't reopen table](mysql/mysql-1137.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1137/) |
-| [MySQL ERROR 1138 (22004): Invalid use of NULL value](mysql/mysql-1138.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1138/) |
+| [MySQL ERROR 1138 (22004): Invalid use of NULL value](mysql/mysql-1138.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1138/) |
 | [MySQL ERROR 1140 (42000): In aggregated query without GROUP BY, expression contains nonaggregated column](mysql/mysql-1140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1140/) |
 | [MySQL ERROR 1142 (42000): command denied to user for table](mysql/mysql-1142.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1142/) |
 | [MySQL ERROR 1143 (42000): command denied to user for column](mysql/mysql-1143.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1143/) |
