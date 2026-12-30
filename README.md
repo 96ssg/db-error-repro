@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3779 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3807 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -129,7 +129,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01843: not a valid month / an invalid month was specified](oracle/ora-01843.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-01843/) |
 | [ORA-01847: day of month must be between 1 and last day of month](oracle/ora-01847.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01847/) |
 | [ORA-01849: hour must be between 1 and 12](oracle/ora-01849.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01849/) |
-| [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
+| [ORA-01850: hour must be between 0 and 23](oracle/ora-01850.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01850/) |
 | [ORA-01858: a non-numeric character was found where a numeric was expected](oracle/ora-01858.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-01858/) |
 | [ORA-01861: literal does not match format string](oracle/ora-01861.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01861/) |
 | [ORA-01862: the numeric value does not match the length of the format item](oracle/ora-01862.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01862/) |
@@ -162,7 +162,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
 | [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
 | [ORA-02299: cannot validate (string.string) - duplicate keys found](oracle/ora-02299.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02299/) |
-| [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
+| [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
 | [ORA-02437: cannot validate - primary key violated](oracle/ora-02437.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02437/) |
 | [ORA-02443: Cannot drop constraint - nonexistent constraint](oracle/ora-02443.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02443/) |
 | [ORA-02449: unique/primary keys in table referenced by foreign keys](oracle/ora-02449.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-02449/) |
