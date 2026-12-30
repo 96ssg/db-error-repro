@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4187 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4211 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -212,7 +212,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
 | [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
 | [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
-| [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
+| [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
 | [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
 | [ORA-22848: cannot use CLOB type as comparison key](oracle/ora-22848.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-22848/) |
@@ -422,7 +422,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1172 (42000): Result consisted of more than one row](mysql/mysql-1172.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1172/) |
 | [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
 | [MySQL ERROR 1176 (42000): Key 'idx_cust' doesn't exist in table 'orders'](mysql/mysql-1176.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1176/) |
-| [MySQL ERROR 1191 (HY000): Can't find FULLTEXT index matching the column list](mysql/mysql-1191.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1191/) |
+| [MySQL ERROR 1191 (HY000): Can't find FULLTEXT index matching the column list](mysql/mysql-1191.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1191/) |
 | [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
 | [MySQL ERROR 1203 (42000): User already has more than 'max_user_connections' active connections](mysql/mysql-1203.md) | 8 | [site](https://errorfixlab.96ssg.com/en/mysql-1203/) |
 | [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
