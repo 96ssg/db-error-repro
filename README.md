@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (4032 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **464 database errors** (4059 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (218)
+## Oracle Database (219)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -160,6 +160,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02292: integrity constraint violated - child record found](oracle/ora-02292.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-02292/) |
 | [ORA-02293: cannot validate - check constraint violated](oracle/ora-02293.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-02293/) |
 | [ORA-02296: cannot enable - null values found](oracle/ora-02296.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-02296/) |
+| [ORA-02297: cannot disable constraint - dependencies exist](oracle/ora-02297.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02297/) |
 | [ORA-02298: cannot validate - parent keys not found](oracle/ora-02298.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-02298/) |
 | [ORA-02299: cannot validate (string.string) - duplicate keys found](oracle/ora-02299.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02299/) |
 | [ORA-02429: cannot drop index used for enforcement of unique/primary key](oracle/ora-02429.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-02429/) |
@@ -368,7 +369,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 
-## MySQL (116)
+## MySQL (117)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -423,6 +424,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
 | [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
 | [MySQL ERROR 1213 (40001): Deadlock found when trying to get lock; try restarting transaction](mysql/mysql-1213.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1213/) |
+| [MySQL ERROR 1215 (HY000): Cannot add foreign key constraint](mysql/mysql-1215.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1215/) |
 | [MySQL ERROR 1222 (21000): The used SELECT statements have a different number of columns](mysql/mysql-1222.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1222/) |
 | [MySQL ERROR 1226 (42000): User has exceeded the 'max_user_connections' resource](mysql/mysql-1226.md) | 8 | [site](https://errorfixlab.96ssg.com/en/mysql-1226/) |
 | [MySQL ERROR 1227 (42000): Access denied; you need (at least one of) the SUPER or SET_ANY_DEFINER privilege(s) for this operation](mysql/mysql-1227.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1227/) |
