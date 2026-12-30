@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3931 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3941 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -305,7 +305,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 3B001: savepoint does not exist](postgresql/pg-3b001.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3b001/) |
 | [PostgreSQL 3D000: database does not exist](postgresql/pg-3d000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-3d000/) |
 | [PostgreSQL error 3F000: schema does not exist](postgresql/pg-3f000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3f000/) |
-| [PostgreSQL 40001: could not serialize access due to concurrent update](postgresql/pg-40001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-40001/) |
+| [PostgreSQL 40001: could not serialize access due to concurrent update](postgresql/pg-40001.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-40001/) |
 | [PostgreSQL 40P01: deadlock detected](postgresql/pg-40p01.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-40p01/) |
 | [PostgreSQL error 42501: permission denied](postgresql/pg-42501.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42501/) |
 | [PostgreSQL error 42601: syntax error at or near](postgresql/pg-42601.md) | 27 | [site](https://errorfixlab.96ssg.com/en/pg-42601/) |
