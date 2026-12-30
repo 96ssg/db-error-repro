@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **462 database errors** (3883 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **462 database errors** (3893 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -72,7 +72,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01407: cannot update (column) to NULL](oracle/ora-01407.md) | 21 | [site](https://errorfixlab.96ssg.com/en/ora-01407/) |
 | [ORA-01408: such column list already indexed](oracle/ora-01408.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01408/) |
 | [ORA-01410: The ROWID is invalid.](oracle/ora-01410.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01410/) |
-| [ORA-01416: two tables cannot be outer-joined to each other](oracle/ora-01416.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01416/) |
+| [ORA-01416: two tables cannot be outer-joined to each other](oracle/ora-01416.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-01416/) |
 | [ORA-01418: specified index does not exist](oracle/ora-01418.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01418/) |
 | [ORA-01422: exact fetch returned more than the requested number of rows](oracle/ora-01422.md) | 30 | [site](https://errorfixlab.96ssg.com/en/ora-01422/) |
 | [ORA-01426: numeric overflow](oracle/ora-01426.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01426/) |
@@ -456,7 +456,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1406 (22001): Data too long for column](mysql/mysql-1406.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1406/) |
 | [MySQL ERROR 1410 (42000): You are not allowed to create a user with GRANT](mysql/mysql-1410.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1410/) |
 | [MySQL ERROR 1411 (HY000): Incorrect datetime value for function str_to_date](mysql/mysql-1411.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1411/) |
-| [MySQL ERROR 1418 (HY000): This function has none of DETERMINISTIC, NO SQL, or READS SQL DATA in its declaration and binary logging is enabled](mysql/mysql-1418.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1418/) |
+| [MySQL ERROR 1418 (HY000): This function has none of DETERMINISTIC, NO SQL, or READS SQL DATA in its declaration and binary logging is enabled](mysql/mysql-1418.md) | 7 | [site](https://errorfixlab.96ssg.com/en/mysql-1418/) |
 | [MySQL ERROR 1419 (HY000): You do not have the SUPER privilege and binary logging is enabled](mysql/mysql-1419.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1419/) |
 | [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
 | [MySQL ERROR 1449 (HY000): The user specified as a definer does not exist](mysql/mysql-1449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1449/) |
