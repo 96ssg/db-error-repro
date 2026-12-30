@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4211 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4232 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -89,7 +89,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01451: column to be modified to NULL cannot be modified to NULL](oracle/ora-01451.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01451/) |
 | [ORA-01452: cannot CREATE UNIQUE INDEX; duplicate keys found](oracle/ora-01452.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-01452/) |
 | [ORA-01465: invalid hex number](oracle/ora-01465.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01465/) |
-| [ORA-01466: unable to read data - table definition has changed](oracle/ora-01466.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01466/) |
+| [ORA-01466: unable to read data - table definition has changed](oracle/ora-01466.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-01466/) |
 | [ORA-01471: cannot create a synonym with same name as object](oracle/ora-01471.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01471/) |
 | [ORA-01476: divisor is equal to zero](oracle/ora-01476.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-01476/) |
 | [ORA-01481: invalid number format model](oracle/ora-01481.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-01481/) |
@@ -211,7 +211,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
 | [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
-| [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
+| [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
 | [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
 | [ORA-22835: Buffer too small for CLOB to CHAR or BLOB to RAW conversion](oracle/ora-22835.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-22835/) |
