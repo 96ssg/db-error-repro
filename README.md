@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **466 database errors** (4079 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4100 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (219)
+## Oracle Database (220)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -118,6 +118,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-01789: query block has incorrect number of result columns](oracle/ora-01789.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01789/) |
 | [ORA-01790: expression must have same datatype as corresponding expression](oracle/ora-01790.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-01790/) |
 | [ORA-01791: not a SELECTed expression](oracle/ora-01791.md) | 12 | [site](https://errorfixlab.96ssg.com/en/ora-01791/) |
+| [ORA-01792: maximum number of columns in a table or view is 1000](oracle/ora-01792.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-01792/) |
 | [ORA-01795: maximum number of expressions in a list is 1000 (65535 on 26ai)](oracle/ora-01795.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-01795/) |
 | [ORA-01799: a column may not be outer-joined to a subquery](oracle/ora-01799.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-01799/) |
 | [ORA-01810: format code appears twice](oracle/ora-01810.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-01810/) |
@@ -148,7 +149,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-02260: table can have only one primary key](oracle/ora-02260.md) | 16 | [site](https://errorfixlab.96ssg.com/en/ora-02260/) |
 | [ORA-02261: The unique or primary key already exists in the table](oracle/ora-02261.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02261/) |
 | [ORA-02264: name already used by an existing constraint](oracle/ora-02264.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02264/) |
-| [ORA-02266: unique/primary keys in table referenced by enabled foreign keys](oracle/ora-02266.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02266/) |
+| [ORA-02266: unique/primary keys in table referenced by enabled foreign keys](oracle/ora-02266.md) | 11 | [site](https://errorfixlab.96ssg.com/en/ora-02266/) |
 | [ORA-02267: column type incompatible with referenced column type](oracle/ora-02267.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-02267/) |
 | [ORA-02270: no matching unique or primary key for this column-list](oracle/ora-02270.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-02270/) |
 | [ORA-02273: this unique/primary key is referenced by some foreign keys](oracle/ora-02273.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-02273/) |
