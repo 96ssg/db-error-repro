@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4604 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4632 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -261,7 +261,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2200M: could not parse XML document / invalid XML document](postgresql/pg-2200m.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-2200m/) |
 | [PostgreSQL 2200N: invalid XML content](postgresql/pg-2200n.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-2200n/) |
 | [PostgreSQL 22011: negative substring length not allowed](postgresql/pg-22011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22011/) |
-| [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
+| [PostgreSQL 22012: division by zero](postgresql/pg-22012.md) | 18 | [site](https://errorfixlab.96ssg.com/en/pg-22012/) |
 | [PostgreSQL 22014: argument of ntile must be greater than zero](postgresql/pg-22014.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22014/) |
 | [PostgreSQL 2201B: invalid regular expression](postgresql/pg-2201b.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2201b/) |
 | [PostgreSQL 2201E: cannot take logarithm of zero](postgresql/pg-2201e.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201e/) |
@@ -455,7 +455,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
-| [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
+| [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 16 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
 | [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 28 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1365 (22012): Division by 0](mysql/mysql-1365.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1365/) |
