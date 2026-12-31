@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4364 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4371 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -465,7 +465,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1419 (HY000): You do not have the SUPER privilege and binary logging is enabled](mysql/mysql-1419.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1419/) |
 | [MySQL ERROR 1442 (HY000): Can't update table in stored function/trigger because it is already used by statement](mysql/mysql-1442.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1442/) |
 | [MySQL ERROR 1449 (HY000): The user specified as a definer does not exist](mysql/mysql-1449.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1449/) |
-| [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
+| [MySQL ERROR 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails](mysql/mysql-1451.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1451/) |
 | [MySQL ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails](mysql/mysql-1452.md) | 35 | [site](https://errorfixlab.96ssg.com/en/mysql-1452/) |
 | [MySQL ERROR 1503 (HY000): A PRIMARY KEY must include all columns in the table's partitioning function](mysql/mysql-1503.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1503/) |
 | [MySQL ERROR 1506 (HY000): Foreign keys are not yet supported in conjunction with partitioning](mysql/mysql-1506.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1506/) |
