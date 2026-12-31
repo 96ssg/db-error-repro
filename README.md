@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4632 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4672 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -335,7 +335,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P02: there is no parameter $1](postgresql/pg-42p02.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-42p02/) |
 | [PostgreSQL 42P03: cursor "cur" already exists](postgresql/pg-42p03.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p03/) |
 | [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
-| [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
+| [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
 | [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
 | [PostgreSQL error 42P07: relation already exists](postgresql/pg-42p07.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p07/) |
 | [PostgreSQL 42P08: inconsistent types deduced for parameter $1](postgresql/pg-42p08.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p08/) |
@@ -346,7 +346,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P15: CREATE specifies a schema (public) different from the one being created (sales)](postgresql/pg-42p15.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p15/) |
 | [PostgreSQL 42P16: multiple primary keys for table are not allowed](postgresql/pg-42p16.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p16/) |
 | [PostgreSQL 42P17: functions in index expression must be marked IMMUTABLE](postgresql/pg-42p17.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p17/) |
-| [PostgreSQL 42P18: could not determine data type of parameter $1](postgresql/pg-42p18.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p18/) |
+| [PostgreSQL 42P18: could not determine data type of parameter $1](postgresql/pg-42p18.md) | 17 | [site](https://errorfixlab.96ssg.com/en/pg-42p18/) |
 | [PostgreSQL 42P19: recursive reference to query must not appear within an outer join](postgresql/pg-42p19.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p19/) |
 | [PostgreSQL 42P20: window functions are not allowed in WHERE](postgresql/pg-42p20.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p20/) |
 | [PostgreSQL 42P21: collation mismatch between implicit collations](postgresql/pg-42p21.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p21/) |
@@ -477,7 +477,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
 | [MySQL ERROR 1526 (HY000): Table has no partition for value](mysql/mysql-1526.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1526/) |
 | [MySQL ERROR 1553 (HY000): Cannot drop index: needed in a foreign key constraint](mysql/mysql-1553.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1553/) |
-| [MySQL ERROR 1630 (42000): FUNCTION does not exist. Check the 'Function Name Parsing and Resolution' section](mysql/mysql-1630.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1630/) |
+| [MySQL ERROR 1630 (42000): FUNCTION does not exist. Check the 'Function Name Parsing and Resolution' section](mysql/mysql-1630.md) | 15 | [site](https://errorfixlab.96ssg.com/en/mysql-1630/) |
 | [MySQL ERROR 1644 (45000): SIGNAL from a trigger or procedure](mysql/mysql-1644.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1644/) |
 | [MySQL ERROR 1690 (22003): BIGINT UNSIGNED value is out of range](mysql/mysql-1690.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1690/) |
 | [MySQL ERROR 1701 (42000): Cannot truncate a table referenced in a foreign key constraint](mysql/mysql-1701.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1701/) |
