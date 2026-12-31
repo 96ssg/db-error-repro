@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4543 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4574 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -392,7 +392,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1054 (42S22): Unknown column](mysql/mysql-1054.md) | 27 | [site](https://errorfixlab.96ssg.com/en/mysql-1054/) |
 | [MySQL ERROR 1055 (42000): Expression is not in GROUP BY clause and contains nonaggregated column](mysql/mysql-1055.md) | 26 | [site](https://errorfixlab.96ssg.com/en/mysql-1055/) |
 | [MySQL ERROR 1059 (42000): Identifier name is too long](mysql/mysql-1059.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1059/) |
-| [MySQL ERROR 1060 (42S21): Duplicate column name 'phone'](mysql/mysql-1060.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1060/) |
+| [MySQL ERROR 1060 (42S21): Duplicate column name 'phone'](mysql/mysql-1060.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1060/) |
 | [MySQL ERROR 1061 (42000): Duplicate key name 'idx_orders_customer'](mysql/mysql-1061.md) | 15 | [site](https://errorfixlab.96ssg.com/en/mysql-1061/) |
 | [MySQL ERROR 1062 (23000): Duplicate entry for key](mysql/mysql-1062.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1062/) |
 | [MySQL ERROR 1063 (42000): Incorrect column specifier for column 'order_no'](mysql/mysql-1063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1063/) |
@@ -414,7 +414,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1136 (21S01): Column count doesn't match value count at row 1](mysql/mysql-1136.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1136/) |
 | [MySQL ERROR 1137 (HY000): Can't reopen table](mysql/mysql-1137.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1137/) |
 | [MySQL ERROR 1138 (22004): Invalid use of NULL value](mysql/mysql-1138.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1138/) |
-| [MySQL ERROR 1140 (42000): In aggregated query without GROUP BY, expression contains nonaggregated column](mysql/mysql-1140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1140/) |
+| [MySQL ERROR 1140 (42000): In aggregated query without GROUP BY, expression contains nonaggregated column](mysql/mysql-1140.md) | 18 | [site](https://errorfixlab.96ssg.com/en/mysql-1140/) |
 | [MySQL ERROR 1142 (42000): command denied to user for table](mysql/mysql-1142.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1142/) |
 | [MySQL ERROR 1143 (42000): command denied to user for column](mysql/mysql-1143.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1143/) |
 | [MySQL ERROR 1146 (42S02): Table doesn't exist](mysql/mysql-1146.md) | 22 | [site](https://errorfixlab.96ssg.com/en/mysql-1146/) |
