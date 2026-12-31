@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4232 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4247 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -434,7 +434,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1229 (HY000): Variable is a GLOBAL variable and should be set with SET GLOBAL](mysql/mysql-1229.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1229/) |
 | [MySQL ERROR 1231 (42000): Variable 'sql_mode' can't be set to the value of 'NO_AUTO_CREATE_USER'](mysql/mysql-1231.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1231/) |
 | [MySQL ERROR 1235 (42000): This version of MySQL doesn't yet support 'LIMIT & IN/ALL/ANY/SOME subquery'](mysql/mysql-1235.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1235/) |
-| [MySQL ERROR 1238 (HY000): Variable 'innodb_log_file_size' is a read only variable](mysql/mysql-1238.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1238/) |
+| [MySQL ERROR 1238 (HY000): Variable 'innodb_log_file_size' is a read only variable](mysql/mysql-1238.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1238/) |
 | [MySQL ERROR 1241 (21000): Operand should contain 1 column(s)](mysql/mysql-1241.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1241/) |
 | [MySQL ERROR 1242 (21000): Subquery returns more than 1 row](mysql/mysql-1242.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1242/) |
 | [MySQL ERROR 1248 (42000): Every derived table must have its own alias](mysql/mysql-1248.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1248/) |
@@ -442,7 +442,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1264 (22003): Out of range value for column](mysql/mysql-1264.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1264/) |
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
 | [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
-| [MySQL ERROR 1270 (HY000): Illegal mix of collations for operation ' IN '](mysql/mysql-1270.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1270/) |
+| [MySQL ERROR 1270 (HY000): Illegal mix of collations for operation ' IN '](mysql/mysql-1270.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1270/) |
 | [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
