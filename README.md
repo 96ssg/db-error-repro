@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **469 database errors** (4486 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **471 database errors** (4515 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (221)
+## Oracle Database (222)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -209,6 +209,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-12545: Connect failed because target host or object does not exist](oracle/ora-12545.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12545/) |
 | [ORA-12704: character set mismatch](oracle/ora-12704.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-12704/) |
 | [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
+| [ORA-12992: cannot drop parent key column](oracle/ora-12992.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-12992/) |
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
 | [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
 | [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
@@ -238,7 +239,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (129)
+## PostgreSQL (130)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -302,6 +303,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 28P01: password authentication failed for user](postgresql/pg-28p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-28p01/) |
 | [PostgreSQL error 2BP01: cannot drop because other objects depend on it](postgresql/pg-2bp01.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-2bp01/) |
 | [PostgreSQL 2D000: invalid transaction termination](postgresql/pg-2d000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2d000/) |
+| [PostgreSQL 2F003: password or GSSAPI delegated credentials required](postgresql/pg-2f003.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-2f003/) |
 | [PostgreSQL 2F005: control reached end of function without RETURN](postgresql/pg-2f005.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-2f005/) |
 | [PostgreSQL 34000: cursor does not exist](postgresql/pg-34000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-34000/) |
 | [PostgreSQL 39000: Wrong key or corrupt data (pgcrypto)](postgresql/pg-39000.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-39000/) |
