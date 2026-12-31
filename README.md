@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4574 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4604 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -249,7 +249,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 0LP01: role is a member of role](postgresql/pg-0lp01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-0lp01/) |
 | [PostgreSQL 0Z002: GET STACKED DIAGNOSTICS cannot be used outside an exception handler](postgresql/pg-0z002.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-0z002/) |
 | [PostgreSQL 20000: case not found](postgresql/pg-20000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-20000/) |
-| [PostgreSQL error 21000: more than one row returned by a subquery used as an expression](postgresql/pg-21000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-21000/) |
+| [PostgreSQL error 21000: more than one row returned by a subquery used as an expression](postgresql/pg-21000.md) | 22 | [site](https://errorfixlab.96ssg.com/en/pg-21000/) |
 | [PostgreSQL 22000: range lower bound must be less than or equal to range upper bound](postgresql/pg-22000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22000/) |
 | [PostgreSQL error 22001: value too long for type character varying](postgresql/pg-22001.md) | 27 | [site](https://errorfixlab.96ssg.com/en/pg-22001/) |
 | [PostgreSQL 22003: numeric field overflow](postgresql/pg-22003.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-22003/) |
@@ -332,7 +332,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 428C9: cannot insert a non-DEFAULT value into column](postgresql/pg-428c9.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-428c9/) |
 | [PostgreSQL 42939: role name "pg_report_reader" is reserved](postgresql/pg-42939.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42939/) |
 | [PostgreSQL error 42P01: relation does not exist](postgresql/pg-42p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42p01/) |
-| [PostgreSQL 42P02: there is no parameter $1](postgresql/pg-42p02.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p02/) |
+| [PostgreSQL 42P02: there is no parameter $1](postgresql/pg-42p02.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-42p02/) |
 | [PostgreSQL 42P03: cursor "cur" already exists](postgresql/pg-42p03.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p03/) |
 | [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
 | [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
