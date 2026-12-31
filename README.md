@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4451 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **469 database errors** (4486 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (220)
+## Oracle Database (221)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -228,6 +228,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-30926: unable to get a stable set of rows in the source tables](oracle/ora-30926.md) | 28 | [site](https://errorfixlab.96ssg.com/en/ora-30926/) |
 | [ORA-38101: Invalid column in the INSERT VALUES Clause](oracle/ora-38101.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-38101/) |
 | [ORA-38104: Columns referenced in the ON Clause cannot be updated](oracle/ora-38104.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-38104/) |
+| [ORA-38305: object not in RECYCLE BIN](oracle/ora-38305.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-38305/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
 | [ORA-56907: Q1: Duplicate column names are generated due to pivot values being too long or due to the absence of unique and short aliases](oracle/ora-56907.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-56907/) |
@@ -371,7 +372,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 | [PostgreSQL XX000: tuple concurrently updated](postgresql/pg-xx000.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-xx000/) |
 
-## MySQL (118)
+## MySQL (119)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -443,6 +444,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 22 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
 | [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
 | [MySQL ERROR 1270 (HY000): Illegal mix of collations for operation ' IN '](mysql/mysql-1270.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1270/) |
+| [MySQL ERROR 1271 (HY000): Illegal mix of collations for operation 'UNION'](mysql/mysql-1271.md) | 18 | [site](https://errorfixlab.96ssg.com/en/mysql-1271/) |
 | [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
