@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4247 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4254 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -441,7 +441,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1253 (42000): COLLATION is not valid for CHARACTER SET](mysql/mysql-1253.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1253/) |
 | [MySQL ERROR 1264 (22003): Out of range value for column](mysql/mysql-1264.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1264/) |
 | [MySQL ERROR 1265 (01000): Data truncated for column](mysql/mysql-1265.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1265/) |
-| [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
+| [MySQL ERROR 1267 (HY000): Illegal mix of collations for operation '='](mysql/mysql-1267.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1267/) |
 | [MySQL ERROR 1270 (HY000): Illegal mix of collations for operation ' IN '](mysql/mysql-1270.md) | 10 | [site](https://errorfixlab.96ssg.com/en/mysql-1270/) |
 | [MySQL ERROR 1273 (HY000): Unknown collation: 'utf8mb4_uca1400_ai_ci'](mysql/mysql-1273.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1273/) |
 | [MySQL ERROR 1290 (HY000): The MySQL server is running with the --secure-file-priv option](mysql/mysql-1290.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1290/) |
