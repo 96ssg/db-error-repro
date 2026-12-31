@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4694 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4727 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -334,7 +334,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 42P01: relation does not exist](postgresql/pg-42p01.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42p01/) |
 | [PostgreSQL 42P02: there is no parameter $1](postgresql/pg-42p02.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-42p02/) |
 | [PostgreSQL 42P03: cursor "cur" already exists](postgresql/pg-42p03.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p03/) |
-| [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
+| [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 19 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
 | [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
 | [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
 | [PostgreSQL error 42P07: relation already exists](postgresql/pg-42p07.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p07/) |
@@ -399,7 +399,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 33 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
 | [MySQL ERROR 1066 (42000): Not unique table/alias](mysql/mysql-1066.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1066/) |
 | [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
-| [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
+| [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
 | [MySQL ERROR 1071 (42000): Specified key was too long](mysql/mysql-1071.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
 | [MySQL ERROR 1072 (42000): Key column 'customer_id' doesn't exist in table](mysql/mysql-1072.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1072/) |
 | [MySQL ERROR 1074 (42000): Column length too big for column 'body' (max = 16383); use BLOB or TEXT instead](mysql/mysql-1074.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1074/) |
