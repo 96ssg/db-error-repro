@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4672 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4694 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -308,7 +308,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 34000: cursor does not exist](postgresql/pg-34000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-34000/) |
 | [PostgreSQL 39000: Wrong key or corrupt data (pgcrypto)](postgresql/pg-39000.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-39000/) |
 | [PostgreSQL 3B001: savepoint does not exist](postgresql/pg-3b001.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3b001/) |
-| [PostgreSQL 3D000: database does not exist](postgresql/pg-3d000.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-3d000/) |
+| [PostgreSQL 3D000: database "app_user" does not exist](postgresql/pg-3d000.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-3d000/) |
 | [PostgreSQL error 3F000: schema does not exist](postgresql/pg-3f000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-3f000/) |
 | [PostgreSQL 40001: could not serialize access due to concurrent update](postgresql/pg-40001.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-40001/) |
 | [PostgreSQL 40P01: deadlock detected](postgresql/pg-40p01.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-40p01/) |
@@ -360,7 +360,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 54011: tables can have at most 1600 columns](postgresql/pg-54011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54011/) |
 | [PostgreSQL 54023: cannot pass more than 100 arguments to a function](postgresql/pg-54023.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54023/) |
 | [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
-| [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
+| [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
 | [PostgreSQL 55P02: parameter "shared_buffers" cannot be changed without restarting the server](postgresql/pg-55p02.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p02/) |
 | [PostgreSQL 55P03: canceling statement due to lock timeout](postgresql/pg-55p03.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-55p03/) |
 | [PostgreSQL 55P04: unsafe use of new value "shipped" of enum type order_status](postgresql/pg-55p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p04/) |
