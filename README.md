@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4254 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4266 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -455,7 +455,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1359 (HY000): Trigger already exists](mysql/mysql-1359.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1359/) |
 | [MySQL ERROR 1364 (HY000): Field doesn't have a default value](mysql/mysql-1364.md) | 28 | [site](https://errorfixlab.96ssg.com/en/mysql-1364/) |
 | [MySQL ERROR 1365 (22012): Division by 0](mysql/mysql-1365.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1365/) |
-| [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
+| [MySQL ERROR 1366 (HY000): Incorrect integer, decimal or string value for column](mysql/mysql-1366.md) | 17 | [site](https://errorfixlab.96ssg.com/en/mysql-1366/) |
 | [MySQL ERROR 1370 (42000): execute command denied to user for routine](mysql/mysql-1370.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1370/) |
 | [MySQL ERROR 1396 (HY000): Operation CREATE USER failed for 'app'@'%'](mysql/mysql-1396.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1396/) |
 | [MySQL ERROR 1406 (22001): Data too long for column](mysql/mysql-1406.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1406/) |
