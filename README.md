@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4347 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4364 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -414,7 +414,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1140 (42000): In aggregated query without GROUP BY, expression contains nonaggregated column](mysql/mysql-1140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1140/) |
 | [MySQL ERROR 1142 (42000): command denied to user for table](mysql/mysql-1142.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1142/) |
 | [MySQL ERROR 1143 (42000): command denied to user for column](mysql/mysql-1143.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1143/) |
-| [MySQL ERROR 1146 (42S02): Table doesn't exist](mysql/mysql-1146.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1146/) |
+| [MySQL ERROR 1146 (42S02): Table doesn't exist](mysql/mysql-1146.md) | 22 | [site](https://errorfixlab.96ssg.com/en/mysql-1146/) |
 | [MySQL ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_packet' bytes](mysql/mysql-1153.md) | 1 | [site](https://errorfixlab.96ssg.com/en/mysql-1153/) |
 | [MySQL ERROR 1166 (42000): Incorrect column name](mysql/mysql-1166.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1166/) |
 | [MySQL ERROR 1170 (42000): BLOB/TEXT column used in key specification without a key length](mysql/mysql-1170.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1170/) |
