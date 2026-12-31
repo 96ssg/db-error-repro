@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **467 database errors** (4379 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **467 database errors** (4396 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -436,7 +436,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1235 (42000): This version of MySQL doesn't yet support 'LIMIT & IN/ALL/ANY/SOME subquery'](mysql/mysql-1235.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1235/) |
 | [MySQL ERROR 1238 (HY000): Variable 'innodb_log_file_size' is a read only variable](mysql/mysql-1238.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1238/) |
 | [MySQL ERROR 1241 (21000): Operand should contain 1 column(s)](mysql/mysql-1241.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1241/) |
-| [MySQL ERROR 1242 (21000): Subquery returns more than 1 row](mysql/mysql-1242.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1242/) |
+| [MySQL ERROR 1242 (21000): Subquery returns more than 1 row](mysql/mysql-1242.md) | 20 | [site](https://errorfixlab.96ssg.com/en/mysql-1242/) |
 | [MySQL ERROR 1248 (42000): Every derived table must have its own alias](mysql/mysql-1248.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1248/) |
 | [MySQL ERROR 1253 (42000): COLLATION is not valid for CHARACTER SET](mysql/mysql-1253.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1253/) |
 | [MySQL ERROR 1264 (22003): Out of range value for column](mysql/mysql-1264.md) | 17 | [site](https://errorfixlab.96ssg.com/en/mysql-1264/) |
