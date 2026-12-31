@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **471 database errors** (4515 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4543 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -374,7 +374,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 | [PostgreSQL XX000: tuple concurrently updated](postgresql/pg-xx000.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-xx000/) |
 
-## MySQL (119)
+## MySQL (120)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -452,7 +452,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1292 (22007): Incorrect date value / Incorrect datetime value](mysql/mysql-1292.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1292/) |
 | [MySQL ERROR 1298 (HY000): Unknown or incorrect time zone](mysql/mysql-1298.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1298/) |
 | [MySQL ERROR 1304 (42000): PROCEDURE already exists](mysql/mysql-1304.md) | 5 | [site](https://errorfixlab.96ssg.com/en/mysql-1304/) |
-| [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
+| [MySQL ERROR 1305 (42000): FUNCTION lab_a.addtax does not exist](mysql/mysql-1305.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1305/) |
 | [MySQL ERROR 1318 (42000): Incorrect number of arguments for PROCEDURE; expected 2, got 1](mysql/mysql-1318.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1318/) |
 | [MySQL ERROR 1329 (02000): No data - zero rows fetched, selected, or processed](mysql/mysql-1329.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1329/) |
 | [MySQL ERROR 1356 (HY000): View 'lab_a.customer_v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them](mysql/mysql-1356.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1356/) |
@@ -485,6 +485,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1822 (HY000): Failed to add the foreign key constraint. Missing index](mysql/mysql-1822.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1822/) |
 | [MySQL ERROR 1824 (HY000): Failed to open the referenced table](mysql/mysql-1824.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1824/) |
 | [MySQL ERROR 1826 (HY000): Duplicate foreign key constraint name](mysql/mysql-1826.md) | 7 | [site](https://errorfixlab.96ssg.com/en/mysql-1826/) |
+| [MySQL ERROR 1829 (HY000): Cannot drop column 'id': needed in a foreign key constraint 'fk_orders_customer' of table 'orders'](mysql/mysql-1829.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1829/) |
 | [MySQL ERROR 1832 (HY000): Cannot change column 'customer_id': used in a foreign key constraint](mysql/mysql-1832.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1832/) |
 | [MySQL ERROR 1833 (HY000): Cannot change column 'id': used in a foreign key constraint](mysql/mysql-1833.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1833/) |
 | [MySQL ERROR 3024 (HY000): Query execution was interrupted, maximum statement execution time exceeded](mysql/mysql-3024.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3024/) |
