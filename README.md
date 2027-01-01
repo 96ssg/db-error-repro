@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4959 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4983 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -418,7 +418,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1142 (42000): command denied to user for table](mysql/mysql-1142.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1142/) |
 | [MySQL ERROR 1143 (42000): command denied to user for column](mysql/mysql-1143.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1143/) |
 | [MySQL ERROR 1146 (42S02): Table doesn't exist](mysql/mysql-1146.md) | 22 | [site](https://errorfixlab.96ssg.com/en/mysql-1146/) |
-| [MySQL ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_packet' bytes](mysql/mysql-1153.md) | 1 | [site](https://errorfixlab.96ssg.com/en/mysql-1153/) |
+| [MySQL ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_packet' bytes](mysql/mysql-1153.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1153/) |
 | [MySQL ERROR 1166 (42000): Incorrect column name](mysql/mysql-1166.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1166/) |
 | [MySQL ERROR 1170 (42000): BLOB/TEXT column used in key specification without a key length](mysql/mysql-1170.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1170/) |
 | [MySQL ERROR 1171 (42000): All parts of a PRIMARY KEY must be NOT NULL](mysql/mysql-1171.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1171/) |
@@ -488,7 +488,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1829 (HY000): Cannot drop column 'id': needed in a foreign key constraint 'fk_orders_customer' of table 'orders'](mysql/mysql-1829.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1829/) |
 | [MySQL ERROR 1832 (HY000): Cannot change column 'customer_id': used in a foreign key constraint](mysql/mysql-1832.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1832/) |
 | [MySQL ERROR 1833 (HY000): Cannot change column 'id': used in a foreign key constraint](mysql/mysql-1833.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1833/) |
-| [MySQL ERROR 3024 (HY000): Query execution was interrupted, maximum statement execution time exceeded](mysql/mysql-3024.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3024/) |
+| [MySQL ERROR 3024 (HY000): Query execution was interrupted, maximum statement execution time exceeded](mysql/mysql-3024.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-3024/) |
 | [MySQL ERROR 3065 (HY000): Expression of ORDER BY clause is not in SELECT list; incompatible with DISTINCT](mysql/mysql-3065.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3065/) |
 | [MySQL ERROR 3118 (HY000): Access denied for user 'app_user'@'127.0.0.1'. Account is locked.](mysql/mysql-3118.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3118/) |
 | [MySQL ERROR 3140 (22032): Invalid JSON text in value for column](mysql/mysql-3140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3140/) |
