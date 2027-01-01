@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4727 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4764 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -359,7 +359,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 54001: stack depth limit exceeded](postgresql/pg-54001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54001/) |
 | [PostgreSQL 54011: tables can have at most 1600 columns](postgresql/pg-54011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54011/) |
 | [PostgreSQL 54023: cannot pass more than 100 arguments to a function](postgresql/pg-54023.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54023/) |
-| [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
+| [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
 | [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
 | [PostgreSQL 55P02: parameter "shared_buffers" cannot be changed without restarting the server](postgresql/pg-55p02.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p02/) |
 | [PostgreSQL 55P03: canceling statement due to lock timeout](postgresql/pg-55p03.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-55p03/) |
@@ -398,7 +398,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1063 (42000): Incorrect column specifier for column 'order_no'](mysql/mysql-1063.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1063/) |
 | [MySQL ERROR 1064 (42000): You have an error in your SQL syntax](mysql/mysql-1064.md) | 33 | [site](https://errorfixlab.96ssg.com/en/mysql-1064/) |
 | [MySQL ERROR 1066 (42000): Not unique table/alias](mysql/mysql-1066.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1066/) |
-| [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
+| [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 23 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
 | [MySQL ERROR 1071 (42000): Specified key was too long](mysql/mysql-1071.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
 | [MySQL ERROR 1072 (42000): Key column 'customer_id' doesn't exist in table](mysql/mysql-1072.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1072/) |
