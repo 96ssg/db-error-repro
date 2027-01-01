@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5146 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5160 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -431,7 +431,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1191 (HY000): Can't find FULLTEXT index matching the column list](mysql/mysql-1191.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1191/) |
 | [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
 | [MySQL ERROR 1203 (42000): User already has more than 'max_user_connections' active connections](mysql/mysql-1203.md) | 8 | [site](https://errorfixlab.96ssg.com/en/mysql-1203/) |
-| [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
+| [MySQL ERROR 1205 (HY000): Lock wait timeout exceeded; try restarting transaction](mysql/mysql-1205.md) | 18 | [site](https://errorfixlab.96ssg.com/en/mysql-1205/) |
 | [MySQL ERROR 1213 (40001): Deadlock found when trying to get lock; try restarting transaction](mysql/mysql-1213.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1213/) |
 | [MySQL ERROR 1215 (HY000): Cannot add foreign key constraint](mysql/mysql-1215.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1215/) |
 | [MySQL ERROR 1222 (21000): The used SELECT statements have a different number of columns](mysql/mysql-1222.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1222/) |
