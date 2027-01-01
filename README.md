@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4983 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4995 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -365,7 +365,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 55P03: canceling statement due to lock timeout](postgresql/pg-55p03.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-55p03/) |
 | [PostgreSQL 55P04: unsafe use of new value "shipped" of enum type order_status](postgresql/pg-55p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-55p04/) |
 | [PostgreSQL 57014: canceling statement due to statement timeout](postgresql/pg-57014.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-57014/) |
-| [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
+| [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
 | [PostgreSQL 57P05: terminating connection due to idle-session timeout](postgresql/pg-57p05.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p05/) |
 | [PostgreSQL 58P01: could not open file for reading: No such file or directory](postgresql/pg-58p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-58p01/) |
 | [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
