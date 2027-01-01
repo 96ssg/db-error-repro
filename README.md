@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **476 database errors** (5114 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5146 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -377,7 +377,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 | [PostgreSQL XX000: tuple concurrently updated](postgresql/pg-xx000.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-xx000/) |
 
-## MySQL (121)
+## MySQL (122)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -485,6 +485,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1644 (45000): SIGNAL from a trigger or procedure](mysql/mysql-1644.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1644/) |
 | [MySQL ERROR 1690 (22003): BIGINT UNSIGNED value is out of range](mysql/mysql-1690.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1690/) |
 | [MySQL ERROR 1701 (42000): Cannot truncate a table referenced in a foreign key constraint](mysql/mysql-1701.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1701/) |
+| [MySQL ERROR 1819 (HY000): Your password does not satisfy the current policy requirements](mysql/mysql-1819.md) | 21 | [site](https://errorfixlab.96ssg.com/en/mysql-1819/) |
 | [MySQL ERROR 1820 (HY000): You must reset your password using ALTER USER statement before executing this statement.](mysql/mysql-1820.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1820/) |
 | [MySQL ERROR 1822 (HY000): Failed to add the foreign key constraint. Missing index](mysql/mysql-1822.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1822/) |
 | [MySQL ERROR 1824 (HY000): Failed to open the referenced table](mysql/mysql-1824.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1824/) |
@@ -494,7 +495,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1833 (HY000): Cannot change column 'id': used in a foreign key constraint](mysql/mysql-1833.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1833/) |
 | [MySQL ERROR 3024 (HY000): Query execution was interrupted, maximum statement execution time exceeded](mysql/mysql-3024.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-3024/) |
 | [MySQL ERROR 3065 (HY000): Expression of ORDER BY clause is not in SELECT list; incompatible with DISTINCT](mysql/mysql-3065.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3065/) |
-| [MySQL ERROR 3118 (HY000): Access denied for user 'app_user'@'127.0.0.1'. Account is locked.](mysql/mysql-3118.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3118/) |
+| [MySQL ERROR 3118 (HY000): Access denied for user 'app_user'@'127.0.0.1'. Account is locked.](mysql/mysql-3118.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-3118/) |
 | [MySQL ERROR 3140 (22032): Invalid JSON text in value for column](mysql/mysql-3140.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3140/) |
 | [MySQL ERROR 3730 (HY000): Cannot drop table referenced by a foreign key constraint](mysql/mysql-3730.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3730/) |
 | [MySQL ERROR 3734 (HY000): Failed to add the foreign key constraint. Missing column](mysql/mysql-3734.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3734/) |
