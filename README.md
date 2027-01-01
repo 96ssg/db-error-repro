@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4764 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4789 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -336,7 +336,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P03: cursor "cur" already exists](postgresql/pg-42p03.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p03/) |
 | [PostgreSQL 42P04: database already exists](postgresql/pg-42p04.md) | 19 | [site](https://errorfixlab.96ssg.com/en/pg-42p04/) |
 | [PostgreSQL 42P05: prepared statement "get_order" already exists](postgresql/pg-42p05.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p05/) |
-| [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
+| [PostgreSQL error 42P06: schema already exists](postgresql/pg-42p06.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-42p06/) |
 | [PostgreSQL error 42P07: relation already exists](postgresql/pg-42p07.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42p07/) |
 | [PostgreSQL 42P08: inconsistent types deduced for parameter $1](postgresql/pg-42p08.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42p08/) |
 | [PostgreSQL 42P09: table reference is ambiguous](postgresql/pg-42p09.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42p09/) |
@@ -378,7 +378,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 
 | Error | Cause count | Write-up |
 |---|---|---|
-| [MySQL ERROR 1007 (HY000): Can't create database 'shop'; database exists](mysql/mysql-1007.md) | 1 | [site](https://errorfixlab.96ssg.com/en/mysql-1007/) |
+| [MySQL ERROR 1007 (HY000): Can't create database 'shop'; database exists](mysql/mysql-1007.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1007/) |
 | [MySQL ERROR 1008 (HY000): Can't drop database; database doesn't exist](mysql/mysql-1008.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1008/) |
 | [MySQL ERROR 1040 (08004): Too many connections](mysql/mysql-1040.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1040/) |
 | [MySQL ERROR 1044 (42000): Access denied for user 'lab_b'@'%' to database 'shop'](mysql/mysql-1044.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1044/) |
