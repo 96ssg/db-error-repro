@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4995 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (5010 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -295,7 +295,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 25006: cannot execute UPDATE in a read-only transaction](postgresql/pg-25006.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25006/) |
 | [PostgreSQL error 25P01: can only be used in transaction blocks](postgresql/pg-25p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25p01/) |
 | [PostgreSQL 25P02: current transaction is aborted, commands ignored until end of transaction block](postgresql/pg-25p02.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-25p02/) |
-| [PostgreSQL error 25P03: terminating connection due to idle-in-transaction timeout](postgresql/pg-25p03.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-25p03/) |
+| [PostgreSQL 25P03: terminating connection due to idle-in-transaction timeout](postgresql/pg-25p03.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-25p03/) |
 | [PostgreSQL 25P04: terminating connection due to transaction timeout](postgresql/pg-25p04.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-25p04/) |
 | [PostgreSQL 26000: prepared statement does not exist](postgresql/pg-26000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-26000/) |
 | [PostgreSQL 27000: tuple to be updated was already modified by an operation triggered by the current command](postgresql/pg-27000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-27000/) |
