@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (5041 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **474 database errors** (5079 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (222)
+## Oracle Database (223)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -209,6 +209,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-12545: Connect failed because target host or object does not exist](oracle/ora-12545.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12545/) |
 | [ORA-12704: character set mismatch](oracle/ora-12704.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-12704/) |
 | [ORA-12899: value too large for column (actual: n, maximum: m)](oracle/ora-12899.md) | 29 | [site](https://errorfixlab.96ssg.com/en/ora-12899/) |
+| [ORA-12991: column is referenced in a multi-column constraint](oracle/ora-12991.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-12991/) |
 | [ORA-12992: cannot drop parent key column](oracle/ora-12992.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-12992/) |
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
 | [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
@@ -374,7 +375,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
 | [PostgreSQL XX000: tuple concurrently updated](postgresql/pg-xx000.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-xx000/) |
 
-## MySQL (120)
+## MySQL (121)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -477,6 +478,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1525 (HY000): Incorrect DATE value](mysql/mysql-1525.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1525/) |
 | [MySQL ERROR 1526 (HY000): Table has no partition for value](mysql/mysql-1526.md) | 11 | [site](https://errorfixlab.96ssg.com/en/mysql-1526/) |
 | [MySQL ERROR 1553 (HY000): Cannot drop index: needed in a foreign key constraint](mysql/mysql-1553.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1553/) |
+| [MySQL ERROR 1582 (42000): Incorrect parameter count in the call to native function](mysql/mysql-1582.md) | 20 | [site](https://errorfixlab.96ssg.com/en/mysql-1582/) |
 | [MySQL ERROR 1630 (42000): FUNCTION does not exist. Check the 'Function Name Parsing and Resolution' section](mysql/mysql-1630.md) | 15 | [site](https://errorfixlab.96ssg.com/en/mysql-1630/) |
 | [MySQL ERROR 1644 (45000): SIGNAL from a trigger or procedure](mysql/mysql-1644.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1644/) |
 | [MySQL ERROR 1690 (22003): BIGINT UNSIGNED value is out of range](mysql/mysql-1690.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1690/) |
