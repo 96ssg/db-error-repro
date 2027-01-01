@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4864 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4876 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -434,7 +434,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1222 (21000): The used SELECT statements have a different number of columns](mysql/mysql-1222.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1222/) |
 | [MySQL ERROR 1226 (42000): User has exceeded the 'max_user_connections' resource](mysql/mysql-1226.md) | 8 | [site](https://errorfixlab.96ssg.com/en/mysql-1226/) |
 | [MySQL ERROR 1227 (42000): Access denied; you need (at least one of) the SUPER or SET_ANY_DEFINER privilege(s) for this operation](mysql/mysql-1227.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1227/) |
-| [MySQL ERROR 1229 (HY000): Variable is a GLOBAL variable and should be set with SET GLOBAL](mysql/mysql-1229.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1229/) |
+| [MySQL ERROR 1229 (HY000): Variable is a GLOBAL variable and should be set with SET GLOBAL](mysql/mysql-1229.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1229/) |
 | [MySQL ERROR 1231 (42000): Variable 'sql_mode' can't be set to the value of 'NO_AUTO_CREATE_USER'](mysql/mysql-1231.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1231/) |
 | [MySQL ERROR 1235 (42000): This version of MySQL doesn't yet support 'LIMIT & IN/ALL/ANY/SOME subquery'](mysql/mysql-1235.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1235/) |
 | [MySQL ERROR 1238 (HY000): Variable 'innodb_log_file_size' is a read only variable](mysql/mysql-1238.md) | 9 | [site](https://errorfixlab.96ssg.com/en/mysql-1238/) |
