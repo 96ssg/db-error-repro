@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4789 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4817 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -290,7 +290,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 23505: duplicate key value violates unique constraint](postgresql/pg-23505.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-23505/) |
 | [PostgreSQL 23514: new row for relation "products" violates check constraint "products_price_check"](postgresql/pg-23514.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-23514/) |
 | [PostgreSQL 23P01: conflicting key value violates exclusion constraint "bookings_during_excl"](postgresql/pg-23p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-23p01/) |
-| [PostgreSQL 24000: cursor "c" is not positioned on a row](postgresql/pg-24000.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-24000/) |
+| [PostgreSQL 24000: cursor "c" is not positioned on a row](postgresql/pg-24000.md) | 19 | [site](https://errorfixlab.96ssg.com/en/pg-24000/) |
 | [PostgreSQL error 25001: active SQL transaction (cannot run inside a transaction block)](postgresql/pg-25001.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-25001/) |
 | [PostgreSQL 25006: cannot execute UPDATE in a read-only transaction](postgresql/pg-25006.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25006/) |
 | [PostgreSQL error 25P01: can only be used in transaction blocks](postgresql/pg-25p01.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-25p01/) |
@@ -379,7 +379,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | Error | Cause count | Write-up |
 |---|---|---|
 | [MySQL ERROR 1007 (HY000): Can't create database 'shop'; database exists](mysql/mysql-1007.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1007/) |
-| [MySQL ERROR 1008 (HY000): Can't drop database; database doesn't exist](mysql/mysql-1008.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-1008/) |
+| [MySQL ERROR 1008 (HY000): Can't drop database; database doesn't exist](mysql/mysql-1008.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-1008/) |
 | [MySQL ERROR 1040 (08004): Too many connections](mysql/mysql-1040.md) | 6 | [site](https://errorfixlab.96ssg.com/en/mysql-1040/) |
 | [MySQL ERROR 1044 (42000): Access denied for user 'lab_b'@'%' to database 'shop'](mysql/mysql-1044.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1044/) |
 | [MySQL ERROR 1045 (28000): Access denied for user 'app_user'@'127.0.0.1' (using password: YES)](mysql/mysql-1045.md) | 28 | [site](https://errorfixlab.96ssg.com/en/mysql-1045/) |
