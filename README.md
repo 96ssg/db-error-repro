@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **474 database errors** (5079 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **476 database errors** (5114 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -12,7 +12,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | PostgreSQL | `postgres:17` |
 | MySQL | `mysql:8.4` |
 
-## Oracle Database (223)
+## Oracle Database (224)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -233,6 +233,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-38305: object not in RECYCLE BIN](oracle/ora-38305.md) | 17 | [site](https://errorfixlab.96ssg.com/en/ora-38305/) |
 | [ORA-41900: missing UPDATE privilege on "OWNER"."TABLE"](oracle/ora-41900.md) | 7 | [site](https://errorfixlab.96ssg.com/en/ora-41900/) |
 | [ORA-41904: Missing object privilege on "OWNER"."TABLE" to create a view](oracle/ora-41904.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-41904/) |
+| [ORA-54031: column to be dropped or modified is used in a virtual column expression](oracle/ora-54031.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-54031/) |
 | [ORA-56907: Q1: Duplicate column names are generated due to pivot values being too long or due to the absence of unique and short aliases](oracle/ora-56907.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-56907/) |
 | [ORA-61800: invalid boolean literal](oracle/ora-61800.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-61800/) |
 | [ORA-63801: each tuple should have same number of elements in a Table Value Constructor](oracle/ora-63801.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63801/) |
@@ -240,7 +241,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-63814: Column names must be specified in the alias for Table Value Constructor](oracle/ora-63814.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63814/) |
 | [ORA-63815: The number of column names must match the number of values in the Table Value Constructor](oracle/ora-63815.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-63815/) |
 
-## PostgreSQL (130)
+## PostgreSQL (131)
 
 | Error | Cause count | Write-up |
 |---|---|---|
@@ -369,6 +370,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
 | [PostgreSQL 57P05: terminating connection due to idle-session timeout](postgresql/pg-57p05.md) | 16 | [site](https://errorfixlab.96ssg.com/en/pg-57p05/) |
 | [PostgreSQL 58P01: could not open file for reading: No such file or directory](postgresql/pg-58p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-58p01/) |
+| [PostgreSQL HV00D: invalid option "database"](postgresql/pg-hv00d.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-hv00d/) |
 | [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
