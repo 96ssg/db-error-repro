@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5208 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5227 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -426,7 +426,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1170 (42000): BLOB/TEXT column used in key specification without a key length](mysql/mysql-1170.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1170/) |
 | [MySQL ERROR 1171 (42000): All parts of a PRIMARY KEY must be NOT NULL](mysql/mysql-1171.md) | 12 | [site](https://errorfixlab.96ssg.com/en/mysql-1171/) |
 | [MySQL ERROR 1172 (42000): Result consisted of more than one row](mysql/mysql-1172.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1172/) |
-| [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
+| [MySQL ERROR 1175 (HY000): You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column](mysql/mysql-1175.md) | 23 | [site](https://errorfixlab.96ssg.com/en/mysql-1175/) |
 | [MySQL ERROR 1176 (42000): Key 'idx_cust' doesn't exist in table 'orders'](mysql/mysql-1176.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1176/) |
 | [MySQL ERROR 1191 (HY000): Can't find FULLTEXT index matching the column list](mysql/mysql-1191.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-1191/) |
 | [MySQL ERROR 1193 (HY000): Unknown system variable](mysql/mysql-1193.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1193/) |
