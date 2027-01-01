@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **472 database errors** (4907 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **472 database errors** (4933 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -320,7 +320,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL error 42703: column does not exist](postgresql/pg-42703.md) | 5 | [site](https://errorfixlab.96ssg.com/en/pg-42703/) |
 | [PostgreSQL 42704: type "citext" does not exist (undefined_object)](postgresql/pg-42704.md) | 13 | [site](https://errorfixlab.96ssg.com/en/pg-42704/) |
 | [PostgreSQL 42710: already exists (duplicate_object)](postgresql/pg-42710.md) | 17 | [site](https://errorfixlab.96ssg.com/en/pg-42710/) |
-| [PostgreSQL 42712: table name specified more than once](postgresql/pg-42712.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-42712/) |
+| [PostgreSQL 42712: table name specified more than once](postgresql/pg-42712.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-42712/) |
 | [PostgreSQL 42723: function already exists with same argument types](postgresql/pg-42723.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42723/) |
 | [PostgreSQL 42725: function order_tax(integer) is not unique](postgresql/pg-42725.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-42725/) |
 | [PostgreSQL 42803: column must appear in the GROUP BY clause or be used in an aggregate function](postgresql/pg-42803.md) | 19 | [site](https://errorfixlab.96ssg.com/en/pg-42803/) |
@@ -368,7 +368,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 57P01: terminating connection due to administrator command](postgresql/pg-57p01.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p01/) |
 | [PostgreSQL 57P05: terminating connection due to idle-session timeout](postgresql/pg-57p05.md) | 1 | [site](https://errorfixlab.96ssg.com/en/pg-57p05/) |
 | [PostgreSQL 58P01: could not open file for reading: No such file or directory](postgresql/pg-58p01.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-58p01/) |
-| [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
+| [PostgreSQL P0001: raise_exception (RAISE EXCEPTION)](postgresql/pg-p0001.md) | 15 | [site](https://errorfixlab.96ssg.com/en/pg-p0001/) |
 | [PostgreSQL P0002: query returned no rows](postgresql/pg-p0002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0002/) |
 | [PostgreSQL P0003: query returned more than one row](postgresql/pg-p0003.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-p0003/) |
 | [PostgreSQL P0004: assertion failed](postgresql/pg-p0004.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-p0004/) |
