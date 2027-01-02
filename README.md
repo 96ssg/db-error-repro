@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5438 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5461 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -359,7 +359,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 53400: temporary file size exceeds temp_file_limit](postgresql/pg-53400.md) | 11 | [site](https://errorfixlab.96ssg.com/en/pg-53400/) |
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 18 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
 | [PostgreSQL 54001: stack depth limit exceeded](postgresql/pg-54001.md) | 18 | [site](https://errorfixlab.96ssg.com/en/pg-54001/) |
-| [PostgreSQL 54011: tables can have at most 1600 columns](postgresql/pg-54011.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54011/) |
+| [PostgreSQL 54011: tables can have at most 1600 columns](postgresql/pg-54011.md) | 25 | [site](https://errorfixlab.96ssg.com/en/pg-54011/) |
 | [PostgreSQL 54023: cannot pass more than 100 arguments to a function](postgresql/pg-54023.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-54023/) |
 | [PostgreSQL 55000: currval of sequence is not yet defined in this session](postgresql/pg-55000.md) | 20 | [site](https://errorfixlab.96ssg.com/en/pg-55000/) |
 | [PostgreSQL 55006: database "shop" is being accessed by other users](postgresql/pg-55006.md) | 14 | [site](https://errorfixlab.96ssg.com/en/pg-55006/) |
