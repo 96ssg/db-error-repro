@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5415 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5438 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -212,7 +212,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-12991: column is referenced in a multi-column constraint](oracle/ora-12991.md) | 18 | [site](https://errorfixlab.96ssg.com/en/ora-12991/) |
 | [ORA-12992: cannot drop parent key column](oracle/ora-12992.md) | 13 | [site](https://errorfixlab.96ssg.com/en/ora-12992/) |
 | [ORA-14400: inserted partition key does not map to any partition](oracle/ora-14400.md) | 4 | [site](https://errorfixlab.96ssg.com/en/ora-14400/) |
-| [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
+| [ORA-14402: updating partition key column would cause a partition change](oracle/ora-14402.md) | 25 | [site](https://errorfixlab.96ssg.com/en/ora-14402/) |
 | [ORA-14450: attempt to access a transactional temp table already in use](oracle/ora-14450.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-14450/) |
 | [ORA-14452: attempt to create, alter or drop an index on temporary table already in use](oracle/ora-14452.md) | 14 | [site](https://errorfixlab.96ssg.com/en/ora-14452/) |
 | [ORA-14551: cannot perform a DML operation inside a query](oracle/ora-14551.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-14551/) |
