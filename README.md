@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5461 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5483 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -270,7 +270,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2201F: cannot take square root of a negative number](postgresql/pg-2201f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201f/) |
 | [PostgreSQL 2201W: LIMIT must not be negative](postgresql/pg-2201w.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201w/) |
 | [PostgreSQL 2201X: OFFSET must not be negative](postgresql/pg-2201x.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2201x/) |
-| [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
+| [PostgreSQL 22021: invalid byte sequence for encoding "UTF8"](postgresql/pg-22021.md) | 25 | [site](https://errorfixlab.96ssg.com/en/pg-22021/) |
 | [PostgreSQL 22023: cannot cast jsonb string to type numeric](postgresql/pg-22023.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22023/) |
 | [PostgreSQL 22025: LIKE pattern must not end with escape character](postgresql/pg-22025.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22025/) |
 | [PostgreSQL 22026: bit string length 3 does not match type bit(4)](postgresql/pg-22026.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-22026/) |
