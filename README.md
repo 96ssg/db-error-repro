@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5246 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5263 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -403,7 +403,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 1066 (42000): Not unique table/alias](mysql/mysql-1066.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1066/) |
 | [MySQL ERROR 1067 (42000): Invalid default value](mysql/mysql-1067.md) | 23 | [site](https://errorfixlab.96ssg.com/en/mysql-1067/) |
 | [MySQL ERROR 1068 (42000): Multiple primary key defined](mysql/mysql-1068.md) | 19 | [site](https://errorfixlab.96ssg.com/en/mysql-1068/) |
-| [MySQL ERROR 1071 (42000): Specified key was too long](mysql/mysql-1071.md) | 4 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
+| [MySQL ERROR 1071 (42000): Specified key was too long; max key length is 3072 bytes](mysql/mysql-1071.md) | 21 | [site](https://errorfixlab.96ssg.com/en/mysql-1071/) |
 | [MySQL ERROR 1072 (42000): Key column 'customer_id' doesn't exist in table](mysql/mysql-1072.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1072/) |
 | [MySQL ERROR 1074 (42000): Column length too big for column 'body' (max = 16383); use BLOB or TEXT instead](mysql/mysql-1074.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1074/) |
 | [MySQL ERROR 1075 (42000): Incorrect table definition; there can be only one auto column and it must be defined as a key](mysql/mysql-1075.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-1075/) |
