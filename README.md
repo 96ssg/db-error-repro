@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5319 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5330 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -501,7 +501,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [MySQL ERROR 3734 (HY000): Failed to add the foreign key constraint. Missing column](mysql/mysql-3734.md) | 21 | [site](https://errorfixlab.96ssg.com/en/mysql-3734/) |
 | [MySQL ERROR 3780 (HY000): Referencing column and referenced column in foreign key constraint are incompatible](mysql/mysql-3780.md) | 14 | [site](https://errorfixlab.96ssg.com/en/mysql-3780/) |
 | [MySQL ERROR 3819 (HY000): Check constraint is violated](mysql/mysql-3819.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-3819/) |
-| [MySQL ERROR 3955 (HY000): Account is blocked due to consecutive failed logins](mysql/mysql-3955.md) | 2 | [site](https://errorfixlab.96ssg.com/en/mysql-3955/) |
+| [MySQL ERROR 3955 (HY000): Account is blocked due to consecutive failed logins](mysql/mysql-3955.md) | 13 | [site](https://errorfixlab.96ssg.com/en/mysql-3955/) |
 | [MySQL ERROR 6125 (HY000): Failed to add the foreign key constraint. Missing unique key](mysql/mysql-6125.md) | 3 | [site](https://errorfixlab.96ssg.com/en/mysql-6125/) |
 
 ## How to use a script
