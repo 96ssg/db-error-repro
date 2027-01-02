@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5394 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5415 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -203,7 +203,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [ORA-06592: CASE not found while executing CASE statement](oracle/ora-06592.md) | 15 | [site](https://errorfixlab.96ssg.com/en/ora-06592/) |
 | [ORA-08002: Sequence CURRVAL is not yet defined in this session](oracle/ora-08002.md) | 3 | [site](https://errorfixlab.96ssg.com/en/ora-08002/) |
 | [ORA-08004: Sequence NEXTVAL exceeds MAXVALUE and cannot be instantiated](oracle/ora-08004.md) | 9 | [site](https://errorfixlab.96ssg.com/en/ora-08004/) |
-| [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
+| [ORA-08177: can't serialize access for this transaction](oracle/ora-08177.md) | 23 | [site](https://errorfixlab.96ssg.com/en/ora-08177/) |
 | [ORA-12154: Cannot connect to database. Cannot find alias](oracle/ora-12154.md) | 8 | [site](https://errorfixlab.96ssg.com/en/ora-12154/) |
 | [ORA-12262: Cannot connect to database. Could not resolve hostname](oracle/ora-12262.md) | 1 | [site](https://errorfixlab.96ssg.com/en/ora-12262/) |
 | [ORA-12545: Connect failed because target host or object does not exist](oracle/ora-12545.md) | 2 | [site](https://errorfixlab.96ssg.com/en/ora-12545/) |
