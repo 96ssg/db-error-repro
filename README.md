@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5483 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5506 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -285,7 +285,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 2203C: jsonpath item method .keyvalue() can only be applied to an object](postgresql/pg-2203c.md) | 9 | [site](https://errorfixlab.96ssg.com/en/pg-2203c/) |
 | [PostgreSQL 2203F: JSON path expression in JSON_VALUE must return single scalar item](postgresql/pg-2203f.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-2203f/) |
 | [PostgreSQL 22P02: invalid input syntax for type](postgresql/pg-22p02.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-22p02/) |
-| [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
+| [PostgreSQL 22P04: extra data after last expected column / missing data for column](postgresql/pg-22p04.md) | 26 | [site](https://errorfixlab.96ssg.com/en/pg-22p04/) |
 | [PostgreSQL error 22P05: unsupported Unicode escape sequence / character has no equivalent in encoding](postgresql/pg-22p05.md) | 24 | [site](https://errorfixlab.96ssg.com/en/pg-22p05/) |
 | [PostgreSQL error 23502: null value in column violates not-null constraint](postgresql/pg-23502.md) | 34 | [site](https://errorfixlab.96ssg.com/en/pg-23502/) |
 | [PostgreSQL error 23503: violates foreign key constraint](postgresql/pg-23503.md) | 26 | [site](https://errorfixlab.96ssg.com/en/pg-23503/) |
