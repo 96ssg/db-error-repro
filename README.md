@@ -1,6 +1,6 @@
 # db-error-repro
 
-Reproduce-and-fix SQL scripts for **477 database errors** (5281 causes) across Oracle Database, PostgreSQL and MySQL.
+Reproduce-and-fix SQL scripts for **477 database errors** (5300 causes) across Oracle Database, PostgreSQL and MySQL.
 
 Every script here was actually run: a fresh container reproduces the error, a diagnostic query confirms the cause, the fix is applied, and the original statement is re-run without error. The outputs in each file are copied from that run.
 
@@ -354,7 +354,7 @@ Explanations and FAQs in English, Korean and Japanese: **https://errorfixlab.96s
 | [PostgreSQL 42P21: collation mismatch between implicit collations](postgresql/pg-42p21.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p21/) |
 | [PostgreSQL 42P22: could not determine which collation to use for string comparison](postgresql/pg-42p22.md) | 4 | [site](https://errorfixlab.96ssg.com/en/pg-42p22/) |
 | [PostgreSQL 44000: new row violates check option for view "open_orders"](postgresql/pg-44000.md) | 3 | [site](https://errorfixlab.96ssg.com/en/pg-44000/) |
-| [PostgreSQL 53200: out of shared memory](postgresql/pg-53200.md) | 2 | [site](https://errorfixlab.96ssg.com/en/pg-53200/) |
+| [PostgreSQL 53200: out of shared memory](postgresql/pg-53200.md) | 21 | [site](https://errorfixlab.96ssg.com/en/pg-53200/) |
 | [PostgreSQL 53300: sorry, too many clients already](postgresql/pg-53300.md) | 12 | [site](https://errorfixlab.96ssg.com/en/pg-53300/) |
 | [PostgreSQL 53400: temporary file size exceeds temp_file_limit](postgresql/pg-53400.md) | 11 | [site](https://errorfixlab.96ssg.com/en/pg-53400/) |
 | [PostgreSQL 54000: index row size exceeds btree maximum 2704](postgresql/pg-54000.md) | 18 | [site](https://errorfixlab.96ssg.com/en/pg-54000/) |
